@@ -1,5 +1,7 @@
 {
   "telegram:globaletfi": [
+    "tg:globaletfi/23001",
+    "tg:globaletfi/23000",
     "tg:globaletfi/22999",
     "tg:globaletfi/22998",
     "tg:globaletfi/22997",
@@ -11,38 +13,15 @@
     "tg:globaletfi/22991",
     "tg:globaletfi/22990",
     "tg:globaletfi/22989",
-    "tg:globaletfi/22988",
-    "tg:globaletfi/22987",
-    "tg:globaletfi/22986",
-    "tg:globaletfi/22985",
-    "tg:globaletfi/22984",
-    "tg:globaletfi/22983",
-    "tg:globaletfi/22982",
-    "tg:globaletfi/22981",
-    "tg:globaletfi/22980"
-  ],
-  "telegram:bornlupin": [
-    "tg:bornlupin/21434",
-    "tg:bornlupin/21433",
-    "tg:bornlupin/21432",
-    "tg:bornlupin/21431",
-    "tg:bornlupin/21430",
-    "tg:bornlupin/21429",
-    "tg:bornlupin/21428",
-    "tg:bornlupin/21427",
-    "tg:bornlupin/21426",
-    "tg:bornlupin/21425",
-    "tg:bornlupin/21424",
-    "tg:bornlupin/21423",
-    "tg:bornlupin/21422",
-    "tg:bornlupin/21421",
-    "tg:bornlupin/21420",
-    "tg:bornlupin/21419",
-    "tg:bornlupin/21418",
-    "tg:bornlupin/21417",
-    "tg:bornlupin/21416"
+    "tg:globaletfi/22988"
   ],
   "telegram:HI_GS": [
+    "tg:HI_GS/7664",
+    "tg:HI_GS/7663",
+    "tg:HI_GS/7662",
+    "tg:HI_GS/7661",
+    "tg:HI_GS/7660",
+    "tg:HI_GS/7659",
     "tg:HI_GS/7658",
     "tg:HI_GS/7657",
     "tg:HI_GS/7656",
@@ -54,9 +33,26 @@
     "tg:HI_GS/7648",
     "tg:HI_GS/7647",
     "tg:HI_GS/7646",
-    "tg:HI_GS/7645",
-    "tg:HI_GS/7642",
-    "tg:HI_GS/7641"
+    "tg:HI_GS/7645"
+  ],
+  "telegram:bornlupin": [
+    "tg:bornlupin/21439",
+    "tg:bornlupin/21438",
+    "tg:bornlupin/21437",
+    "tg:bornlupin/21436",
+    "tg:bornlupin/21435",
+    "tg:bornlupin/21434",
+    "tg:bornlupin/21433",
+    "tg:bornlupin/21432",
+    "tg:bornlupin/21431",
+    "tg:bornlupin/21430",
+    "tg:bornlupin/21429",
+    "tg:bornlupin/21428",
+    "tg:bornlupin/21427",
+    "tg:bornlupin/21426",
+    "tg:bornlupin/21425",
+    "tg:bornlupin/21424",
+    "tg:bornlupin/21423"
   ],
   "telegram:enc210406": [
     "tg:enc210406/4728",
@@ -70,10 +66,7 @@
     "tg:enc210406/4720",
     "tg:enc210406/4719",
     "tg:enc210406/4718",
-    "tg:enc210406/4717",
-    "tg:enc210406/4716",
-    "tg:enc210406/4715",
-    "tg:enc210406/4714"
+    "tg:enc210406/4717"
   ],
   "rss:semianalysis": [
     "rss:semianalysis:no-red-flags-jensen-is-back-but-things",
@@ -87,8 +80,7 @@
     "rss:semianalysis:elon-is-doing-it-again-spacex-will",
     "rss:semianalysis:gdpx-measuring-frontier-model-capabilities",
     "rss:semianalysis:the-datacenter-backlash-goes-bipartisan",
-    "rss:semianalysis:amazons-trainium-takes-a-strike-at",
-    "rss:semianalysis:huawei-deepseek"
+    "rss:semianalysis:amazons-trainium-takes-a-strike-at"
   ],
   "telegram:aetherjapanresearch": [
     "tg:aetherjapanresearch/26057",
@@ -245,6 +237,6 @@
     "x:karpathy:2061110056293106118"
   ],
   "_meta": {
-    "last_x_fetch": "2026-12-05T04:05:28+00:00"
+    "last_x_fetch": "2026-12-05T14:01:03+00:00"
   }
 }
