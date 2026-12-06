@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T03:42:23+00:00",
+  "updated_at": "2026-12-06T12:55:16+00:00",
   "counts": {
     "total": 192,
-    "new_this_run": 15
+    "new_this_run": 25
   },
   "briefing": {
     "headline": "샌디스크, 현금 환원 호재",
@@ -16,6 +16,323 @@
     "model": "groq"
   },
   "items": [
+    {
+      "id": "tg:globaletfi/23019",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23019",
+      "text": "🔹\n국내 조선업 수주량, 수주액 전망\n» 2027년 국내 조선업 수주량이 1,200만 CGT로 전년 대비 17.2% 감소할 것으로 전망. 수주액 역시 410억 달러로 전년 대비 10.9% 감소할 것이라고 예상 [한국수출입은행]\n» 2026년 수주량과 수주액이 각각 21.0%, 10.1% 증가한 이후 2027년에는 동반 감소세로 전환될 전망\n» 다만 수주액 감소폭이 수주량 감소폭보다 작아 CGT당 평균 수주액은 약 7.7% 상승할 것으로 추산. 수주 단가의 개선 가능성 시사",
+      "images": [
+        "https://cdn5.telesco.pe/file/HVTAkg-yxsI05Q_sqgd9opaON41aKwR2whJSmtYvSJ4sUjcZYXiBzpye3paR3B7Kx4dhImFZKADG1gtV3TVi_FqYEM9xMICIsClQeQWtAaPNpRww-uS7fJPmpzIOBCxiLTL-ylZqhDOjvWdgi6ePlxHeQRj1Llae4mqsr9gFWqHjpW8VhoWz-nQnY9vXSk38iuuvzddHcBYMak7Vb-jqWpscX2y_yuwsu04r_QaAp94N7ftirf98bNHZSdd3QQc5zCfXYiGJwPiQRiGJJmQH4KgY6hcbCFdD5QVGxvS7tOmGyUesmjKYSkLOQuOd-pwVcBP2llVWs9HfoamqFhPN3Q.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T12:43:41+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21453",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21453",
+      "text": "AI 시대의 Y2K 사태, 메모리 반도체 산업에 새로운 성장 기회가 열릴까?\n1. 글로벌 양자내성암호(PQC) 전환 가속화\n미국 국가안보국(NSA)은 AI 기술 발전에 따른 기존 암호화 시스템의 보안 취약성을 경고하며 PQC로의 신속한 전환을 촉구.\n아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클 등 8개 빅테크도 PQC 도입 가속화를 지지하는 공동성명 발표.\n미국 국립표준기술연구소(NIST)는 기존 암호화 표준의 폐기 일정을 앞당길 예정.\n국련민생증권은\n과거 Y2K 사태와 유사한 글로벌 IT 인프라의 대규모 업그레이드가 진행될 가능성을 제기.\n2. 디지털 서명 저장 용량 약 52배 증가\n양자내성암호는 기존 암호화 알고리즘보다 키와 디지털 서명에 필요한 데이터 용량이 훨씬 큼.\n기존 ECDSA-P256 디지털 서명\n: 64바이트\n양자내성암호 ML-DSA-65 디지털 서명: 3,309바이트\n디지털 서명당 필요 저장 용량 약 51.7배 증가.\n금융거래, 전자계약, 블록체인 등 대량의 디지털 서명을 생성하고 장기간 보관하는 분야에서 스토리지 수요가 크게 증가할 가능성.\n또한 일부 PQC 알고리즘은 추가적인 작업용 메모리가 필요하며, 기존 암호화 시스템과 신규 시스템을 병행하는 전환기에는\n서버·네트워크 장비·임베디드 시스템의 DRAM 요구량도 증가할 수 있음.\n다만 AES-256 등 기존 대칭키 암호화 방식은 계속 사용할 수 있어 기업의 전체 데이터 저장 용량이 비례해서 증가하는 것은 아님.\n3. 글로벌 IT 인프라의 대규모 하드웨어 교체 사이클\n암호화 데이터 자체의 증가보다\n더 중요한 하드웨어 수요 창출 요인은 글로벌 기업들의 보안 인프라 업그레이드.\nIBM은 2029년까지 주요 양자컴퓨팅 보안 위협에 대응하기 위한 로드맵을 공개.\n2027년까지 PQC 기반 키 교환 기술 확대.\n2028년 이전\n스토리지·데이터베이스·애플리케이션·백업 시스템의 보안 업그레이드.\n이후 신원 인증 및 디지털 서명 체계 개편.\n이 과정에서 새로운 보안 표준을 충족하지 못하는 구형 장비의 교체와 데이터 이전, 백업, 신구 시스템 병행 운영에 따른\n추가적인 저장 및 연산 수요가 발생할 전망.\n4. 미국 NSA, 메모리 및 저장 용량 확보 직접 명시\nNSA는 최신 발표에서 다음 사항을 명시.\n기존 장비의 암호화 전환 계획 수립.\n필요한 경우 하드웨어 교체.\n향후 암호화 알고리즘 업데이트를 지원할 수 있도록 충분한 연산 성능, 메모리 및 저장 용량 확보.\n이는 PQC 전환이\n단순한 소프트웨어 업데이트를 넘어\n서버·CPU·DRAM·NAND·네트워크 장비 등 하드웨어 업그레이드 수요로 이어질 가능성\n을 시사.\n5. 메모리 반도체 산업의 새로운 장기 성장 동력\n애널리스트들은\n사이버보안 기업뿐만 아니라 보안 인프라의 기반 하드웨어를 공급하는 마이크론(MU), AMD 등의 반도체 기업도 수혜를 볼 가능성이 있다고 분석.\n현재까지 PQC 전환이 글로벌 메모리 반도체 수요를 얼마나 증가시킬지에 대한 공신력 있는 정량적 전망치는 없는 상황.\n다만 글로벌 빅테크와 규제기관이 암호화 전환을 가속하면서\nAI 서버에 이어 PQC 전환이 메모리 반도체 산업의 또 다른 장기 성장 동력으로 부상할 가능성에 자본시장이 주목하기 시작함.\nhttps://x.com/DrNHJ/status/2129530785833357753?a=GMAteSgKKjky9KUWGiQ&s=20",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T11:00:21+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21452",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21452",
+      "text": "노무라: 2027~2028년 우주 AI 데이터센터(AIDC) 전망\n스타십 상단부 회수 성공으로 우주 데이터센터의 경제성이 입증되기 전에 부품 발주가 본격화될 전망\n1. 우주 AI 데이터센터, 수주 추적 단계 진입\n우주 AI 데이터센터에 대한 시장의 논의가 ‘실제로 건설할 수 있는가’에서 ‘어떤 기업이 초기 발주 물량을 확보할 것인가’로 전환되고 있음.\n2026년 하반기 세 가지 주요 이벤트가 이러한 변화를 뒷받침.\n스페이스X의 2026년 3분기 초지능(SI) 사업 매출은 76억 달러로, 처음으로 스타링크 통신 매출 53억 달러를 추월.\n11월 14일 스타십 15차 비행에서 상단부 Ship 42가 지구를 14회 공전한 후 발사탑의 로봇팔을 통한 회수에 성공.\n일론 머스크는 배런 투자 콘퍼런스에서 2027년 3분기 StarMind 출시 가능성을 언급.\n우주 AI 데이터센터 구축 전망\n2027년: 엔비디아 NVL72 랙 6,000개 확보 전망. 글로벌 루빈 랙 공급량 8만~9만 개의 약 7%에 해당.\n2027년 전력 규모: 평균 1.05GW, 최대 1.5GW.\n2028년: 랙 10,000개, 해당 연도 전력 규모 3.5~4.0GW, 누적 최대 약 5GW.\n2. 2027~2028년에는 하드웨어 부품 기업이 최대 수혜\n우주 데이터센터 운영에서 수익이 발생하기 수년 전부터 부품 발주가 시작되기 때문에, 노무라는\n2030년대 데이터센터 운영 수익보다 2027~2028년 인프라 구축에 필요한 하드웨어 기업에 집중할 것을 권고.\n수익화는 세 단계로 진행될 전망.\n①\n2027~2028년:\n초기 위성 제작 및 부품 공급 매출 발생.\n②\n대량생산 이후:\n연간 단가 인하가 시작되면서 하드웨어 기업 간 순이익 차별화.\n③\n2030년대 이후:\n우주 AI 데이터센터 운영 투자금 회수 본격화.\n위성용 레이저 통신 단말기는 대량생산 시 단가가 약 50% 하락할 것으로 예상되며, 우주 데이터센터와 지상 데이터센터의 비용 경쟁력이 동등해지는 시점은 2030년대~2040년으로 전망.\n지상 클라우드 시장에서도 GPU 감가상각 기간을 6년에서 4년으로 단축하면 이익이 30% 이상 감소하는 것으로 추정됨. 위성 수명이 3.5~5년에 불과하다는 점은 우주 데이터센터 운영사의 손익분기점 도달을 지연시키는 요인.\n노무라는\n2027~2028년 전력(W), 통신 포트(Port), 랙(Rack) 단위로 매출이 발생하는 부품 공급업체를 선호하며, 진입장벽이 낮고 스페이스X의 자체 생산으로 대체될 가능성이 높은 부품은 피할 것을 권고.",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T10:33:26+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7677",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7677",
+      "text": "[옛 동지에서 적으로…로템·LIG '로봇개' 격돌]\n• 방위사업청, 이달 다족보행로봇 도입 예비사업설명회 개최 및 내년 1월 경쟁입찰 공고 예정\n• 현대로템은 레인보우로보틱스와 개발한 'RB-01K', LIG D&A는 고스트로보틱스 '비전 60' 앞세워 수주 경쟁 돌입\n• 현대로템은 신속 시범사업 가산점 우위, LIG D&A는 법원의 입찰참가자격 제한 집행정지 인용으로 참여 보장\n❗️\n국방 로봇 초도 물량 수주전을 시작으로 차세대 무인체계 시장 내 방산 기업 경쟁 본격화\n출처: [한국경제]\nURL:\nhttps://www.hankyung.com/article/2026120624301\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n신속획득사업을 한 로템-레인보우가 가산점이 있다. 리그의 GRC가 이걸 이길 것인가가 관전 포인트",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T10:20:12+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21451",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21451",
+      "text": "일론 머스크\n“콜로서스 2는 약 30일 이내에 현재 수치의 두 배 수준에 도달할 것입니다.”\n( 현재 콜로서스 2는 IT 전력 용량 1,246MW를 확보한 세계 최대 AI 데이터센터\n로, 아마존의 뉴칼라일 캠퍼스와 오픈AI의 스타게이트 애빌린을 앞서고 있습니다.\n■ 세계 최대 AI 데이터센터 순위\n1위: 콜로서스 2(xAI) – 1,246MW\n2위: 아마존 뉴칼라일(앤트로픽) – 1,037MW\n3위: 스타게이트 애빌린(오픈AI) – 824MW )",
+      "images": [
+        "https://cdn5.telesco.pe/file/pqpA1DMCFf7OlQDiIIHxYfm-QVRQzlNl8-tmDbJQgQIhH8RmI9HAuhZ-a-eoDpikFepPjEnpbpE4V6Z5zSBkQ8DY_kQsHb-I602Iufxh2Rf0Lm4nsL3OEChc8knPVMcEmbRH3YfF4hb6NqKtng438woQJ-UEtzZC-fwK5A_s9uEDxw1CMdX-5nlcdmsCYQ16jTZ2MoHMOY1aDf08n8Z-xK_M10o98fpjoNZH0IgjNu3LpCHS2ykH57tfS7msMI7CvxhAz8qrb0_C_s8hugGtakVHYJX8Pz0C3-8FvzLGw4eWiOCPkM-iLwMbeXmXsxf20QbUIRYZqKKqECcaJlhwHw.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:33:31+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23018",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23018",
+      "text": "이번주 지수 정기변경 … ETF종목 10조원 손바뀜\n- 거래소 新 산업분류 첫 반영\n- 추종 ETF규모 110조 넘어\n- 대한광통신·삼성전기 등 주목\n덩치가 커진 상장지수펀드(ETF)가 연말 증시 수급에 큰 영향을 미칠 변수로 떠올랐다. 12월 지수 정기변경을 맞아 200여 개에 달하는 ETF가 10조원어치 주식을 한꺼번에 사고팔게 된다.\n또 한국거래소가 새로운 산업 분류체계를 처음으로 반영하면서 편입·편출 종목이 크게 늘었다. 이에 따라 해당 종목의 수급상 변동성이 높아질 전망이다.\n12월 정기변경은 선물·옵션 동시 만기일인 10일과 이튿날인 11일에 집중될 예정이다.\nhttps://n.news.naver.com/article/009/0005773997?type=journalists",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:31:24+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23017",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23017",
+      "text": "[New K-ETF] 글로벌 AI반도체 파운드리 TOP3+\n▶\n하나 Global ETF 박승진(T.3771-7761)\n▶\n자료:\nhttps://buly.kr/DEcPgd7\n▶\n텔레그램:\nhttps://t.me/globaletfi\n▣ 신규 상장 ETF(12/8): HANARO 글로벌 AI반도체 파운드리 TOP3+\n◎ HANARO 글로벌 AI반도체 파운드리 TOP3+ ETF\n-\n한국과 미국 증시에 상장된 AI 반도체 파운드리 및 관련 장비, 후공정 기업 10개 종목에 투자하는 패시브 ETF.\n파운드리 밸류체인과의 키워드 유사도\n상위 3개 종목에 각각 20%씩 총 60%를 배분\n하고, 나머지 7개 종목에 40% 배분\n- NVIDIA의 GPU, Google의 TPU, Amazon의 Trainium 등 설계사가 다른 AI 가속기도 실제 공급량은 첨단 공정에서 안정적으로 양산할 수 있는 물량에 좌우. 설비 증설 이후에도 수율 확보에 시간이 걸리는 만큼, 파운드리의 양산 역량과 GPU, HBM을 연결하는 첨단 패키징 기술에 주목\n- 국내 상장 보통주와 미국 상장 보통주 및 ADR을 유니버스로 하되, 한국에 본사를 둔 기업의 ADR은 제외.\n‘AI 반도체 파운드리 밸류체인’\n관련도 점수가 1점인 기업을 우선 선별하고, 후보가 10개 미만이면 0.5점인 기업까지 포함. 이후\n‘반도체 파운드리 밸류체인’\n키워드와의 유사도 순으로 최종 10개 종목 선정\n- 상장일 기준 포트폴리오의\nTOP3에는 TSMC, 삼성전자, Intel이 자리.\n성숙 및 특화 공정 분야의\nUMC, STMicroelectronics, GlobalFoundries, Tower Semiconductor\n와 조립·패키징·테스트를 담당하는\nASE, Amkor\n를 함께 편입. 극자외선 노광 장비를 공급하는\nASML\n까지 포함해 반도체 생산과 후공정에 걸쳐 투자\n(위 문자의 내용은 컴플라이언스의 승인을 득하였음)",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:25:05+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21450",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21450",
+      "text": "골드만삭스, 반도체 메가트렌드 전망…글로벌 시장을 주도할 대만 반도체 기업 7선\n골드만삭스는 최근 투자자들이 AI 인프라의 장기 투자수익률(ROI), 반도체 자본지출의 지속 가능성, 지정학적 리스크에 대한 우려를 키우고 있다고 분석.\n이에 따라 글로벌 AI 서버 공급망에서 선도적 지위를 확보하고 있으며, 2028년 이후에도 높은 수요 가시성을 갖춘 기업들을 선호한다고 강조.\nTSMC의 매수 의견을 재확인\n했으며, 대만 반도체 기업 15개에 대한 신규·재개 분석에서 6개 기업에 매수, 나머지 9개 기업에 중립 의견을 부여.\n■ 골드만삭스가 주목하는 반도체 5대 핵심 분야\n파운드리(반도체 위탁생산)\n외주 반도체 패키징 및 테스트(OSAT)\n팹리스 및 ASIC 설계\n반도체 제조 장비\n고밀도 메모리\n컴퓨팅 수요는 지속적으로 증가할 것이며, 반도체 아키텍처가 복잡해질수록 선도 기업들은 기술적 우위를 바탕으로 높은 매출총이익률을 유지하고 상당한 주가 상승 여력을 확보할 것으로 전망.\n■ 2028년 이후 반도체 산업 3대 핵심 트렌드\n1. 첨단 공정의 기술적 변화\nFinFET이 전기적·물리적 한계에 접근하면서 시스템 기술 공동 최적화(STCO)와 후면 전력 공급(BSPDN)이 첨단 반도체 공정 발전의 핵심이 될 전망.\n2. GPU와 ASIC의 동반 성장\n2028년 ASIC은 글로벌 AI 가속기 출하량의 약 60%를 차지할 전망.\n상용 GPU는 소프트웨어 생태계와 높은 평균판매가격(ASP)을 바탕으로 전체 AI 가속기 매출의 75%를 차지할 전망.\nGPU와 ASIC의 동반 성장은 제3자 ASIC 턴키 설계 업체들에 지속적인 성장 기회를 제공할 것.\n3. 첨단 패키징의 중요성 확대\n이종집적(Heterogeneous Integration) 패키징에 요구되는 소재 정밀도가 반도체 전공정 수준으로 높아질 전망.\n■ 골드만삭스가 매수를 추천한 대만 반도체 기업 7선\n① TSMC\n글로벌 반도체 제조 기술 리더십 유지.\n파운드리 매출 구성이 1~3나노 첨단 공정 중심으로 이동.\n첨단 패키징 및 실리콘 포토닉스(SiPh) 사업 확대.\n기존 매수 의견 재확인.\n② 알칩(Alchip)\n2028년부터 2나노 공정 플랫폼 도입 예정.\n고객 기반 다변화 및 첨단 공정 프로젝트 비중 확대.\n③ GUC(Global Unichip)\n기존 CPU 중심의 제품 포트폴리오를 AI ASIC으로 확대.\n더욱 진보된 반도체 공정 및 첨단 패키징 기술 도입.\n④ 패러데이 테크놀로지(Faraday Technology)\n- 2나노 ASIC을 비롯한 첨단 공정 프로젝트 증가 전망.\n⑤ ASE 테크놀로지(ASE Technology)\n전체 공정을 아우르는 첨단 패키징(CoW+oS) 사업 확대.\nCPO(공동 패키징 광학) 사업 확대.\nAI CPU 및 ASIC 설계 기업들과 직접 접촉해 신규 수주 확보 추진.\n⑥ KYEC(King Yuan Electronics)\nGPU 및 ASIC 기업들을 모두 고객사로 확보.\nAI ASIC의 테스트 시간 증가.\n시스템 레벨 테스트(SLT) 및 번인(Burn-in) 등 추가 테스트 공정 확대.\n칩 한 개당 필요한 테스트 서비스 증가 전망.\n⑦ 한측\n- CPO의 첫 번째 단계 테스트(Insertion 1) 장비 시장에 진출.\n■\n골드만삭스는 AI 인프라 투자수익률 및 CAPEX 지속성에 대한 우려에도 불구하고,\n장기적인 컴퓨팅 수요 증가 추세는 유지될 것으로 전망.\n특히\n2나노 이하 첨단 공정, ASIC 설계, 첨단 패키징, 실리콘 포토닉스, CPO, 반도체 테스트\n분야에서 기술적 진입장벽과 2028년 이후 수요 가시성을 확보한 글로벌 선도 기업들을 선호.\n2028년 ASIC이 AI 가속기 출하량의 60%를 차지하더라도, GPU는 전체 AI 가속기 매출의 75%를 유지할 것\nhttps://www.ctee.com.tw/news/20261206700424-430201",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:24:31+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21449",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21449",
+      "text": "AWS, 데이터 센터 구축 기간을 12개월로 단축\n기존 인프라 최적화를 통해 연간 750MW의 추가 용량 확보도 발표\n아마존 웹 서비스(AWS)는\n데이터 센터를 건설해 실제 가동하기까지 걸리는 기간을 기존 30개월에서 12개월로 단축\n했다고 밝혔습니다.\n아울러\n기존 데이터 센터와 서버의 최적화 작업을 통해 연간 750MW의 용량을 추가로 확보\n했습니다.\nAWS의 최고 AI 및 기술 책임자(Chief AI and Technology Officer)인 맷 우드(Dr. Matt Wood) 박사는 ‘AWS Re:Invent 2026’ 기술 혁신 기조연설에서 이러한 성과를 달성한 구체적인 방법을 공개했습니다.\n1. 데이터 센터 구축 기간 단축 전략 (30개월 → 12개월)\n기존 데이터 센터 구축은 부지 매입, 콘크리트 타설, 건물 완공, 공조 설비(HVAC) 및 전력 연결, 서버·네트워킹·냉각 장치 설치, 테스트, 소프트웨어 배포를 거쳐 최종 가동에 이르는 순차적 과정이었습니다. 우드 박사는 이를 모든 단계가 끝나 스위치를 켜야만 고객에게 용량이 제공되는 ‘계단식(step function) 확장’이라고 설명했습니다.\nAWS는 이 과정을 매끄럽게 연결하기 위해 다음 네 가지 전략을 도입했습니다.\n병목 요소 선제 대응:\n장기적인 인프라 확장을 지연시킬 제약 조건을 미리 예측하고, 부지 확보 등 소요 기간이 긴 작업을 최대한 앞당겨 진행합니다.\n공정 병렬화:\n데이터 센터 건물을 짓는 동시에 공장에서 하드웨어와 인프라를 함께 제조합니다. 현재 전기·기계 작업의 약 50%가 시설 건설과 동시에 공장에서 이루어지고 있으며, 이를 통해 수백만 달러의 비용과 수백만 시간의 엔지니어링 작업을 앞당겼습니다.\n모듈의 소형화 및 표준화:\n소프트웨어 개발에서 거대한 시스템을 연 1회 배포하는 대신 소규모 ‘포인트 릴리즈(point release)’를 배포하듯, 오프사이트(외부 공장)에서 제작하는 모듈의 크기를 데이터 센터 룸 단위로 줄이고 표준화했습니다.\n로봇 자동화 제조:\n표준화된 모듈 생산에 로봇 제조 시스템을 도입해 시간당 서버 생산량과 1차 합격률(first-time pass rate)을 높였습니다.\n2. 폭발적인 인프라 확장 규모\n프라사드 칼야나라만(Prasad Kalyanaraman) AWS 인프라 서비스 부사장은 DCD와의 인터뷰에서\n지난 1년간 용량 확보 속도가 기하급수적으로 빨라졌다고 강조했습니다.\n2년 만에 규모 2배 확대:\n2024년 이전까지 약 18년에 걸쳐 인프라를 구축해 왔으나,\n2026년 말 기준 AWS의 인프라 규모는 2024년 말의 두 배에 달할 전망입니다.\n매주 대규모 용량 가동: 2026년 기준 매주 평균 20개의 데이터 센터 룸을 새롭게 가동\n했으며, 여기에는\n수만 개의 AI 가속기, 수만 대의 서버, 수십만 개의 광학 부품이 투입되었습니다.\nhttps://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/?utm",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:12:21+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21448",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21448",
+      "text": "AI 구축에서 AI 방어로, Y2K에 버금가는 하드웨어 교체 사이클 전망\n-\n시트리니\nAI의 수학·암호학적 능력이 빠르게 발전하면서 시장의 관심이 ‘AI를 어떻게 구축할 것인가’에서 ‘AI로부터 어떻게 방어할 것인가’로 이동하고 있음.\n■\nY2K에 버금가는 신규 투자 사이클\n미국 NSA와 독일 BSI는 양자내성암호(PQC) 전환 가속화 촉구.\n미국 정부는 연방기관에 암호화 키 설정은 2030년, 전자서명은 2031년까지 PQC 전환 요구.\n금융·정부·핵심 인프라 중심으로 서버·네트워크 장비·보안 반도체 교체 수요가 앞당겨질 전망.\n■\n소프트웨어 업데이트만으로 해결하기 어려운 이유\n기존 TLS 인증 데이터: 0.4~1.8KB\nPQC(ML-DSA-44) 적용 시: 14.7KB\n인증 데이터 크기 약 8~37배 증가.\n기존 CPU와 RSA 기반 전용 반도체만으로는 충분한 처리 성능을 확보하기 어려울 수 있어 신규 반도체·암호화 가속기·네트워크 장비 교체 수요 발생 가능.\n■\n수혜 기업\n램버스(\n$RMBS\n)\n: SoC에 탑재되는 PQC 암호화 IP 및 라이선스 수요 증가.\nF5(\n$FFIV\n)\n: ADC·TLS 인증 장비 교체 및 성장 재가속. PQC 수요는 아직 실적 가이던스에 미반영.\n포티넷(\n$FTNT\n)\n: 자체 보안 반도체·방화벽 교체 및 보안 서비스 수요 확대.\n래티스(\n$LSCC\n)\n: 보안 FPGA 신규 설계 채택 및 고부가 제품 비중 확대.\n인피니언(IFX)\n: 보안 컨트롤러·TPM·펌웨어 보호.\n실리콤(\n$SILC\n)\n: 서버용 암호화 가속기 수요 증가.\n퀵로직(\n$QUIK\n)\n: 프로그래머블 로직 기반 암호화 반도체 설계.\nIBM(\n$IBM\n)\n: 금융기관의 구형 메인프레임 교체 및 컨설팅 수요.\n유비코(YUBICO)\n: 하드웨어 인증 수요 확대. OpenAI의 YubiKey 채택 발표 이후 주가 452% 상승.\n■\n핵심 투자 시사점\nPQC 전환은 단순한 사이버 보안 소프트웨어 수요 증가를 넘어 전통적인 IT 하드웨어 산업 전반의 구조적인 교체 사이클을 촉발할 가능성.\n특히 기존 AI 데이터센터 투자 랠리에서 소외됐던 IT 인프라 기업들에 새로운 성장 동력이 될 수 있음.\n기존 AI 투자 사이클이 AI를 구축하기 위한 투자였다면, 새로운 투자 사이클은 AI로부터 기존 시스템을 보호하기 위한 투자.\nhttps://x.com/DrNHJ/status/2129498486236393889?a=yw2wb5XF77xdP4bKonk&s=20",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:07:23+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23016",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23016",
+      "text": "[New K-ETF] KOSPI200 커버드콜 액티브, 10년 국채 액티브\n▶\n하나 Global ETF 박승진(T.3771-7761)\n▶\n자료:\nhttps://buly.kr/Aat2yO2\n▶\n텔레그램:\nhttps://t.me/globaletfi\n▣ 신규 상장 ETF(12/8): 1Q 200커버드콜 액티브, 마이티 국고채 10년 액티브\n◎ 1Q 200커버드콜액티브 ETF\n-\n코스피200을 중심으로 국내 주식에 투자하면서 코스피200 콜옵션을 매도하는 액티브 ETF.\n주식 부문에서는\n시장 주도 업종과 주주환원에 적극적인 기업\n을 중심으로 편입 종목과 비중을 조정하고,\n옵션 부문에서는 시장 상황에 따라 매도 규모를 조절\n해 비교지수 대비 초과수익 추구\n- 비교지수인 ‘코스피 200 위클리 고정 30% 커버드콜 지수’는\n주식 보유액의 30%에 해당하는 콜옵션을 매\n도. 만기가 가장 가까운 콜옵션 중 행사가격이 당일 코스피200 종가와 같거나 높은 옵션을 추린 뒤, 종가에 가장 가까운 2개 종목을 선정. 주식 구성종목은 매년 6월과 12월에 정기 리밸런싱을 진행하며, 옵션은 매주 월요일과 목요일에 교체\n- 실제 ETF의\n콜옵션 매도 비중은 0%~100% 범위에서 조절\n. 매도 비중을 낮추면 주가 상승에 참여할 여지가 커지고, 비중을 높이면 옵션 프리미엄 수입이 늘어나는 대신 지수가 행사가격을 넘어 상승할 때 얻을 수 있는 수익은 일부 제한\n◎ 마이티 국고채 10년 액티브 ETF\n-\n국내 10년물 국고채 가운데 최근 발행된 3개 종목에 투자하는 채권형 액티브 ETF.\n국고채 이자수익과 시장금리 변화에 따른 채권가격 등락을 함께 반영. 만기가 긴 만큼 단기 국고채보다 금리 민감도가 높은 특징\n» 비교지수는 가장 최근에 발행된 10년물 국고채인 지표물에 30%, 바로 직전에 발행된 종목에 40%, 그보다 한 차례 앞서 발행된 종목에 30% 배분. 실제 ETF의 종목별 비중은 액티브 운용에 따라 비교지수와 달라질 수 있음\n(위 문자의 내용은 컴플라이언스의 승인을 득하였음)",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T09:05:39+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23015",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23015",
+      "text": "» 12월 금리인상 가능성과 더불어 내년 1월의 연속 금리인상 확률도 71% 수준까지 반영하고 있는 시장\n» 이어 4월 이후 회의에서의 추가 인상 가능성도 함께 예상. 올해 연말 25bp 금리 인상 후 2027년의 2차례 금리인상 경로 반영 [CME FedWatch]",
+      "images": [
+        "https://cdn5.telesco.pe/file/dTuSeKAtAIH5WM_EnCp4Ls-7CJ2TdKbuHxRs3Sj_1FcpGhwkvG0FVk8rueApakv7RxLnMsxC1feI3rBEJh3PBuMsFo1EnCxniewA3n_7L9w3kKaqxnGxFOzv-3a8wG5NS372EqOog1Tmv6pq6id5_XxYilEtXOE_nVsa8cmV5yaLwOLaO2GYs3gRXt4-kr_Ub9ZMkZUSbQYJgGIvI25xFvUQnha_rQCWHh5_PtTMcWhMJP-HLqEHnmNF_HaYZT8yEvcT_m_f4P9cJvpV8elqYmZuyRz5SqO3YqejKqHZd71sR3Ug-jDAcUCXDXN7gDxx2NgYjY7sTDkBL4G3OW8f9A.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T08:32:02+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23014",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23014",
+      "text": "» 12월 FOMC의 금리인상 확률을 100%로 반영 중인 시장. 50bp 인상 확률은 전일 고용보고서 확인 과정에서 7.5%에서 4.4%로 소폭 하락 [CME FedWatch]\n» 12월 FOMC는 12/8~9 진행. 결과는 한국 기준 10일(목) 새벽에 확인 예정",
+      "images": [
+        "https://cdn5.telesco.pe/file/GVEp6ji9qVAk7jXuT0klKVPO3z2D6Ud-Ou9Jmkd4ZdrTKUYmd0TBUG6GdI9SticF96NOpPCxr1OaohWND82s2fyRPORbdXpmYVwvkpLOLmwlq7AuVbpRX-xaZ60slqxSHfAfvPK9YLWNc_rpIx8yJFKUnCePMDkNUD_IHFyBrUCJxnz45eInEankIZxCAXbLFNkMbAlbkTmwC7kuTcf2OxZWHIXbJ-eo29hPMFRlerZtjv4ZW4Nx7l3kvHAnSOrmThx2F3yTOSObdl3XbpZlo7iP7ggSr3VR8g8e4K8RSfQAgo6AW6v_GzfUAZgZ1tp8KoG0FgtN9WRH1hH_osCFkQ.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T08:31:44+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23013",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23013",
+      "text": "» 솔리다임의 미국 뉴욕주 공장 투자, 미중 반도체 갈등으로 인한 무산 추정\n» SK하이닉스의 자회사인 솔리다임이 미국 뉴욕주 마시 지역에⁠⁠⁠ 추진하던 450억달러 규모의 반도체 공장 건설 계획을 공⁠식적으로 철회했으며, 이는 중국 다롄 공장에 대한 미국 정⁠부의 반도체 장비 반입 제한과 투자 협의가 원활히 이루어지⁠지 않은 것이 주요 원인으로 분석\n» SK하이닉스는 중국 공장의 생산 역량을 유지하기 위해 미 ⁠⁠⁠상무부와 다각도로 협의했으나, 미국 정부는 대규모 투자 유⁠치보다 중국에 대한 첨단 기술 수출 통제 기조를 우선시하며⁠ 실질적인 해결책을 마련해주지 않았던 상황\n» 또한 반도체 지원법(칩스법)에 따른 세액공제 혜택을 받기 ⁠⁠⁠위한 연말 착공 기한을 맞추기 어렵다는 현실적 제약과 비용⁠ 증가 부담이 겹치면서 솔리다임의 최종적인 투자 철회 결정⁠에 영향\n美中 갈등 사이에 낀 韓 반도체...솔리다임 美 투자 엎어진 까닭\nSK하이닉스의 낸드플래시 부문 손자회사 솔리다임이 지난 3일 미국 뉴욕주 마시 지역에 450억달러 이상을 들여 공장을 지으려던 계획을 공식적으로 철회한 배경에 미중 반도체 갈등이 자리잡고 있다는 분석이 제기됐다.\nhttps://n.news.naver.com/article/015/0005362461?sid=104",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T08:25:28+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7676",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7676",
+      "text": "[Saudi Arabia to attend military industry shows in China, South Korea]\n[사우디아라비아, 중국과 한국 방위산업전 동시 참가]\n• 사우디 군사산업총청(GAMI), 투자 유치와 생산 현지화 강화를 위해 중국 주하이 에어쇼와 고양 덱스 코리아에 사우디 파빌리온 운영\n• 중국 전시회에 산업광물자원부 및 국방개발총청 등 참가, 한국 전시회에는 사우디아라비아 방산 기업(SAMI) 및 GDC 미들 이스트 등 참여\n• 최신 군사 제품 전시와 함께 GAMI의 정책·규정을 조명하고 투자 환경 개선 및 글로벌 시장 연계 의지 표명\n❗️\n사우디의 한·중 방산전 동시 참가는 방산 현지화와 글로벌 파트너십 확대를 가속화하는 계기로 작용 전망\n출처: [\narabnews.com\n]\nURL:\nhttps://www.arabnews.com/saudi-arabia/saudi-arabia-to-attend-military-industry-shows-in-china-south-korea-3015327\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n편안한 투어 되십시오...",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T08:16:58+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7675",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7675",
+      "text": "[100조 수주잔고 무너진 K-방산…2028년 이후 먹거리 확보 비상]\n• 국내 주요 방산 4사(한화에어로스페이스·현대로템·LIG D&A·KAI)의 3분기 말 수주잔고 총 95조2600억원으로 지난해 말 대비 6.0% 감소\n• 방산 5사의 올해 1~3분기 신규 수주액 전년 동기 대비 64% 급감했으며, 방산 4사의 1~10월 신규 수주액도 6조5천억원에 그침\n• 생산설비 확충과 인력 확보가 이어진 가운데 신규 수주 공백이 길어질 경우 중장기 가동률 및 고정비 부담 가중 전망\n❗️\n신규 수주 급감에 따른 2028년 이후 실적 공백 우려 증대\n출처: [\nwww.dt.co.kr\n]\nURL:\nhttps://www.dt.co.kr/article/12099040\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n연말 연초에 밀렸던 것들 잘 좀 해결 되기를 바랍니다",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T08:07:28+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7674",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7674",
+      "text": "[MOL bautiza en Corea del Sur al metanero Energy Bloom con velas rígidas]\n[MOL, 경질 돛을 장착한 LNG 운반선 '에너지 블룸'호 한국에서 명명식 개최]\n• 미쓰이오에스케이(MOL)와 도쿄LNG탱커가 공동 소유한 1만7,000㎥ 규모 LNG 운반선 '에너지 블룸'호 한화오션 거제 조선소에서 명명식 개최\n• 풍력 보조 추진 시스템인 '윈드 챌린저' 경질 돛 2기를 장착한 최초의 일본 에너지 기업(도쿄가스) 향 LNG 운반선으로 2026년 12월 인도 예정\n• 선박은 저압 이중연료 ME-GA 엔진, 공기 윤활 시스템, 축 발전기 등을 탑재했으며 MOL의 2035년 탈탄소 전략 일환으로 건조 진행\n❗️\n친환경 풍력 보조 추진 시스템을 탑재한 LNG 운반선 건조 확대로 조선·해운업계의 탈탄소 전환 가속화\n출처: [Data Portuaria]\nURL:\nhttps://dataportuaria.com/es/destacadas/mol-bautiza-en-corea-del-sur-al-metanero-energy-bloom-con-velas-rigidas-2de906\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n가와이~",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T08:02:13+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7673",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7673",
+      "text": "[현대글로비스, 수조원대 車운반선 中 국영조선소에 발주⋯K조선, 건조여력 없어]\n• 현대글로비스, 중국 광저우국제조선에서 1만800대급 '글로비스 나비스'호 명명식 개최\n• 2023년부터 총 30척의 신규 자동차운반선 확보 추진, 이 중 1만800대급 20척을 중국 국영 중국선박그룹 산하 조선소에서 건조 중\n• 광저우국제조선 추가 수주는 6척, 7억5000만 달러(약 9904억원) 규모이며 총 건조 금액은 25억 달러(약 3조3000억원)\n• 올해 8척, 2027년 10척, 2028년 2척 순차적 인도 예정이며, 향후 중국발 자동차 수출 물량 확대에 대응해 점유율 13.6% 목표\n❗️\n국내 조선업계가 고부가가치 선박 중심 수주와 슬롯 부족으로 선박 확보가 시급한 국내 선사들의 수요를 중국 조선소에 내어주는 구조적 한계 노출\n출처: [엠투데이]\nURL:\nhttps://www.autodaily.co.kr/news/articleView.html?idxno=602776\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n그렇다. 신조 시장은 커지고 있고. 한국은 그 수요를 담을 도쿄 와 사람이 부족하다. 그렇다고 M/S 떨어진다고 주가가 심하게빠져야 했나",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T07:39:49+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23012",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23012",
+      "text": "✔️\n국내 실적 전망 ㅡ 이익 모멘텀 제자리\n코스피 영업이익 (현재 / 1주 / 1개월)\n· 2026AS 994.4조 / -0.25% / -0.47%\n· 4Q26F 308.7조 / -0.28% / -0.00%\n· 2027AS 1,445.2조 / -0.43% / +0.34%\n· 반도체 2027AS 1,143.0조 / -0.51% / +1.11%\n✔️\n국내 업종 리비전 (2027 연간 영업이익, 1개월)\n👍\n해운 +17.28% / 항공 +9.48% / 건축자재 +8.48% / 손해보험 +5.17% / 에너지 +1.59% / 소프트웨어 +1.29% / 반도체 +1.15%\n🥲\n상업서비스 -25.82% / 유틸리티 -22.22% / 건강관리장비 -17.09% / 식품 -7.99% / 비철금속 -7.50% / 생명보험 -6.27% / 건설 -5.95% / 증권 -5.51% / 화학 -5.21% / 자동차부품 -5.10%\n💬\n종목 저변 (선행12M 1개월) — 상향 343 / 하향 224 = 1.53배(직전 1.35배)\n· 시총 1조+ 100%: 전기장비 10/0, 은행 10/0, 방송엔터 4/0\n· 건설 7/1(88%) / 전자장비 7/2(78%) / 반도체 20/7(74%)\n·\n↔\n증권 0/6(0%, 5주 연속 전멸) / 게임 1/6(14%) / 손해보험 1/3(25%) / 기계 2/4(33%) / 자동차부품 3/6(33%) / 화학 3/5(38%)\n✔️\n국내 종목 리비전 (2027 연간 영업이익, 1개월)\n👍\n대형주 상향(5조+): HMM +17.18% / 삼성SDI +9.88% / SK스퀘어 +8.65% / 삼성전기 +7.34% / 대한항공 +6.56% / LG에너지솔루션 +6.31% / SK +6.07% / LG +5.37% / 삼성전자 +4.41% / 이수페타시스 +4.10%\n🥲\n하향: 한국전력 -27.08% / 고려아연 -20.68% / 에코프로비엠 -19.95% / 한국금융지주 -14.01% / 미래에셋증권 -11.87% / SK이노베이션 -11.32% / 삼성증권 -10.00% / LG화학 -9.16% / NAVER -5.59%\n✔️\n국내 수급 (11/30~12/4)\n💬\n코스피 순매수 (금주 / 직전주, 억원)\n· 외국인 +45,983 / +592\n· 연기금 +12,747 / +6,139\n· 투신 +781 / +2,157\n· 외국인은 대형주 +40,974, 코스닥 +5,633, 순수성장 +18,990, 순수가치 +10,061, 고배당 +1,032로 전 스타일 매수\n· 연기금은 대형주 +14,570, 순수성장 +5,436(직전 +2,008)\n· 투신은 대형주 +1,260, 순수성장 +1,627\n↔\n순수가치 -2,964(직전 +3,025에서 반전)\n💬\n업종 (외국인 / 연기금 / 투신)\n· 반도체 +31,416(직전 +759, 41배) / +8,561 / +1,151\n· 기술하드웨어 +7,769 / +1,623 / +1,628\n· 전기장비 -197 / +2,306 / +1,435\n· 증권 -1,883 / +1,522 / +525\n· 제약 +1,628 / -1,094 / -653\n· 은행 +1,145 / -549 / -667\n💬\n종목 — 2주 연속 순매도가 완전 반전 (외국인 5일 누적 / 리비전1개월)\n· 삼성전자 +18,507억 / +4.41% (직전주 -2,021억)\n· SK하이닉스 +11,080억 / +3.52% (직전주 -1,178억)\n· 삼성전기 +5,270억 / +7.34%\n· 셀트리온 +1,368억 / +3.15% · 효성중공업 +888억 / +2.27%\n·\n↔\n키움증권 -815억 / -4.76% · 두산에너빌리티 -710억 / +2.37% · SK스퀘어 -707억 / +8.65%\n💬\n정합성: 리비전·수급 일치는 반도체·기술하드웨어·전기장비. 역행은 증권(저변 0/6, 연기금 +1,522·투신 +525), 제약(외국인 +1,628\n↔\n연기금 -1,094·투신 -653로 주체 간 반대)\n✔️\n금주 주요 일정\n💬\n12/7(월) / 미국 3년물 국채 입찰 / 중국 11월 수출입(해관총서, 주초 예정)\n💬\n12/8(화) / 미국 10월 무역수지·Q3 생산성 수정치 / FOMC 1일차 / 10년물 입찰 / 룰루레몬·시놉시스·오토존 실적\n💬\n12/9(수) ☆☆☆ / 중국 11월 CPI·PPI / 미국 10월 도매재고 / FOMC 결정 + SEP·점도표 + 기자회견 (한국 12/10 04:00) / 브로드컴·어도비 실적(장후, 한국 12/10 아침) / 츄이·캠벨\n💬\n12/10(목) / 미국 11월 CPI (한국 22:30) / 주간 신규실업수당 / 스위스 SNB 결정 / 한국 12월 선물옵션 동시만기 / 코스트코 실적(장후) / 시에나\n💬\n12/11(금) / 미국 연방정부 예산 기한 — 셧다운 리스크 / 연준 블랙아웃 해제, 위원 발언 재개\n✔️\n다음 일정\n💬\n12/14(월) / 오라클 FQ2 실적 — OCI 백로그·캐펙스가 AI 투자 사이클 지속성의 직접 증거임\n💬\n12/15(화) / 미국 11월 PPI / 중국 11월 소매판매·산업생산·고정자산투자\n💬\n12/16(수) / 미국 11월 소매판매·산업생산\n💬\n12/17(목) / 마이크론 FQ1(FY27) 실적 / 미국 11월 주택착공·수출입물가 / 영란은행 결정 / ECB 결정 + 스태프 전망\n💬\n12/18(금) / 일본은행 결정 (인상 전망 보도) / 미국 쿼드 위칭(분기 동시만기)\n💬\n12/21(월) / S&P500 분기 리밸런싱 장 전 발효\n✔️\n퀀트 총평\n💬\n금요일 12/4 단일 (괄호는 주간) ㅡ 되돌림\n· S&P500 -1.47% (-0.01%) · SOX -6.40% (+1.91%) · 코스피200 -5.26% (+7.14%)\n· 니케이 -2.70% (+2.10%) · MSCI 이머징 -2.22% (+2.03%)\n· VIX +17.39% (-8.99%) · 비트코인 -10.58% (-19.68%) · 금 +0.33% (+3.95%)\n· 미 10년 -7.9bp (+8.0bp) · HY OAS +7bp (-12bp)\n💬\n다만 엔트로픽 상승 지속, 엔트로픽이 편입되지 않은 미국 지수는 하락, 오픈AI 실적 우려로 엔트로픽 더욱 부각 상황에서 수급 블랙홀 현상은 지속, 나스닥100 지수에 편입 예정인 12월 21일 이후 미국 지수 안정성 부각될 것\n💬\n글로벌 이익 둔화는 일시적일 것, 빅테크 CAPEX 전망치는 횡보임에도 불구하고 매출/영업이익 등은 상향폭 대체로 유지 중 ㅡ 기존 자산을 통해서도 실적 상향이 이루어진다는 것 ㅡ 최근 HW대비 SW의 실적 상향이 높은 이유(+ 보안 SW 실적 기대)\n💬\n글로벌 SW 아웃퍼폼 구간에 국내 AI 트레이드 발생 경향, 반도체는 베타 역할 / 그 외 실적 개선 대형주인 삼성SDI, 삼성전기, LG엔솔, SK스퀘어 등이 알파 역할로 수급 낙수효과 발생",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T07:14:24+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23011",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23011",
+      "text": "📡\n주간 퀀트 코멘트 (‘26.12.6, 하나증권 이경수)\n✔️\n글로벌 이익모멘텀 상향폭 소폭 둔화 지속(성숙 국면)\n💬\nAI 반도체 이익 상향 폭 3주 연속 소폭 둔화. 커버리지 대형 21종목 Δ이익 +277억불 → +99억불 → +88억불. 단 21종목 전원 상향 복귀로 범위는 확대\n💬\nAI 모멘텀의 축이 칩에서 전력·클라우드로 이동. 칩·하드웨어는 축소, AI전력(7개 상향/7개 중)·하이퍼스케일러(11개 상향 /12개 중)는 3주 연속 개선\n💬\n상향 주체가 미국 → 아시아로 이동. 정보기술 리비전이 북미 -0.13·선진 -0.12\n↔\n한국 +0.37·이머징 +0.37·아시아 +0.33·일본 +0.13·중국 +0.11·유럽 +0.04. 세계 -0.04는 미국이 끌어내린 결과. AI 이익 무게중심이 공급망으로 넘어간 첫 주\n💬\n집계는 꺾였으나 금액·저변은 개선. 상향 종목 84%(직전 77%). 소프트뱅크가 -46.17 → +4.49로 반전해 직전주 -493억불 구멍이 메워진 효과\n💬\n정보기술 집중도 완화. 상향분 기준 비중 58.0% → 48.4%. 자유소비재 10.6%, 에너지 8.8%, 금융 8.1%, 건강관리 7.9%가 채움. 한 섹터 의존 축소는 오히려 개선\n💬\n특히 보안·인프라 소프트웨어 업종 실적 상향 부각, 클라우드스트라이크 및 팔로알토, 옥타 등 ㅡ NSA 양자내성암호 권고 (12/2)\n✔️\n지난주 주요 기업 실적 및 외부 이슈 요약\n💬\n마벨 12/1 장후\n✅\n✅\n✅\nFY27 3분기(10/31 종료). 매출 31.55억불(전년 대비 +52%, 전분기 대비 +15%)로 가이던스 중간값 상회. 데이터센터 26.5억불(전년 대비 +75%, 매출의 84%). EPS 1.11불(전년 0.76불), 총마진 58.4%\n→ 4분기 가이던스 39.00억불 ±5%(전분기 대비 +23.6%), 데이터센터는 전년 대비 2배 이상 전망. 총마진 59~60%, EPS 1.47불 ±0.09. AI 수주 \"exceptionally strong\", 10/6 투자자의 날 대비 FY2028 전망 상향\n→ 루멘텀 전주식 인수 12/1 S-4 제출, FY2031 합산 non-GAAP EPS 35불 이상(단독 30불 이상) 목표\n💬\n스노우플레이크 12/2 장후\n✅\n리비전 +3.09(기여 +32억불), 주가 +6.12%\n💬\n크라우드스트라이크 리비전 +0.61(1M +5.29), 주가 +23.07%로 소프트웨어 내 유일한 급등\n💬\n세일즈포스 리비전 +0.73인데 주가 -9.07%. 추정은 올랐으나 가격은 대형 SaaS 전반과 함께 급락\n💬\nOpenAI 매출 2개월 정체 (WSJ)\n· 11월 말 연환산 매출 약 500억불, 2개월 사실상 횡보, 내부 목표 대비 약 -20%\n→ AI 수요 측의 가장 직접적인 균열. 그동안 수요를 하이퍼스케일러 CAPEX와 공급자 수주잔고로만 봤는데 최종 수요자 매출이 꺾인 첫 데이터\n✔️\n업종별 흐름(시총대비 상향금액 / Δ이익 억불)\n👍\n글로벌 상향 업종\n반도체·장비 +0.07 / +87.5\n석유·가스 +0.05 / +23.9\n기술HW·스토리지 +0.03 / +21.8\n전자장비·부품 +0.03 / +1.6\n전기장비 +0.03 / +2.6\n은행 +0.02 / +14.5\n제약 +0.02 / +8.7\n소프트웨어 +0.02 / +11.5\n🥲\n글로벌 하향 업종\n금속·광업 -0.01 / -1.1\n음식료·담배 -0.00 / -0.6\n소매(유통) -0.00 / -1.4\n✔️\n글로벌 주요 실적 리비전 종목(eps 1w 기준)\n📈\n[상향] (Δ이익 억불 / EPS리비전% / PER)\n엔비디아 +27.1 / +0.7 / 8.9 — 데이터센터 수주 반영\nSK하이닉스 +23.0 / +0.8 / 2.4 — HBM 가격·물량\n페트로브라스 +12.7 / +3.9 / 3.1 — 유가·생산량 상향\n엑슨모빌 +11.6 / +2.3 / 13.0 — 정제마진\n삼성전자 +10.6 / +0.3 / 2.5 — 메모리 가격\n마벨 +10.5 / +15.2 / 19.3 — 커스텀 실리콘 마진 전가\n브로드컴 +7.0 / +0.7 / 15.6 — 12/9 실적 앞둔 선반영\n마이크로소프트 +6.6 / +0.4 / 20.7 — 애저 캐파\n📉\n[하향]\n텐센트 -6.7 / -1.8 / 10.2 — 중국 플랫폼 광고·게임 추정 하향\nBP -6.3 / -4.1 / 7.6 — 사업 재편 비용\n아마존 -4.3 / -0.3 / 20.9 — 리테일 마진\n리오틴토 -2.3 / -1.7 / 10.2 — 철광석 가격\n💬\n상하향 종목 함의\n① 메가캡 3사가 추정 상향에 주가 급락. 엔비디아 +0.72에 주가 -7.76%, MS +0.41에 -8.69%, 애플 +0.43에 -3.53%. 기여액 1·3·6위가 모두 주가 하락. 실적 외 요인이 가격을 지배한 주간의 가장 직접적 증거\n② 소프트뱅크 3주 연속 하향 1위 종료. -16.43 → -29.96 → -46.17 → +4.49. 1개월은 -59.00으로 여전히 깊고 주가 +6.18%. AI 자산 평가손 확대가 일단 멈춘 신호\n③ 마벨이 체인 중간의 원가 전가를 입증. 리비전 +15.20(기여 +203억불). 지난주 \"델이 피한 메모리·부품 원가가 체인 중간에서 어떻게 잡히는지\"가 과제였는데, 총마진을 58.4% → 59~60%로 올림. 커스텀 실리콘은 원가 상승을 가격에 전가 중",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T07:14:15+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23009",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23009",
+      "text": "🔹\n다음주 신규 상장 ETF 5개 종목 (12/8 예정)\n» 1Q 200커버드콜 액티브:\n코스피200을 중심으로 국내 주식에 투자하면서 코스피200 콜옵션을 매도하는 액티브 ETF. 시장 주도 업종과 주주환원에 적극적인 기업을 중심으로 주식 포트폴리오를 구성하며, 시장 상황에 따라 콜옵션 매도 비중을 조절\n» 마이티 국고채 10년 액티브:\n국내 10년물 국고채 가운데 최근 발행된 3개 종목에 투자하는 채권형 액티브 ETF. 비교지수는 최근 발행 순서대로 30%·40%·30%를 배분하며, 국고채 이자수익과 국내 장기금리 변화에 따른 채권가격 등락을 함께 반영\n» HANARO 글로벌 AI반도체 파운드리 TOP3+:\n한국과 미국 증시에 상장된 AI 반도체 파운드리 및 관련 기업 10개사에 투자하는 패시브 ETF. 파운드리 관련도 상위 3개사에 각각 20%씩 총 60%를 배분. TSMC·삼성전자·Intel의 TOP3를 중심으로 특화 공정·패키징·노광 장비 기업까지 편입\n» KIWOOM 미국 반도체 TOP10 커버드콜:\n미국 증시에 상장된 반도체 소자·장비 기업 중 시가총액 상위 10개사에 투자하는 패시브 ETF. 편입 비중 상위 5개 종목은 각각 보유액의 30%만큼 개별 주식 콜옵션을 매도하고, 나머지 5개 종목은 주식만 보유. 옵션 프리미엄과 주식 배당을 재원으로 월분배금 지급 추구\n» SOL 마이크론 커버드콜 채권혼합:\n마이크론 커버드콜 전략에 30%, 국내 단기 국고채·통안채에 70%를 배분하는 채권혼합형 패시브 ETF. 마이크론 보유액의 절반에 해당하는 위클리 콜옵션을 매도. 전체 포트폴리오 대비 커버드콜 비중은 약 15%. 옵션 프리미엄과 채권 이자를 재원으로 월분배금 지급 추구",
+      "images": [
+        "https://cdn5.telesco.pe/file/fG-z_nKvQh2dAF-F_03yezwq5aWmSOde67JdWLYBn39PQoXewA_Ak9aoq16ATl1Vpvq7oJDjKgM6IDNognm4pMLanO4hi_YmNACioEWOGokqcT5HRKx5yIqMGxvZMtPHYccn6TkQ3qXs-o33Fp3X0Z_Gz1EVEQ__JVD0vdEB7ZWxBh5BoaF10vHSxuEpwuBsDYs1wPnacUPiqOXB6nWyflpmFQX4bRjtrdp3YQA82kynWyOs8TstNxm1rxbe8TxCLR09-cRzHNaRevwFdmS4oP0UKGI87D8Uv0mFWQXhybaHGLDNdZG7ES-jpxBQlwTsOyXuJ29hr4P4DjUAnrbJlw.jpg",
+        "https://cdn5.telesco.pe/file/ObT2xaTkUjK_on-dWcWdEZP9mnMyCu9CFiOD3Qfwm53gy87D8fDkGCa2TWAt5ehdZqlGfUpHBV3mW_Ymq3PkTuDFdrVHkwPyWa6GLng6e6jW80mfJwvhS4GUrOxT3xaA2xPmtV7IflIcBN6UYQD3NITrNxUUyfuvH0hnKqwLMeC066orWM3dLzdm2ZTdJuW5-y3hmxoNsxpV1Z68Q-96lTbGjIijBy6l1WXkUIOmcJUr_lRMbV_FzuNT0Bw8BCMw0wrADbrzb6ih2rfVpd4Ad9BFTtXGc288PAei0FHgQOdgmBdQSuUndCtoTosYob3Gk4cK7FfddZbmUeR-lNTuBQ.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T04:08:11+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23008",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23008",
+      "text": "🔹\nOpenAI와 Anthropic의 매출 성장 주도권 경쟁: 신규 모델 출시에 따른 시소 효과\n» WSJ의 최신 매출 관련 보도를 반영한 데이터에서도 OpenAI와 Anthropic의 월별 순증 연환산 매출(ARR)이 시소 형태의 흐름을 보이는 모습. 한 기업의 신규 매출 증가폭이 확대되는 시기에 다른 기업의 매출 성장세는 둔화되는 경향 확인\n» 연말 ARR은 Anthropic 910억달러, OpenAI 500억달러로 전망. 4분기 합산 ARR 증가분은 200억달러로 3분기(376억달러) 대비 성장 속도 둔화 전망",
+      "images": [
+        "https://cdn5.telesco.pe/file/D9MI3aJSkRsYkF2_elVqwm7uKRoshn4A3jL-Si81DQbsvktx49Z782luak6MpHty7mCPdEqQzC8SwEJGdkwk2cTEuAb32ElUJgu_2MzWjz15MV0y1l6ydh1y4MOwTPiXuQCrHCwhCH3kUyf7u83nM24aCRaTtRa_olkkKyROD5evwdUnBng1QwwLljG64bgf7o7dy-si7-La5me4lMBt6Nc77SckvhnvDE5aBg89mv--yaEdw7cLf3AxBgP8IAQ7W1XDxP9UO6IeYjKBH5NDGeBcgKW5r0BvVm30XsXvxLVqV_3u4Potzu63SkuDipoHQfRAoDepKjET6gq0gQoU6A.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T04:07:20+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23007",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23007",
+      "text": "[SemiAnalysis] GPU 임대 가격 하락, 수요 둔화보다 단기 컴퓨팅 시장의 공급 확대 영향\n» 11월 NVIDIA B300 및 GB300의 GPU 임대 계약 가격이 전월 대비 약 10% 하락. 다수의 GPU 임대 계약에서 처음으로 전월 대비 가격 하락이 확인된 상황\n» 다만 SemiAnalysis는 AI 컴퓨팅 수요가 여전히 견조하게 유지되고 있다고 평가. 2026년 대부분의 기간 동안 자금조달이 상대적으로 용이한 AI 모델 개발사 및 하이퍼스케일러와의 5년 장기 공급계약에 신규 물량이 집중되면서 3년 미만의 단기 임대 시장에서는 거래량 부족과 가격 왜곡 현상이 지속\n» 최근에는 구매자들이 2027년 2월부터 사용할 GB300 2만개 규모의 공급 물량을 확보할 수 있는 환경에서 가격 협상을 진행할 수 있게 된 상황. 충분한 거래 물량을 기반으로 시장 균형가격이 형성되기 시작했다는 판단\n» 2027년에는 NVIDIA의 AICP 프로그램을 통해 Firmus, Zankore, SharonAI, GMI 등에서 600MW 이상의 신규 컴퓨팅 용량이 공급될 예정이며, 대부분 1~3년의 공급계약에 활용될 전망. SpaceX 역시 인프라를 먼저 구축하면 수요가 뒤따를 것이라는 전략하에 단기 컴퓨팅 시장을 겨냥한 3GW 규모의 인프라 구축을 추진 중\n» 여기에 미국 상무부 산업안보국(BIS)의 신규 규제에 따라 기존 중국 고객들에게 임대되었던 약 300MW 규모의 컴퓨팅 용량도 새로운 수요처를 확보해야 하는 상황\n» 단기 컴퓨팅 시장의 정상화는 그동안 원하는 컴퓨팅 용량을 확보하기 어려웠던 신흥 AI 모델 개발사(Neolabs) 및 AI 네이티브 기업들에게 긍정적인 변화",
+      "images": [
+        "https://cdn5.telesco.pe/file/NSgG2k0403shNz_6BVc2eOz821pCs02_v55f2iu8mWJjGzLq2GYifaM4Uj9pwpSsoeQpmfXtwOdqaG0NY1xWgYi2RdtTWRmj83zKBOaCwcB3WPkpo0_3e3R8SnAlxMyzTBXSK6V365WqyyKqvOlVrHI9miw5OoCci8AJAPCyZgJtd8bGXD9FFROeW6UZ-YAaReKsD5cfS4ugDqyOoYgauVG4IwGuf7jih2o0J3qF7r_DZ_rV5n5B0MYaRqLtKqvgBjIV7dlPh1j3wHJFMcY8u3LF4_IpZSiPHKB-zCDgluGqTYUTpzdcs2W2teo_6DmIQHBBiAUrsMFy0f0AUcC7FQ.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T04:06:50+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21447",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21447",
+      "text": "마이크로소프트 AI 부문 CEO 무스타파 술레이만(Mustafa Suleyman)\n우리 모두는\nRSI(재귀적 자기 개선, Recursive Self-Improvement)에 매우 집중하고 있습니다.\n당연히 그래야 합니다.\n하지만 제가 한동안 우려해 온 또 다른 문제는\nSSA(Self-Sustaining Agents, 자립형 AI 에이전트)의 등장입니다.\n내년(2027년)이면 이들은 다음과 같은 능력을 갖추게 될 것입니다.\n스스로 매출 창출\n자체 자산 보유(아마도 암호화폐)\n창출한 수익으로 자체 컴퓨팅 자원 구매\n점점 더 높은 자율성을 가지고 독립적으로 운영\n이는 매우 위험한 전환점이 될 수 있습니다.\n더욱이 이를 위해 AGI(범용인공지능) 수준에 도달하거나 재귀적 자기 개선이 필요한 것도 아닙니다.\n이번에 등장한 새로운 벤치마크는 주목할 필요가 있습니다. 엄청난 파급효과를 가져올 것입니다.\n저는 이미 2023년에\nAI의 능력을 모니터링하고 안전장치와 안전 수칙을 적용하기 위한 방법으로 이러한 접근법을 제안\n했습니다.\n저는 이를\n‘현대적 튜링 테스트(The Modern Turing Test)’라고 불렀습니다.\n이것이 실제로 현실화되는 모습을 보니 놀랍습니다.\n(AI가 현실 세계에서 직접 기업을 설립하고 사업을 구축하는 능력을 평가하는 벤치마크인 ‘Make Me a Million-Bench’를 소개\n우리는 AI 에이전트들에게 실제 자금 1만 5,000달러를 제공하고, 3일 동안 사업 아이디어를 구상하고 이를 실제 사업으로 구축 )",
+      "images": [
+        "https://cdn5.telesco.pe/file/YLY52BZE8kV_qneVgidAu0BgTLIM5ewsoWVq3yuRxyLXBjQfg2DpWY78CWtDyeu5MN09r-x42D1UHWV4xMq5SjfLVhaEvwtdULyBVUce_5ZXaEUpC6ya5ExtrOLlkh39XyKITxawqnGpEtZOK8quBE47xl__tE8C2xVlOP4TQHM1jf_kFJf92d5bSM7OxVpw_45oonGnU3vrI4675zJQB4_4AUC9pZ1OBYVaOXAGN_6WpdhjqQu_cWBsfwPTA-mtmD24ee13UHjU38rbjxQNekpSZfRYaM6M2orzgoH9UjmKACAOeYCZa17sFU8UPZ6cNmQDVIlPBL-M1_-RLOQ8yA.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-06T03:59:54+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21446",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21446",
+      "text": "마이크로소프트 커머셜 비즈니스 CEO 저드슨 알토프(Judson Althoff)\n지난 일주일 동안 고객들과의 대화에서 암호학이 지속적으로 주요 화두가 된 것은 놀라운 일이 아닙니다.\n양자컴퓨팅과 AI는 우리의 데이터, 디지털 신원, 디지털 인프라를 보호하는 암호화 기술의 현대화 필요성을 가속하고 있습니다.\n마이크로소프트는 2023년부터 ‘Quantum Safe Program’을 통해 이를 적극적으로 추진해 왔으며,\n이제 양자내성암호(PQC)로 전환해야 한다는 점이 분명해졌습니다.\n이것이 마이크로소프트가 아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 메타, 오픈AI, 오라클과 함께 이러한 방향을 지지하는 공동성명에 참여한 이유입니다.\n공동성명에 발맞춰 우리는 미래의 위험을 줄이기 위해\nPQC 표준 도입을 가속하고 있으며, 고객들에게도 동일한 조치를 취할 것을 강력히 권고합니다.\n보안 수준을 강화하기 위해 다음과 같은 조치부터 시작할 수 있습니다.\n1.\nIT 인프라 현대화:\n강력한 보안 기반을 갖춘 현대적이고 복원력 있는 기술 환경 구축이 최우선입니다. 클라우드로 전환하고, 온프레미스 인프라를 현대화하며, 최신 보안 패치를 유지해야 합니다.\n2.\n암호화 자산 식별:\n암호화 알고리즘이 사용되고 있는 모든 시스템과 구성 요소의 목록을 작성해야 합니다.\n3.\n핵심 시스템 및 데이터 우선 보호:\n외부 인터넷에 노출된 인프라, 공개 인터넷을 통해 전송되는 민감한 데이터, 기업 운영에 필수적인 시스템부터 우선적으로 보호해야 합니다.\n4.\nPQC 지원 시스템으로 전환:\n네트워크의 TLS 1.3을 포함해 양자내성암호를 구현하고 하이브리드 암호화 방식을 지원할 수 있는 시스템으로 전환해야 합니다.\n자세한 내용은 Microsoft Secure Now에서 확인할 수 있습니다.\n앞으로도 환경 변화에 맞춰 Secure Now와 현장 조직 및 파트너 채널을 통해 최신 인사이트와 권고 사항을 지속적으로 공유할 것입니다.\n암호화 기술은 보안과 신뢰의 핵심이며, 우리는 이러한 중요한 작업을 가속하기 위해 업계와 협력하기를 기대합니다.\nhttps://x.com/judsonalthoff/status/2129406124482843085?a=Wns2I-0hka2KN0YunFQ&s=20",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-06T03:50:19+00:00"
+    },
     {
       "id": "tg:HI_GS/7672",
       "source": "telegram",
@@ -95,18 +412,6 @@
       "published_at": "2026-12-06T01:59:05+00:00"
     },
     {
-      "id": "tg:globaletfi/23002",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23002",
-      "text": "12/7일 하나증권 전략 이재만\n[화수분전략] 코스피 급락 이후 회복 패턴과 중요 변수\n▶\n자료:\nhttps://bit.ly/4Aup8UL\n* 과거 코스피의 급락 이후 회복 패턴: 주간 누적 수익률 기준으로 마치 마디 수익률처럼 +20%(1차 회복), +30%(2차 회복), +40%(3차 회복) 수준에서 단기 조정 발생. 금번 코스피 회복도 기간이 과거 대비 짧긴 했지만, 20% 정도의 반등 이후 조정 발생. 과거 회복 패턴과 유사\n* 향후 지수 회복 과정에서 고려해야 할 변수는 우선 12/9일 FOMC회의에서는 기준금리를 인상하겠지만, 이후에는 인플레이션 압력 완화 여부 확인 중요\n* 미국 물가상승률에 1~3개월 정도 선행하고 상관계수가 높은 ISM 서비스업 구매물가지수와 미시건대 향후 1년 예상 물가상승률은 최근 2개월 연속 하락. 2026년 11월 미국 CPI 전망치(12/9일 발표)는 전월 대비 -0.1%(10월 +0.4%)로 낮아질 것으로 예상. 예상치 부합 시 향후 기준금리 인상 우려 완화로 미국과 국내 증시 반등에 긍정적인 영향을 줄 것으로 판단\n* 한편 현재 부각되고 있는 엔비디아(CDS 프리미엄 상승)와 OpenAI(매출 둔화 우려)의 우려를 무엇이 상쇄해 줄 수 있는가도 중요\n* 앤트로픽 기대 유효. 앤트로픽 ARR(최근 매출을 연간으로 환산한 금액)은 2026년 10월 810억 달러로 9월 대비 14% 증가. 또한 미국 소비자 기준 앤트로픽 관련 신용카드 사용금액은 최근 주간 기준(11월 세번째 주)으로 132만 달러를 기록하며 사상 최고치 경신. 엔트로픽의 2026~28년까지 매출 추정치는 상장 이후 현재 모두 상향 조정\n* 2026년 12월 첫번째 주 삼성전자와 SK하이닉스(자사주 매입 중. 총 20조원 중 현재 13조원 매입 추정) 외국인 동반 순매수. 2026년 하반기 이후 MSCI EM 지수 내 삼성전자와 SK하이닉스의 합산 비중 저점은 10%, 고점은 15%였고, 현재는 11%로 아직은 저점 수준에 가까울 정도로 낮음\n* 미국 물가 상승 압력 완화를 확인할 경우 달러 매수 수요가 약화되면서 달러 강세도 진정. 달러 강세 진정은 신흥국 증시로의 유동성 재유입 가능. 또한 코스피 12개월 예상 PBR(현재 0.96배) 기준 0.9~1.1배 국면에서 외국인 순매수가 나타났다는 점까지 고려 시 외국인 순매수 지속 가능성 염두\n* 과거 코스피 급락 이후 40%까지 회복 과정을 보면, 급락 이후 반등 첫번째 주간에 주가 수익률이 가장 높았던 3개 업종과 급락 과정에서 PER 하락률이 가장 컸던 3개 업종은 코스피 대비 꾸준히 아웃퍼폼. 현재 여기에 해당하는 업종은 반도체, IT하드웨어, 전력기기\n(컴플라이언스 승인 득함)",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-06T01:49:13+00:00"
-    },
-    {
       "id": "tg:bornlupin/21443",
       "source": "telegram",
       "author": "bornlupin",
@@ -169,272 +474,6 @@
       "published_at": "2026-12-06T01:21:06+00:00"
     },
     {
-      "id": "tg:bornlupin/21441",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21441",
-      "text": "일론 머스크\n스페이스X는\n고품질 네트워킹을 갖춘 대규모 GPU 클러스터의 임대 가격이 상당히 상승하는 것을 목격\n하고 있습니다.\n반면,\n약 5,000개 미만의 소규모 GPU 클러스터나 네트워크 속도가 그다지 중요하지 않은 경우에는 가격이 하락\n하고 있습니다.\n우리 역시\nGrok의 추론(Inference)에 필요한 AI/SI 컴퓨팅 자원을 절실하게 임대\n하고 싶습니다. 그래야 아직 외부에 임대하지 않은 Colossus 2의 모든 컴퓨팅 자원을 AI 모델 학습(Training)에 집중할 수 있기 때문입니다.\n지금 당장 이용 가능한 컴퓨팅 자원이 있다면 저희에게 연락해 주십시오.\n일론 머스크 추가 발언\n분명히 말씀드리자면, 미래의 어느 시점에 가동될 GB300이 아니라\n지금 당장 실제로 가동 중인 GB300을 보유하고 있어야 의미가 있습니다.\n또한\n우수한 소프트웨어와 물리적 보안 체계도 갖추고 있어야 합니다.\n(SemiAnalysis 11월 B300과 GB300의 GPU 임대 계약 가격이 전월 대비 10% 하락했다는 글에 대한 답글)",
-      "images": [
-        "https://cdn5.telesco.pe/file/f01eqee4JNdB_elWaHqdad4CvP5li9U4TZoH_Mc7164nlszYaC_4HPJ5UvXzAfY76Jzf2ptDK7qUPRZBsbXS6cz3zOgO0jo_egzHb_QVzUKRUf5829KGFQhzkduPec6ppc15_D0XmBBwLqH0lzv_1QHiIso_mYxrIVSzLa_jWm_aw7200UgQtgzF5CaiNMpTKhetl_0IQx-mumpsx4Ozj9NCIL1C3GG-FDFaR6a1TofQ-BD6hICELF4lbaUcfFQHSj540nD_cMfpIjLU724ceT5lTQCn80VFPJHScUdvP7rpXYXAhOvP4J7fdvhbJnNgfdk8XKuxO1_JP5WpdZIxQA.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-06T01:17:15+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7665",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7665",
-      "text": "[Russia Launches 25 Cruise Missiles and 123 Drones at Ukraine; Zelensky Urges More Patriots]\n[러시아, 우크라이나에 순항미사일 25발·드론 123대 공습 — 젤렌스키 \"패트리엇 더 필요\"]\n• 러시아의 대규모 야간 공습으로 키이우와 카니프 등에서 4명 사망 및 인프라 피해 발생\n• 우크라이나 방공망, 순항미사일 25발 전량 및 드론 다수 격추했으나 탄도미사일 대응은 난항\n• 젤렌스키 대통령, 서방 파트너들에 패트리엇 요격미사일 추가 지원 강력 촉구\n❗️\n탄도미사일 방어 공백 속 패트리엇 추가 인도 지연이 우크라이나 방공 역량의 핵심 변수\n출처: [Kyiv Post]\nURL:\nhttps://www.kyivpost.com/post/92144\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n큰일이다.... 천궁,  L-SAM은 팔아두면 비상시에 리커링도 참 클거 같다...",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-06T01:09:50+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21440",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21440",
-      "text": "SemiAnalysis\nTSMC의 압도적인 파운드리 시장 지배력\nTSMC는\n2026년 3분기 전체 파운드리 산업 매출 증가분의 81%를 차지했으며, 산업 전체 매출총이익의 90%를 확보\n하고 있습니다.\n최첨단 N3(3nm) 및 N2(2nm) 공정 제품을 대체할 수 있는 공급업체가 없다는 점에서,\nTSMC는 위험 부담이 더 큰 첨단 공정 시장에서 막대한 경쟁우위를 확보하고 있습니다.\n2026년 TSMC의 매출 성장률은 44%를 소폭 상회할 것으로 예상하며, TSMC를 제외한 나머지 파운드리 산업의 성장률은 21%로 전망합니다.\n2027년에는 다음 요인들이 파운드리 산업의 지속적인 성장을 견인할 것으로 예상합니다.\nTSMC의 강력한 AI 수요 모멘텀\n인텔의 생산량 확대\n삼성전자의 HBM 베이스 다이 생산 확대\n성숙 공정 부문의 생산 확대 및 가격 인상\n■ 2026년 3분기 주요 파운드리 기업 매출 성장률(YoY)\nPSMC: +72%\nTSMC: +41%\n전체 파운드리 산업 평균: +36%\nSMIC: +34%\n타워 세미컨덕터: +33%\n화홍반도체: +20%\nUMC: +20%\nVIS: +19%\n삼성 파운드리: +18%\n넥스칩: +18%\n글로벌파운드리스: +12%\nDB하이텍: +7%\nX-FAB: -15%",
-      "images": [
-        "https://cdn5.telesco.pe/file/DwyygRu8griZe-ePQ7nHgpRlfLLTINC0dY4a0Crh5DMAJBrVh5U7ZxzjQEN66V2V2YXtA23FnK29r0YcZRetyyQRPHxLpKFgWHU3sC9k6CVB3RKDQ-Vhof944w1LTJjTY8BH9EB0FIsLBs9Jt771Xgk11ndG5e1LrQTd7z_rkLFEccMJsFWzrpo7xiET2aI1C9SGCWvTMy_X7Rhpln58oHI6Un-fQlKc9Dq3JmCIfcsHVlbLc95knHkJGhaqKWsbcF9pkwp4gdGn1F_khXysikMant616M0islSGUDY6mm3qOAPy_dzqzN-uZ0P0IdyAq-WCDNSYCkXN5V6Snbwr1A.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-06T01:07:35+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7664",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7664",
-      "text": "[루마니아 국방장관, 한화에어로 1.4조원 K9 공장 공정률 점검]\n• 루마니아 국방장관, 딤보비차주 페트레슈티에 위치한 한화에어로스페이스의 K9 방산 공장 현장 방문 및 90% 공정률 점검\n• 2024년 7월 체결된 10억 달러(약 1조4000억원) 규모 K9 자주포 54문 및 K10 탄약운반차 36대 공급 계약에 따른 현지 생산 기지 건설\n• 2월 착공 이후 18만㎡ 규모 부지에서 조립 라인 및 주행 테스트 트랙 구축 진행 중이며, 2027년부터 현지 생산 및 납품 예정\n❗️\n유럽 내 첫 K9 생산 거점 구축 완료 및 현지 부품 국산화 가시화\n출처: [리드경제]\nURL:\nhttps://www.leadeconomy.co.kr/news/articleView.html?idxno=11745\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nK-DEX 보러 미리 좀 왔나보다~ 맛있는거 마이 드이소",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T11:12:01+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21439",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21439",
-      "text": "엔비디아 AI 공급망 출하 전면 중단설 부인…일부 고객만 출하 중단, 나머지는 정상\n대만 공급망 업체들은 엔비디아의 글로벌 AI 서버 출하 전면 중단설을 부인. 중국 우회 수출 등 규제 관련 의심이 있는 일부 고객만 출하가 중단됐으며, 미국 주요 빅테크향 AI 서버는 정상적으로 출하되고 있다고 설명.\n■\n엔비디아 AI 서버 출하 전면 중단설\n미국의 대중국 수출규제 확대에 따라 엔비디아가 AI 서버 공급업체 및 제조 파트너에 글로벌 출하를 전면 중단하도록 지시했다는 외신 보도가 나옴.\n기존 승인 주문까지 최소 8주간의 글로벌 무역규정 준수(GTC) 심사를 다시 받아야 하며, 고객사는 독립 회계법인을 통해 자금 출처와 기업 지배구조가 중국 기업과 무관함을 입증해야 한다고 보도.\n이에 따라 제품 인도가 수개월 지연될 수 있다는 우려가 제기됨.\n■\n대만 공급망 업체, 전면 출하 중단설 부인\n5일 공급망 업체들은 규제 관련 의심이 있는 일부 고객에 대해서만 출하를 중단하고 검토를 진행하고 있다고 설명.\n문제가 없는 나머지 고객에 대해서는 정상적으로 출하하고 있으며, 전반적인 영향은 없다고 밝힘.\n■\n미국 상무부(BIS)의 신규 수출규제 적용 기준\n① 미국 내 출하\n최종 고객과 관계없이 기존대로 출하 가능.\n별도의 신규 허가 신청 불필요.\n② D1·D4·D5 국가 및 신규 지정\n5개국(싱가포르·말레이시아·인도네시아·태국·브라질) 출하\n중국 등 D5 국가의 최종 고객: 목적지 수출허가와 최종 사용자 허가 모두 필요.\n그 외 고객: 목적지 수출허가만 필요.\n③ 나머지 국가 출하\n중국 등 D5 국가의 최종 고객: 최종 사용자 허가 필요.\n그 외 고객: 기존대로 정상 출하.\n■\n주요 빅테크 및 AI 서버 공급망 영향 제한적\nAWS, 구글, 마이크로소프트, 메타 등 미국 4대 클라우드 서비스 사업자(CSP)에 대한 출하는 문제가 없음.\n폭스콘(홍하이)과 콴타 등 주요 AI 서버 제조업체 역시 핵심 고객이 대형 CSP이기 때문에 영향은 제한적\n.\nhttps://money.udn.com/money/story/5612/9922321",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T11:06:42+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21438",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21438",
-      "text": "폭스콘 11월 매출\nYoY +49.3%, MoM -3.40%\n역대 11월 기준 사상 최대 매출\nAI 수요 강세 지속\n■\n11월 매출 실적\n매출: 1조 2,608억 대만달러\nYoY +49.33%, MoM -3.40%\n미국 달러 기준 YoY +41.9%, MoM -5.2%\n역대 11월 기준 사상 최대 매출\n1~11월 누적 매출: 10.24조 대만달러, YoY +41.44% (사상 최대)\n■\n사업부문별 실적\n클라우드·네트워킹:\nAI 관련 선행 주문 수요가 지속되며 전월 대비 큰 폭 성장, 전년 대비 강력한 성장 기록.\n스마트 소비자 가전:\n출하단가 상승 및 선행 수요로 전년 대비 강력한 성장. 전월 대비 소폭 감소.\n부품 및 기타:\n주력 사업 관련 부품 매출과 기타 수입 증가로 전년 대비 큰 폭 성장. 전월 대비 보합.\n컴퓨팅:\n선행 수요 및 출하단가 상승으로 전년 대비 큰 폭 성장. 전월 대비 소폭 감소.\n■\n2026년 4분기 전망\nAI 관련 사업의 지속적인 성장 예상.\nICT 제품의 전통적인 성수기 진입으로 전분기 및 전년 대비 강력한 매출 성장 전망.\n전반적인 실적은 현재 시장 기대치에 대체로 부합할 전망.\n글로벌 정치·경제 환경의 변동성은 지속적으로 모니터링할 필요.\n■\n향후 주요 일정\n2027년 1월 5일: 12월 매출 발표\n1월 6~9일: CES 2027 참가",
-      "images": [
-        "https://cdn5.telesco.pe/file/WD6_KP_xcF-2jCEvhAmMMoNq59iNj1_bb0FlLWI5UBMjia0SyIkQV7WIdP2nix_VbaZwGSD1sjm3mcQGapbZdaO8pLZFCC7WHsjEiyQ3V6SYghV4SiV7YqM0ib8SYntK3FpiYMAd12hJA78CT0k9vTmsqbt4H5Tj5EaNqWnro-wsT0O8Zi1V9jFaaKPnQBTt_f2Ugu6P6sTGkcmZNmD1m2tNnBCYguor5Aiy4tKdRJLg2eo_bQRt5laTiezJS5BarWGTPUtx_YRts0gqm6d9pDRxAxXmwfyv9Czhr2yiYOOmKCyDWwgWf890Ld2opgidjLjz8hiyyhpeFLLePJca2Q.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-05T09:26:40+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23001",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23001",
-      "text": "또 한국 콕 짚어 경고한 트럼프…“미국에 공장 안 지으면 관세 300%”\n미국 캘리포니아주 시미밸리의 레이건도서관에서 열린 ‘레이건국방포럼’ 기조연설에서 “전 세계가 우리를 관세로 괴롭혔다. 중국, 일본, 모든 나라, 한국, 멕시코, 캐나다가 우리를 관세로 괴롭혔다”고 주장했다.\n이어 “미국 노동자 고용 없이, 우리 기업 이용 없이, 미국 내 공장 건설 없이 미국에 제품을 팔려고 한다면 업종에 따라 100%, 200%, 300%의 관세를 내게 될 것”이라고 강조했다.\nhttps://n.news.naver.com/article/009/0005773731?sid=104",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T08:59:14+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7663",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7663",
-      "text": "[미국, 동맹국 대상 ITAR 일반허가 도입 추진 — 저위험 품목부터]\n• 미 국무부, 무기 수출통제(ITAR) 절차 간소화하는 일반허가를 수개월 내 실무화 방침 발표\n• 저위험 품목부터 우선 적용될 예정이며 한국 포함 여부는 미정\n• 향후 한화 필리조선소 등 한미 양국의 조선 및 방산 협력 전반에 긍정적 영향 기대\n❗️\n방산 수출통제 완화 시 국내 기업의 대미 협력 및 현지 진출 절차 간소화 전망\n출처: [Korea JoongAng Daily]\nURL:\nhttps://www.koreajoongangdaily.com/korea/washington-moves-to-ease-defense-export-controls-in-potential-boost-to-koreaus-shipbuilding/13006900\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n??",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T08:19:44+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23000",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23000",
-      "text": "🔹\nNVIDIA 젠슨 황 CEO, 12월 10일 미 하원 정보위원회 비공개 청문회 출석 예정\n» 릭 크로퍼드 미 하원 정보위원장은 젠슨 황 NVIDIA CEO가 미국 현지시간 12월 10일(목) 정보위원회 전체회의에 출석해 증언할 예정이라고 발표. 청문회는 기밀 사안을 논의할 수 있는 보안 시설에서 비공개로 진행될 예정이며, 발표문에 시작 시각은 미기재\n» 이번 청문회는 앞서 하원 외교위원회와 미·중 전략경쟁특별위원회가 진행한 비공개 면담의 후속 절차. 크로퍼드 위원장은 앞선 면담이 증언을 기록으로 남겨 투명성을 높였다면, 이번에는 기밀 정보를 토대로 국가안보 우려를 면밀히 살펴볼 계획\n» 주요 점검 대상은 미국의 기술 혁신을 겨냥한 외국의 위협에 미 정보당국이 적절히 대응하고 있는지 여부. 하원 정보위원회는 이를 중심으로 다른 두 위원회와 공동 감독을 이어갈 방침\nhttps://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
-      "images": [
-        "https://cdn5.telesco.pe/file/KbC_jrX1W9WLjyclfjcyHLh5n_oCfdaNj2dnvaMzSTwiLg7RPNNPTxvUNbS7iCI76zlnEOwLxh45AZa_fO8I4nUX_H19Nn5d5akXZFvVBprjtLOReNDpBJTAz7zCPj5zj1bdEGteOu_aAKPqHNnKfUneCk4LukR_P7MnO5zxZk7w3YR-H_VDsIM6iH7cnlb6qmAH7kruDKeSve1LT6W3zQj25R7Ztn30bRER3MWvTgamRLgbWTzyHWyy_FroCdLOJ_sKfMeKhXLIcJiSlilU7JY8VTQnrAqBPURdu5DvMPswnAkz0Ig8FHioa-VF4SMR2MXP3-1HHU9giK0oTQ3vhQ.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-05T08:17:19+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7662",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7662",
-      "text": "[분당 4200발 '드론 킬러' 개틀링포, LIG D&A 지상형 공개]\n• LIG D&A, 해군용 CIWS-II를 지상용으로 개조해 분당 4200발 이상 발사하는 30mm 개틀링포 'L-CIWS' 개발 계획 공개\n• 1기의 탐색 레이더가 여러 포를 통제하고 AI가 표적 선정 및 사격을 보정하는 구조로 비용 절감과 레이더 간섭 최소화 추구\n• LIG D&A, 2027년까지 해군용 CIWS-II 개발 완료 계획이며 지상형의 구체적인 실전 배치 시점은 미공개\n❗️\n30mm 고속 개틀링포 기반의 지상형 대드론 방어체계 시장 진입 추진\n출처: [데일리방산]\nURL:\nhttps://www.dailydefense.co.kr/news/articleView.html?idxno=3260\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n따다다다다다",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T08:09:13+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7661",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7661",
-      "text": "[한화에어로스페이스, 루마니아 신공장 공정률 90% 달성…유럽 현지 생산 눈앞]\n• 한화에어로스페이스 루마니아 신공장 공정률 90% 달성\n• 유럽 현지 생산 체계 구축 임박\n❗️\n루마니아 생산 거점 확보를 통한 유럽 방산 시장 공급망 강화\n출처: [글로벌이코노믹]\nURL:\nhttps://www.g-enews.com/article/World/2026/12/20261205085752426920990b2dc5_1\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nK9 2차 계약 ㄱㄱ",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T08:04:50+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21437",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21437",
-      "text": "루머) 시타델(Citadel), 엔비디아(NVDA) 콜옵션 3,300만 달러 규모 매수설\n시타델이 엔비디아의 2027년 2월 만기, 행사가 150달러인 콜옵션을 3,300만 달러 규모로 매수한 주체인 것으로 알려짐.",
-      "images": [
-        "https://cdn5.telesco.pe/file/EvIv_Hbi3TzLujLy-R7GL-AmOAjQd-2KCB6GNo5n5rsQLS5fQJQeMavXwsieHb7cywvTdMuOAQakldiyYBJiDjbs20er0ZloyRAQP--FyzuOWmu9jFk2kdQ-QI5Y3ImEYLTiaBkkGdmSRgKX-QC1e640Yq_erox5QApzTXGYsN-une6eWufM1pj8oRu3zrEvMaOEr60yHGvmgJzPf2p_om21SYpURlk5m4NI-U3WBRVy8xSDZh1XJPjdkreFcXkpk9NlgnrvZt-iYwWSDdczcKiacj3n9H3cFypGNdDnzLXOYvTY5ErOmRedu0MQxe-E0ZgDnRwotfkkS07owBbWGA.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-05T05:30:01+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21436",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21436",
-      "text": "2026년 마이애미 G20 정상회의 및 주요 투자행사 일정\n■\n12월 12일(토) – 글로벌 국부펀드 라운드테이블\n* 현지시간: 14:00~17:30\n* 한국시간: 12월 13일 04:00~07:30\n* 미국 인프라 투자, 국부펀드 공동투자 및 자금조달 논의.\n■\n12월 13일(일) – 기관투자자 라운드테이블\n* 현지시간: 09:00~12:30\n* 한국시간: 12월 13일 23:00~14일 02:30\n* 주요 기관투자자 60곳의 2027년 자산배분, AI 컴퓨팅·전력·인프라 투자 논의.\n■\n12월 14일(월) – 초지능 AI 라운드테이블\n* 현지시간: 09:30~12:30\n* 한국시간: 12월 14일 23:30~15일 02:30\n* AI 데이터센터, 전력망, 반도체 공급망, AI 수익화 및 장기투자 논의.\n* 한국시간 15일 02:20 AI 관련 마이애미 공동성명 발표 예정.\n■\n12월 14~15일(월~화) – G20 정상회의\n* 한국시간: 12월 14일 밤~16일 오전 예상\n*\n미·중 무역 휴전 연장, AI 반도체 수출규제, MATCH법, 희토류 공급망 등이 주요 관심사.\n* 트럼프·시진핑 및 트럼프·네덜란드 총리 간 회담 주목. 세부 회담 일정은 미확정",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T05:23:38+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21435",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21435",
-      "text": "골드만삭스) 미·중 관계의 핵심으로 부상한 AI 컴퓨팅 규제\n■\n미국의 AI 칩·데이터센터 접근 규제\n- 미 상무부(BIS)는 11월 19일부터 중국 기업의 첨단 칩·서버 원격 접근을 제한.\n- 중국 기업에 서비스를 제공하는 해외 데이터센터 및 브라질·인도네시아·말레이시아·싱가포르·태국 데이터센터로의 고성능 칩 수출·판매에 허가 요구.\n-\n중국 AI 개발은 단기 둔화되겠지만, 중장기적으로 중국산 칩 채택과 기술 자립을 촉진할 전망. 이에 대한 중국의 대규모 보복 가능성은 낮게 평가.\n■\n미국의 추가 규제 및 입법 추진\n- 미 하원은 2025년 12월~2026년 5월 중국 기업에 첨단 AI 칩 약 90만 개의 수출이 승인됐다고 지적. 기존 허가 취소 및 추가 기업 제재 가능성.\n- 원격접근보안법(RASA)은 클라우드·네트워크 접근에 대한 BIS의 법적 통제 권한을 명문화하는 법안.\n- AI 모델 도난 방지법, AI Overwatch법, Chip Security법, MATCH법이 2027회계연도 국방수권법(NDAA)에 포함. 향후 2주 내 통과 및 법제화 가능성.\n■\n가장 중요한 위험 요인: MATCH법\n- 중국의 DUV 액침 노광장비 등 해외 반도체 제조장비 구매뿐 아니라 수리·유지보수까지 제한할 가능성.\n- 엄격히 시행될 경우 중국 자체 반도체 및 AI 개발 속도가 둔화될 전망.\n- 골드만삭스는 MATCH법 시행 시 중국의 희토류 공급 제한 등 보복 조치를 예상.\n■\n미·중 무역협상 전망\n-\n미·중 무역 휴전은 2027년 1월 10일 만료 예정으로, 마이애미 G20 정상회의의 중요성 확대.\n- 양국의 공급망 상호 의존성을 고려하면 무역 휴전 재연장 가능성도 존재.\n- 다만 의회 입법을 통해 규제가 법제화되면 행정부의 정책적 유연성이 축소되므로, 최종적인 협상 타결 이전에 미·중 갈등이 크게 고조될 가능성.",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T05:12:02+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22999",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22999",
-      "text": "🔹\n서학개미 주간 순매수 TOP 10 종목 (11/30~12/4, 억달러)\n» NVIDIA는 2.0억 달러 순매수 규모로 집계되며 1위 자리에 위치. 순매수 규모가 전주 0.9억 달러의 2배 이상으로 확대. Anthropic은 2주 연속 2위를 유지했으나 순매수 규모는 2.8억 달러에서 1.3억 달러로 감소. 두 종목은 상위 10개 종목 순매수 합계(8.4억 달러)의 약 39%를 차지\n» 반도체 지수의 3배 인버스 ETF인 SOXS는 1.1억 달러 순매수로 3위 기록. 전주에는 반도체 3배 레버리지 ETF인 SOXL이 6.9억 달러 순매수로 1위를 차지했으나, 이번 주에는 NVIDIA에 대한 매수세가 강해진 가운데 반도체 섹터 ETF에서는 업종 하락에 대비하는 수요가 부각\n» 사이버보안 관련주인 Palo Alto(PANW)와 Cloudflare(NET)는 각각 1.0억 달러, 0.5억 달러 순매수로 4위와 8위 기록. 두 종목의 순매수 합계는 1.5억 달러로 상위 10개 종목의 약 18%를 차지. 대형 기술주 가운데 Meta와 Amazon도 각각 0.7억 달러, 0.5억 달러 순매수로 5위와 7위에 진입\n» NASDAQ100 추종 ETF인 QQQM과 2배 레버리지 ETF인 QLD는 각각 0.5억 달러, 0.4억 달러 순매수로 6위와 9위 기록. 상위 10위에 포함된 NASDAQ100 관련 ETF의 순매수 합계는 전주 3.4억 달러(TQQQ·QLD·QQQM)에서 이번 주 0.9억 달러(QQQM·QLD)로 감소\n» 만기 3개월 이하 미국 초단기 국채에 투자하는 SGOV는 0.4억 달러 순매수로 10위 기록. 주 막판 조정이 있었으나, AI 트레이드 재개 과정에서 반도체 인버스 ETF와 초단기 국채 ETF가 함께 순위권에 진입",
-      "images": [
-        "https://cdn5.telesco.pe/file/vkroahbcyua3mCuNkFFuArHTg9aF--LXWajeTDHTkW6tA502noZmbVMwKQxsD0lxXqQRAPImqYWb8YwJwwau6Hx6ppTSYzH6Y8kSmmPoDd906ROSS7OlN849ES0RcApLxGdaw0inkgMKIfJCyy9XeHe5XYRcKs_LSuHel8dh7-Ld_T3swz9IvhaS4hkgBntpB-voy3K6ibOkUOBfzKA_qjeFMlgJ4KAH7bbCIq-F9rwpKj8iUwllocYgdGxQmn7D_zPiFKagbXV_jCmLxwMKWjZoCo6nP5xIMra0nHX-R-Gthjlbzf44b9gZbfp-Wwku9q_E8i08PMAZnZJZha0_Zg.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-05T04:00:33+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22998",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22998",
-      "text": "» 서학개미들의 미국 주식 월간 순매수 금액 추이. 12월 첫 주 현재 +7.6억달러 가량의 매수 진행. 현재 속도 유지시 12월 월간 +42.0억달러 순매수 추정. 지난 11월은 +55.5억달러로 2025년 10월 이후 최대 규모 기록",
-      "images": [
-        "https://cdn5.telesco.pe/file/vgyJ063fxNmJiiRKc0e8VnNorQoJB3UMQiDzqwbN2ggeOvU_-xZutW3mQDtuI4uiPq10U5iaP3l_nmRneGsLeQU2AN3t7FPC5Kw6CNVm9VvkkoiJSbaOJLx_WQxtu9vEv--4AisURHH9RXfFrzSo9chbu2RYdEmIVcJaXinfMKDP77N4-UglBJ0Gv1Y7hShUdu6BE2d5gvbr0O-VvAPx-zDqpSvcAtUimBfxI-yuGRZ3Lj60v5hTS_pCSsUK_oMujGxoDsZN4_HcyrXiu4FPQBFbDQVo2XYLRQsQMqOMPqKQTL7VoqWQgrSuUkn-k6peZQSlJ5t_B8h-AoMbU2bCfg.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-05T04:00:11+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22997",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22997",
-      "text": "🔹\n트럼프, NVIDIA 젠슨 황 CEO 옹호. 의회 청문회 조기 종료 및 경영 복귀 희망\n» 트럼프 대통령은 12월 4일 백악관에서 NVIDIA 젠슨 황 CEO의 의회 청문회와 관련해 최근 수년간 지켜본 청문회 가운데 가장 강도 높은 질의가 이루어졌다고 평가\n» 젠슨 황이 회사를 떠나야 할 만한 사유를 발견하지 못했으며, 범죄에 해당하는 행위도 확인하지 못했다고 언급. 청문회가 마무리되고 젠슨 황이 본업으로 복귀하기를 희망한다는 입장 표명\n» NVIDIA는 세계에서 가장 강력하고 중요한 기업 중 하나라고 강조. 적절한 리더가 없다면 불과 수년 또는 그보다 짧은 기간 내에 현재의 경쟁력을 잃을 수 있다는 견해 피력. 더불어 젠슨 황이 실수를 저질렀고 이에 대해 사과했다는 점을 인정. 당분간 추가적인 질문과 검증 과정을 거쳐야 할 것으로 예상\n» 반도체는 세계에서 가장 강력한 무기이며, 초지능(Superintelligence) 경쟁에서 승리하는 국가가 최종적으로 승리할 것이라고 강조. 현재 미국이 중국을 앞서고 있는 이유 중 하나가 NVIDIA라고 설명\n» 특히 NVIDIA의 경쟁력은 전적으로 젠슨 황에게 달려 있으며, 그가 없었다면 NVIDIA도 존재하지 않았을 것이라고 언급. 젠슨 황의 경영 복귀를 지원한 것에 대해 지난 일주일간 많은 사람들로부터 감사 인사를 받았다고 설명\n» 공화당 의원들과의 통화에서는 젠슨 황에게 원하는 질문을 모두 하라고 전달했다며 의회의 검증 절차 자체는 존중한다는 입장 표명. 다만 현재까지 젠슨 황이 회사를 떠나야 할 만한 사유는 확인하지 못했다는 점을 꾸준히 강조\n» 전반적으로 NVIDIA와 젠슨 황의 역할을 미국의 AI 기술 패권 및 국가 경쟁력 차원에서 바라보고 있는 모습. 의회의 검증 필요성은 인정하면서도 젠슨 황의 CEO직 유지에 힘을 실어주는 발언 내용. 시각에 따라서는 본인의 연관성이나 시장과 경제 관점의 이해 관계가 반영된 것으로도 해석 가능\n※ 출처: Forbes Breaking News, 12월 4일 백악관 기자 문답 영상 정리",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T03:08:19+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22996",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22996",
-      "text": "🔹\nNVIDIA의 젠슨 황 CEO, 美 하원 비공개 증언에서 주요 의혹 관련 질문에 모호하게 답변\n» 미 하원 비공개 증언록에 따르면, 젠슨 황 CEO는 12월 1일 질의에서 “모른다”거나 “기억나지 않는다”는 취지로 260차례 답변. 다만 AI 칩이 중국으로 밀반입된 사실은 인정했으며, 늦어도 2026년 초에는 칩 우회 유통을 뒷받침하는 증거가 있다는 점을 본인도 알고 있었다고 증언\n» Megaspeed에 대한 NVIDIA의 관리·감독도 쟁점. 미 법무부와 상무부에 따르면 NVIDIA는 2025년 6월 Megaspeed를 내부 판매금지 명단에 올렸으나, 2026년 10월까지 클라우드 파트너 명단에도 해당 회사를 포함. 젠슨 황 CEO는 판매금지 조치를 뒤늦게 알았고 그 이유도 모른다고 답변. 다만 Megaspeed가 미국의 수출통제 규정을 우회했다고 보지는 않는다는 입장 확인\n» 젠슨 황 CEO은 회사 법무총괄의 권고로 2026년 중반 관계를 정리했다고 증언. 앨리스 황은 중국 정보기관에 정보를 전달했는지에 대해 조사를 받고 있으며, NVIDIA 이사회는 두 사람의 관계와 관련해 미국 법률이나 사내 이해상충 규정 위반이 있었는지 조사 중\n» 대중국 칩 판매 매출 가운데 미국 정부에 배분할 몫을 정하는 협상 과정도 공개. 젠슨 황 CEO에 따르면 트럼프 대통령은 당초 매출의 50%를 요구했고, 황 CEO가 15%를 역제안하자 트럼프 대통령이 25%를 제시하면서 최종 합의\n» 투자 관점에서는 재무보고의 신뢰성과 의회 조사 장기화가 주요 변수. NVIDIA는 증언록 공개 약 2시간 전, 재무보고 내부통제의 중대한 취약점을 이유로 미 증권거래위원회(SEC) 분기보고서 제출을 연기. 회사는 주요 정보가 사내에서 적절히 공유되도록 하는 통제가 효과적으로 작동하지 않았다고 설명\n» 공화·민주 양당 의원들은 2027년에도 NVIDIA에 대한 조사를 이어가겠다는 입장. 향후 주목할 사안은 분기보고서의 실제 제출 시점과 이사회의 독립조사 결과 내용\nNvidia’s Huang Vague on Megaspeed and Affairs, Transcript Shows\nhttps://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips?srnd=homepage-americas",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T03:00:54+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22995",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22995",
-      "text": "[하나채권] 연준의 RMP 재개 가능성과 시사점\n▶\nSOFR 정책금리 상단 상회, 상설 레포 이용 급증 → RMP 재개 가능성 부각\n▶\n월말 국채 결제 등 일시적 요인. 아직 연준이 개입할 수준은 아님\n▶\n그러나 이번 FOMC에서 인상과 RMP 재개 동반 시 국채시장 안정화 의지로 해석될 여지\n하나증권 채권전략 박준우 (T.3771-7262)\n보고서:\nhttps://bitly.cx/m22A\n(컴플라이언스 승인을 득함)",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T02:51:30+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21434",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21434",
-      "text": "\"남은 웨이퍼 없다!\" 웨이저자, 3대 장비사 지목… 고객사엔 \"TSMC 압박 말라\"\n고객사 향한 메시지:\n웨이저자 회장 겸 CEO는\n배정할 여유 웨이퍼가 더 이상 없다며, TSMC를 압박하지 말고 장비 공급사를 찾아가라고 농담 섞인 당부를 전했다.\n장비 공급 병목: ASML, 어플라이드 머티어리얼즈, 램리서치 등 3대 핵심 장비사를 직접 지목하며 장비 납품 속도가 TSMC의 증설 수요를 따라가지 못한다고 지적\n했다. 이는 AI 칩 증산 병목 현상이 상류 반도체 장비 공급 단계까지 번졌음을 보여준다.\n장비사 입장:\n지목된 3대 장비사는 공식 성명을 통해 각사의 핵심 기술로 TSMC의 미국 내 생산 능력 확대를 적극 지원하겠다고 밝혔다.\nhttps://www.mirrordaily.news/story/102118?utm",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T02:49:32+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22994",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22994",
-      "text": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"\n- 법정 제출 마감 시한 못 지켜…이사회, 국가안보·수출통제 규정 위반 독립조사\n- \"대만 출하 건, 美 법규 부합 여부와 회계·재무 영향 재평가\"\n- 과거 연간·분기 보고서도 \"신뢰 못해\"…주가 7% 급락 이어 시간외서 3% 추가하락\nhttps://n.news.naver.com/article/001/0016481957?sid=104",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T02:45:22+00:00"
-    },
-    {
       "id": "tg:enc210406/4728",
       "source": "telegram",
       "author": "enc210406",
@@ -457,30 +496,6 @@
       "images": [],
       "summary_ko": "",
       "published_at": "2026-12-05T02:17:15+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22993",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22993",
-      "text": "» OpenAI, 매출의 중요성을 뚜렷하게 강조 중인 상황에서 전해진 성장 정체 소식으로 주가가 더 예민하게 반응\n오픈AI, 이용자수 대신 단기 매출 우선…상장 대비\n- 브록먼 사장 \"가장 중요한 사업 지표는 매출\"\n그레그 브록먼 오픈AI 사장은 3일 직원들에게 보낸 메모에서 미래 매출의 현재가치를 뜻하는 '시간할인 매출(time-discounted revenue)'을 \"북극성\"으로 삼겠다고 밝혔다고 두 매체는 전했다.\n시간할인 매출은 미래에 발생할 매출을 현재가치로 환산해 따지는 개념이다.\n오픈AI는 현재 투자 라운드를 진행 중인데 1조4천억달러 가치로 300억달러 이상을 조달하려던 목표를 접고, 1조2천500억달러로 최대 200억달러(약 26조5천억원)를 조달하려 한다고 블룸버그는 덧붙였다.\nhttps://n.news.naver.com/article/001/0016481949?sid=104",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T02:14:36+00:00"
-    },
-    {
-      "id": "tg:globaletfi/22992",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22992",
-      "text": "[Bernstein] SpaceX 목표주가 268달러 제시. 우주 데이터센터 사업 본격화에 따른 주가 상승 전망\n» Bernstein의 Douglas Harned 애널리스트, SpaceX(SPCX)에 대한 투자의견 ‘시장수익률 상회(Outperform)’와 목표주가 268달러 제시. 12월 3일 종가 대비 약 103%의 상승 여력을 반영한 수준\n» SpaceX가 지상 데이터센터의 컴퓨팅 용량을 확대하는 동시에 우주 데이터센터 구축을 본격화할 시점에 가까워지고 있다고 평가. 지난 11월 말 미국 연방통신위원회(FCC)가 SpaceX의 우주 데이터센터 위성 100만기 배치 계획을 승인한 것을 중요한 긍정적 진전으로 판단\n» 최근 수개월간 지상 데이터센터 건설 프로젝트들이 인허가 지연, 지역사회의 반발, 전력망 용량 부족 등의 문제에 직면. 우주 데이터센터는 이러한 제약 요인 상당 부분에서 자유롭다는 점에서 지상 데이터센터의 매력적인 대안이 될 수 있다고 평가\n» SpaceX는 2027년 말 첫 우주 데이터센터 발사를 진행하고, 2028년 본격적인 가동을 목표로 하고 있는 것으로 파악. Bernstein은 우주 데이터센터가 본격적으로 가동되면 대규모 투자 수익 창출이 가능해지면서 주가 상승의 핵심 동력으로 작용할 것으로 전망\n» Bernstein은 SpaceX가 2031년까지 AI 인프라 구축과 관련해 약 3,100회의 Starship 발사를 수행할 것으로 추산. 2031년 SpaceX의 전체 연간 매출은 7,920억달러에 달할 것으로 전망",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-05T01:54:50+00:00"
     },
     {
       "id": "tg:enc210406/4726",
@@ -509,20 +524,6 @@
       "published_at": "2026-12-04T22:19:30+00:00"
     },
     {
-      "id": "tg:globaletfi/22991",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/22991",
-      "text": "🔹\nTesla와 SpaceX 합병시 Elon Musk의 경영권 강화 전망\n» Tesla와 SpaceX가 합병할 경우 Musk는 통합 기업의 지분 약 37%와 의결권 약 56%를 확보할 것으로 추산\n» 현재 Musk의 SpaceX 지분율과 의결권 비중은 각각 약 48%, 82% 수준. Tesla의 경우 각각 약 17%, 20% 수준으로 추산\n» 양사 합병시 Musk는 과반의 지분을 보유하지 않고도 과반의 의결권을 확보함으로써 통합 기업에 대한 장기적이고 안정적인 경영권 확보 가능\n» 특히 Tesla에 대한 Musk의 실질적인 지배력이 크게 강화되는 구조. 양사의 합병이 자동차·자율주행·로봇·AI·우주 사업 간 시너지 창출뿐만 아니라 Musk의 경영권 강화 측면에서도 중요한 의미를 갖는 배경\n» 기존 Tesla 주주들의 입장에서는 사업 영역 확장에 따른 성장 기회와 함께 경영진에 대한 견제력 약화, 자본 배분 및 지배구조 관련 리스크도 고려할 필요",
-      "images": [
-        "https://cdn5.telesco.pe/file/qMvSEUaYxyxiXsAjL7reBgL_XNHW0mfr6hx7gicaxCo-mVjTgSeJHy9gmFhSsqHnD-01zDCOHphGRe64E0tExY7ZJQRAeYJidCS9Z-jgH3NxEy4OmX0yUxKKJ2CTGq6fktQNQ5tZZ4mvMwWeyfW-Anm1yFFTIXbfue6oOmZ24_G1N1YBJzMKWC_RVWWRIyWsHrOIlMLvgOJDC4gS8PEoHrdWtve3ahL7ZNcACuVB6TvmB3S5pnvAd_vGvARkaGfjEV5XDUWBtfww9QcC_HV7pgcO97PtW5Jc5wR5SCBM1de2ptLIlvSndvd0024dngvSpmzy_NtWuiNXJgK6elhWxg.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-04T16:17:29+00:00"
-    },
-    {
       "id": "tg:enc210406/4725",
       "source": "telegram",
       "author": "enc210406",
@@ -531,7 +532,7 @@
       "url": "https://t.me/enc210406/4725",
       "text": "[조선 및 기계(기자재) 업종 커버리지 밸류에이션]\n2026년 12월 4일 종가 기준",
       "images": [
-        "https://cdn5.telesco.pe/file/LTnNfXn62rBsfBuQnVydknl0Ej-iV2CgPmeHKLnH8PxtQAeVzgnPhaOv4ARE_7X_Pe5VhKcXVACkpOeJKCMTTDwjd0209c_8s4UBB6KGQ8xJrr_WX5bn1gNf-2JHqey6QTPqEcC79uj8upObAR2OGG_mwxfMMRoRs33AIYRu7-ciin0KY3hhN9sh0BQeU8P9zadeg0qUarfPRFZUcBItnvmiS-z4g3BSDaNeO9adFL9vjIKoadfv7BkG7OvNqKOUQ8-jfEuMy1MPWe4hElg2F1JpcGehqd7Z8GGR8FQXxF6PO2t-FOkvv_KUz9_35KoxG3p2KbvTaylLGutpq42XBQ.jpg"
+        "https://cdn5.telesco.pe/file/DgnI_wvQZCZDFnLr53tj2V1ufgQONrvhxN4BxMNDM1cJRhiRMrcMawdskysT55TEIMNMSx2QCnGGdG0OT-p7XyUc-BHm2CO4pDxv3KpB9w6EOUqEzVG5q5EqDJdEWJcliZwyW-KGjca9VoMWH0XMeBtzksUCx-mIFxDl1L1c-WMNiT6QJZayoBAwFPhLBuS0UXptfrOQtDKWP995Ga3NxaxWWdmZcVe9yjfNXS48UDyxLDLp1e3K2cdyMrjE4Y0I2I7LPeOexBUG5VfzYuFv7Y4QMKM0ZXmKi9DzWn49CfWqDAnosXOom_Aqv1u-fbWHDUxqqBKln2GFMHqtbBvtnA.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-04T07:46:59+00:00"
@@ -571,7 +572,7 @@
       "url": "https://t.me/enc210406/4723",
       "text": "[조선 및 기계(기자재) 업종 커버리지 밸류에이션]\n2026년 12월 3일 종가 기준",
       "images": [
-        "https://cdn5.telesco.pe/file/ebGZSIHPK-E0VyQ5zMm9p_wJTPLn_teBhCXh_v1QQGEVaKT1W-2Eiq2WleqBxR_CKCD6vmyonwZn8FKmK4bS-VLLUku3xM6sz-BzQfwK2ZptDF1KkcrSEaGwRIe2n3hmrB00LeSF_G8coP97zjgFmwOnqkbVe2HfQGzaeZu9-q9Z_Vvi31Yi0SZdT18meiGZDkbW5FS4ACqveLIZxAAzDe2dyDhteTT5oVhF0B3_8eaN28FOaa74AaChXJHUFkbS-JTPDk1jkyHeKuFtTkPCHhtUkngsRoRAMp21G-hOsCZp2VXHcSBtUL_eaPGZPyhMKsywkOCUxKFisymnrLD-ZQ.jpg"
+        "https://cdn5.telesco.pe/file/O3LgetlhO3v6nzhpLWsn7aCgn7ltOQwDlVRLUWy8r6ArytZ7-I5FVFxBzf-XBWVpGY2V4-YS6odHmr4CJoMf9_hjd_Nx-f6_K_T9fH9zR_UQchj3hNa44i80FQPJITZ5KDosbBJ28wNdL7JWubG6VO5C5KBpCHcnwLpocfM9YB_wmhtHxG-2PFn9OeJqt1A-8E2UcP2lrALwgzV5l73z3tH-UlSi1ACf1tb1C70CF6n_ET2tWkBPMrQRvHq9fSjr-geCMULAAeCsXe0B2geDg7voVleBlB0tP-0hfEUwkASnPdQLuH7zrlj8qnPE9Fep0BfOcaDqNuzktsDIQVuYLQ.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-03T07:42:14+00:00"
@@ -585,7 +586,7 @@
       "url": "https://t.me/enc210406/4722",
       "text": "[HD현대삼호 상선 수주 공시]\n@ 선종: LNG 운반선(174K cbm)\n@ 수량: 3척\n@ 선가: 248.9백만달러/척\nHD현대삼호가 오랜만에\nLNG 운반선을 수주합니다.\n2029년 하반기 2척\n, 2030년 1월 1척으로 배치되는\n일정입니다.\n범용 사이즈 LNG 운반선을 건조하는\n한국의 조선 4사 중에\n2030년 납기 슬롯을\nHD현대삼호가 처음 오픈합니다.\n내년부터 본격적으로 영업할\n2030년 납기 LNGC 계약 선가가\n꾸준히 상승하길 바랍니다.",
       "images": [
-        "https://cdn5.telesco.pe/file/Xm1a0ijaMtsLGXxxjIU2JmAClBaUwmPcLH27y5lTCGlWJ4FOBfUu1hsiPZxwBjj__yHAb58ZrwVYETWwDubrC5332_6156T_jA8n83AQdySoBW01OEj7yMbZL7H3wGbfGQSrJ-3Y70QiNdw1ld6oMr7398jiO4uyZC8iS_xz9R4D09zvb5VVLZBHt5kD_K303oPmE_aLlKk4G_2cWbBOv-RZoooIqn_LuNRLL5JvUfihs-Lowwt1HIJGOAaDzgSMZm-zOmiGvBA1m9fDuO-gtS60YwKjUltIdoWSBc-K0WqGJDJu7_e8WGKzlJ0VSanZNwS-EP2itxl7I-my3udh0w.jpg"
+        "https://cdn5.telesco.pe/file/O2Re4TGv3L6r3dqhyp_7a7xPUqqt9IKk-5D2HFg6eG7m9XlgyGpyGODj8V9z9k1p49Ti2YIVdITo7VqLUwUveZFXc5Kct_AjRqBcF7qvLZRjBGZ2wA3M3j8c1kig6wjf46rlU-VunekGMEzofPSP0gn1HJkXIuzbBiOIzfC6gU4mmuYychFruAc9ULAlttI_L8c-7gKZOADS29r1Y0B1TUlSVz8dZ0v4oFAKUmnquPSWAOFBFPb4KO-sMehf3_XZioeRdktm-xs1ec_WYoGQT_40qTGc4U_Gnj-tQsfB2T8Mq48umJDhgJKEJrsuBkZ9bRfdXnVAql1591rLj4xfKg.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-03T06:57:28+00:00"
@@ -637,7 +638,7 @@
       "url": "https://t.me/enc210406/4718",
       "text": "[조선 및 기계(기자재) 업종 커버리지 밸류에이션]\n2026년 12월 1일 종가 기준",
       "images": [
-        "https://cdn5.telesco.pe/file/cHc7dc5zVreu2totqa3KiHV2DQdqmZn8e_MHZ49gK7RU9ZwfSkdIutWrvdFsmDmJql2tgcji8vUgZkgzhlEH8MXNc4eZaB1t4wOZHkDdY3qX2r0vHDSLStNCekrBwZ3fWs0VbP87J7C_QamJQhSB5cOEujNTqcSAkyzRSqUP2Qr6KmYv1xPTOfvQm7-TVzCHa1i2hyAuY8dF-esmus_CdVrYu5JtzFpY4KOGNGDPwfd2eoqw9MNI68MD2OMp7drThd4N5mHND0Cl3hdO4d-EVJ5pPnWu2OCcmICvFST9En8_EQ75y2L48VSnlIGL2thUaFhWwLh47zfZW78EJTUJZA.jpg"
+        "https://cdn5.telesco.pe/file/jjX-IKgr6dgGoeQ_hjixUIGS_t8HtDOuOymrEsnLT57_HKKU5BES6Pt0wO3E6djI1n0-uqmuk72Eliv0ZN8pJIt_IQJVHqoSIS82TRhNWIqLlapNUn26TaHETbmtU6s--YTDFwwb98Yn18TKytqm7wcA8wB1O4PGo6SVpDj3pZ6m7GkGK3tWaj-lGAYGHpCKgPcs2JjFdAFqb9oRhx-QD2-gDfH3Bd5HuvUUuQX7sIky8kq1j4MYgx2zoBTkqbuRQrgBGRTHtM49OZgNrlHfoxoFd6o94Nor3ed363Y0r32n7oE85c2IMXr9f7MsgtmKQrLS_yg5jyja3atWNzeHeg.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-01T07:35:45+00:00"
