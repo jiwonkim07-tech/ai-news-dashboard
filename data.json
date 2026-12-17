@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T23:47:27+00:00",
+  "updated_at": "2026-12-17T04:50:22+00:00",
   "counts": {
     "total": 192,
-    "new_this_run": 18
+    "new_this_run": 24
   },
   "briefing": {
     "headline": "샌디스크, 현금 환원 호재",
@@ -17,94 +17,306 @@
   },
   "items": [
     {
-      "id": "tg:bornlupin/21644",
+      "id": "tg:bornlupin/21656",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21644",
-      "text": "마이클 버리가 하루 만에 엔비디아(NVDA) 풋옵션에서 콜옵션으로 전환\n이번 포지션의 주된 목적은 AI 관련주의 급격한 반등에 대비하기 위한 것입니다.\n버리는 수요일 자신의 서브스택 ‘Cassandra Unchained’를 통해\n엔비디아 풋옵션 잔량을 모두 청산한 직후 장기 외가격 콜옵션(LEAPS)을 매수했다고\n밝혔습니다.\n\"어제 장 후반에 엔비디아 풋옵션 잔량을 모두 청산했다. 그리고 지금은 장기 콜옵션을 매수하고 있다.\"\n버리는 이번 포지션에 대해 다음과 같이 평가했습니다.\n\"헤지 목적으로 시작했지만 점점 역발상 가치투자 기회처럼 보이고 있다. 가치투자 측면은 추가적인 보너스다.\"\nhttps://www.benzinga.com/trading-ideas/movers/26/12/64226041/michael-burry-finds-a-contrarian-value-play-in-cheap-nvidia-calls?utm",
+      "url": "https://t.me/bornlupin/21656",
+      "text": "GPT-6.3의 등장, 로봇의 지능이 본격적으로 높아지기 시작했다\n12월 11일 OpenAI가 차세대 플래그십 모델 GPT-6.3 Astra를 공개했다\n. 이번 업데이트에서 가장 주목받는 부분은 로봇의 물리적 작업 수행 능력이 크게 향상됐다는 점이다.\n1. GPT-6.3 로봇 성능의 획기적 개선\nAA-Robotics 실제 로봇팔 테스트\n79점 → 96점\nCurrentDojo 실제 작업 성공률\n45.6% → 67.8%\n다관절 로봇손(Dexterous Hand) 성공률\n66.7% → 86.7%\n모델 호출당 소요 시간\n13초 → 8.17초\n음성과 연속적인 영상 정보를 결합해 물체의 움직임을 이해할 수 있으며, 사람이 추가 지시를 내리지 않아도 수 시간 동안 연속적으로 작업을 수행할 수 있다.\nAI 모델의 성능 향상, 양산 공급망 구축, 실제 적용 사례 확대라는 세 가지 요소가 처음으로 맞물리면서 로봇 산업이 시제품 시연에서 대규모 공급 단계로 넘어갈 기회가 열리고 있다.\n2. 범용 AI 모델이 로봇의 두뇌로 진화\nGPT-6.3은 다음과 같은 주요 로봇 벤치마크에서 GPT-6.0과 6.2는 물론 기존 다른 범용 AI 모델보다 뚜렷한 성능 향상을 보였다.\nArtificial Analysis 실제 로봇 테스트\nRuntime 체화지능 테스트\nPlayground EFE-98\nRobocurve 양팔 로봇 테스트\n특히 다음과 같은 능력이 개선됐다.\n공간적 관계에 대한 이해\n주변 환경의 도구를 능동적으로 활용\n상황에 따른 작업 전략 변경\n불필요한 동작 최소화\n이는 범용 AI 모델이 언어 이해에서 체화지능(Embodied AI)으로 확장되는 속도와 효과가 기존 예상보다 뛰어나다는 의미다.\n지난 9월 GPT-6 Astra 출시 이후 나타난 물리적 세계에 대한 이해 능력과 발전 속도를 고려하면,\n향후 범용 AI 모델이 로봇의 공통 기반 두뇌가 될 가능성이 높다.\n3. 가장 중요한 변화는 로봇 도입 비용의 하락\nGPT-6.3은 로봇이 스스로 다음 행동을 결정하고 작업을 완료할 수 있도록 한다.\n예를 들어 블록 4개를 상자에 넣고 뚜껑을 닫으라는 목표만 제시하면 다음 과정을 수행한다.\n카메라 영상을 통해 작업 환경 파악\n로봇팔 제어 코드 직접 작성\n물체를 잘못 잡으면 다시 관찰\n오류를 수정하고 작업 재시도\n실제 18개 작업을 처음부터 끝까지 완수한 비율은 45.6%에서 67.8%로 상승했다.\n이러한 성능 개선의 진정한 의미는 로봇에 새로운 작업을 맡길 때 발생하는 비용 구조가 달라진다는 것이다.\n기존에는 상자의 위치나 규격이 바뀔 때마다 프로그램을 다시 작성하고 조정해야 했다.\n이 때문에 대량생산과 고정된 작업 환경에서만 로봇 도입의 경제성이 확보됐다.\n하지만 하나의 AI 모델이 현장의 변화를 이해하고 기존에 학습한 동작 가운데 적절한 행동을 선택할 수 있다면, 작업 환경이 바뀔 때마다 발생하는 엔지니어링 비용을 크게 줄일 수 있다.\n신규 작업 프로그래밍 비용 감소\n현장별 맞춤형 설치·조정 비용 감소\n기존에 경제성이 부족했던 작업장의 자동화 가능\n신규 로봇 수요 및 주문 증가\n기술 패러다임이 ‘하나의 작업에 하나의 프로그램’에서 ‘하나의 모델로 다양한 작업 수행’으로 전환되고 있다.\nhttps://finance.sina.com.cn/money/fund/fundzmt/2026-12-16/doc-inkeirqs4573038.shtml?utm",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:43:40+00:00"
+      "published_at": "2026-12-17T04:44:17+00:00"
     },
     {
-      "id": "tg:bornlupin/21643",
+      "id": "tg:bornlupin/21655",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21643",
-      "text": "Intelligence (DesignArena)\n메타의 Muse Video 2가 전 세계 동영상 생성 AI 모델 1위에 등극했습니다. 이에 따라 메타는 종합적으로 세계 1위 동영상 AI 연구기관이 되었습니다.\n상위 20개 모델 중 가장 큰 점수 격차로 선두를 차지하며 경쟁 모델들을 압도하고 있습니다.\n또한\n동영상 1회 생성에 평균 36초가 소요되며, 전체 동영상 생성 모델의 90%보다 빠른 속도\n를 자랑합니다.\n올해 최고의 동영상 생성 모델을 개발한 메타 AI 팀에 축하를 보냅니다!\n평가 부문별 모두 1위\n다중 이미지 → 동영상 생성\n이미지 → 동영상 생성\n동영상 생성 종합\n멀티모달 → 동영상 생성",
+      "url": "https://t.me/bornlupin/21655",
+      "text": "스카이다이브(Skydive), 피지컬 AI의 중대한 전환점을 열다\n우리는\n오픈AI(OpenAI)가 12월 14일 출시한 스카이다이브(Skydive)가 피지컬 AI(Physical AI)의 중대한 전환점이 될 것\n이라고 본다.\n컴퓨터에 말로 지시하면 화면을 보고 직접 작업을 수행하는 방식이다.\n놀라운 점은 이 서비스가 여전히 지난 10월에 나온 GPT-6.1 테라(Terra) 기반으로 구동된다는 것이다\n. 모델은 그대로다.\n달라진 것은 작동 방식이다. 스크린샷을 찍고, 생각하고, 클릭하는 과정을 반복하는 대신, 지속적으로 보고 들으면서 실시간으로 행동한다.\n오픈AI에 따르면 이 변화로 속도가 17배에서 26배 빨라졌으며, 최고 속도 기준 초당 5회의 동작을 수행할 수 있다.\n초당 5회의 동작은 각 단계를 실제 움직임으로 전환하는 계층인 로봇의 '소뇌(cerebellum)'가 작동하는 리듬에 해당한다.\n로보틱스 전문가들은 출시 몇 시간 만에 이를 알아챘다. 출시 당일 밤, 한 기업이 스카이다이브를 로봇 팔에 연결하자 별도의 작업 특화 학습 없이도 첫 시도 만에 블록을 상자 안에 넣는 데 성공했다\n.\n하루 뒤 유출된 영상에서는 한 로봇 핸드 제조사의 자체 제어 모델과 결합된 스카이다이브가 다섯 손가락 로봇 손으로 나사를 똑바로 세우는 모습이 포착되었다.\n지난달 우리는 대형 모델이 로봇의 두뇌로 쓰이기에는 '느리고 비싸다'는 두 가지 결함이 있다고 썼다.\n스카이다이브는 모델을 바꾸지 않고도 '느리다'는 문제를 해결할 수 있음을 보여주었다.\n우리는 이것이 시작에 불과하다고 본다. 추론(inference) 영역에는 아직 개선의 여지가 크다\n. 스카이다이브는 여전히 거의 모든 프레임을 처음부터 다시 계산하고 있다. 차세대 모델은 사전 학습(pre-training) 단계에 로봇 데이터를 포함하게 될 것이다.\n여기에 베라 루빈(Vera Rubin)이 실시간 추론 효율을 약 4배 높여줄 전망이다. 이러한 요소들이 합쳐지면 1년 안에 10배에서 100배 수준의 도약도 결코 무리가 아니다.\n그렇다면 가치는 어디로 향할까? 사람들이 똑같은 스카이다이브를 다른 로봇 핸드에 적용해 보았을 때는 작동하지 않았다.\n스카이다이브는 지휘자일 뿐이다. 실제로 손가락을 움직이는 것은 해당 로봇 핸드에 맞춰 학습된 소형 모델이다\n. 두뇌는 대형 모델의 몫으로 돌아간다. 반면 정밀 하드웨어, 제조 규모, 그리고 현장 배포 데이터는 로봇의 신체를 만드는 기업들에 남는다.\nhttps://x.com/FundaAI/status/2133240515789471903?a=DlC0aM2safkz09A5-f4&s=20",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T04:14:22+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21654",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21654",
+      "text": "단독) 우리은행도 뚫렸다…직원 이름·행번·연락처 유출\n우리은행에서 해킹으로 직원 이름과 연락처 등 개인정보가 유출된 것으로 파악됐다\n. 우리은행마저 해킹 피해가 발생하면서 올해 10월 이후 금융권 연쇄 해킹 사고에서 KB국민·신한·하나 등 4대 시중은행이 모두 뚫렸다.\n17일 금융계에 따르면 우리은행은 16일 외부 해킹으로 직원 이름과 행번, 이메일 주소, 전화번호 등 개인정보가 유출된 사실을 파악했다. 은행은 정확한 유출 규모, 침입 경로, 고객 정보 포함 여부 등을 살펴보고 있다.\n이날 우리은행은 주요 부서장을 소집해 관련 회의를 진행했다. 외부 접점이 있는 서비스 차단 등을 지시한 것으로 전해졌다. 우리은행 노동조합은 경영진을 대상으로 대규모 직원 정보 유출에 대한 항의 의사를 전달하기도 했다.\n올해 10월 신한은행에서 고객 약 2만 5000명, KB국민은행에서 고객·직원 119명, 하나은행에서 고객 89명의 정보가 빠져나간 것으로 확인됐다. 모두 대출모집인 조회 서비스나 직원용 업무지원시스템 같은 내부 지원 채널이 뚫린 경우다. 당시 우리은행은 공격을 받고도 막아내 4대 시중은행 가운데 유일하게 피해가 발생하지 않았다.\n금융위원회는 9월 30일부터 11월 3일까지 37개 금융사에서 침해사고 40건이 발생해 개인정보 47만 3000건이 유출된 것으로 파악했다.\n올해 7월 우리은행은 플랫폼 구축 과정에서 외주 직원 과실로 고객 연계정보(CI)와 닉네임 1만 7551건이 외부에 유출된 사고가 발생했다. 이후 개인정보보호위원회가 정식 조사에 착수한 상태다.\nhttps://www.sedaily.com/article/20127900?ref=naver",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T04:06:07+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21653",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21653",
+      "text": "마이클 델(Michael Dell) 델 테크놀로지스 CEO\n최근 양자내성암호(PQC)가 뉴스에서 자주 다뤄지고 있지만, 우리 모두는 이런 날이 올 것이라는 사실을 알고 있었습니다.\n이제 AI는 그 누구도 패치를 적용할 수 있는 속도보다 더 빠르게 소프트웨어 취약점을 찾아내고 있습니다.\n지난 7월 JP모건의 연구에 따르면,\n산업용 네트워크 하드웨어 중 패치가 가능한 비율은 55~65%에 불과한 것으로 추정됩니다. 나머지는 교체해야 합니다.\n아직 대응에 나서지 않았다면, 지금이 행동에 나서야 할 때입니다.",
       "images": [
-        "https://cdn5.telesco.pe/file/UPW2BzhA1q_Ppo0t_-Y2ayR42MJ1QT4ZIt-GJcbkBMEt5GWpsYa7P9D4yJqMyC1T9zfL-4AnpwPld1WdA9TfQNeexs_k26IitIvhygsG2ZYhiBNzUyKTXfjF5hdlPS5TOCad2mybjkG7BgPqw7I9HMzW-cgEM4GB3bsWQCPL5NroSgqwS9dc2fG8wlVdEKVXZsUdL-3fP3uNZGqnss3neyqRtXdEnFq0Eu7uXW7FNcYHSkWVkpEcg4zWkjZVMJmv2uRebaxWIM1b4qxq2fRkZ44cKUmQcwTOAdSWwBPgvhUM3yFG5snGCzvROiqdFseCY6reQsLP7gvFdSgZuKGYJg.jpg"
+        "https://cdn5.telesco.pe/file/hd3cG-3l2wuczQPS07LblZSprYaYcnDdEqY3zPi9_0h4znunoTWnY9YVSocsp-6VlFiYwrvmXUnNjaLjcZxyYFD_d32iM9b0-Iq2a5FUD7clPoKYF2SuxX-kiCi1tYRjSojSN-kZtkwX4q7zCks7_Mc2S_5ZcsaMyJ8d-ReL4x5MYQZrr_pvEfedUvzcg5XIW3-yJyO5U6JsrwNpv3w9oaSBqDok1hkVoenmlLWGhTaI5O0-D3hgBUikRc7qxNWCSv63w-bNmpZP370HEWjKGVepvhLQM03Ooiu0lSCLdeRCvTZw6LvHTLyE6LJvV0knh7B_1T0WhiJN_e33F1Jjqw.jpg"
       ],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:38:54+00:00"
+      "published_at": "2026-12-17T03:46:37+00:00"
     },
     {
-      "id": "tg:bornlupin/21642",
+      "id": "tg:HI_GS/7941",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7941",
+      "text": "[LIG D&A, 이달만 8000억 수주..제재 중단 후 정상궤도]\n• LIG디펜스앤에어로스페이스(LIG D&A), 이달 아리랑 8호 탑재체(2337억원), 장거리레이더 양산(2558억원), TMMR 후속양산(2524억원), 수중자율기뢰탐색체 양산(577억원) 등 총 8000억원 규모 수주 달성\n• 방위사업청의 입찰 참가 제한 제재가 법원의 가처분 인용으로 중단되면서 주요 방산 및 우주 사업 정상 진행\n• 판결 전까지 입찰 제약이 없어 1조9000억원 규모 KF-21 탑재 장거리 공대공 유도탄 등 추가 수주 기대\n❗️\n방사청 제재 중단으로 불확실성 해소 및 대규모 수주 재개\n출처: [파이낸셜뉴스]\nURL:\nhttps://www.fnnews.com/news/202612171002533980\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n제재 신경쓰지 맙시다. 갈길 가즈아",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T03:34:30+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7940",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7940",
+      "text": "[HD현대마린솔루션, 싱가포르 법인에 3379억원 투입…골텐스 인수 속도]\n• HD현대마린솔루션, 미국 엔진 정비 전문기업 골텐스 인수를 위해 싱가포르 자회사 'HD현대마린솔루션 글로벌'에 3379억 원 출자 결정\n• 10월 약 2억 4700만 달러 규모 골텐스 100% 지분 인수 주식매매계약 체결 이후 내년 1월 13일 납입 예정인 인수 대금 마련 절차 돌입\n• 글로벌 28개 수리 거점을 보유한 골텐스 인수를 통해 애프터마켓(AM) 사업 경쟁력 강화 및 힘센 엔진 기반 육상발전 사업 시너지 기대\n❗️\n싱가포르 자회사를 통한 골텐스 인수 대금 납입 본격화로 글로벌 엔진 정비 및 육상발전 AM 사업 확장 가속화\n출처: [서울경제]\nURL:\nhttps://www.sedaily.com/article/20127780\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n골텐스 화이팅",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T03:33:51+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7939",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7939",
+      "text": "[방산 폴란드 WZM, K2 전차 엔진·변속기 정비…독자 MRO 역량 확보]\n• 폴란드 국영 방산그룹 PGZ 산하 WZM, 독일 렌크와 협약 체결로 K2 전차 자동변속기 현지 수리 및 기술 이전 추진\n• 현대로템과의 협력으로 엔진 정비 권한을 확보한 데 이어 파워팩(엔진+변속기) 독자 유지·보수 체계 구축 완료\n• 부마르-와벤디 공장의 K2PL 차체 조립과 WZM의 파워팩 수명주기 정비로 폴란드 현지 역할 분담 이원화\n❗️\n파워팩 현지 정비 인프라 구축으로 군수 지원 역량 강화 및 전력 공백 최소화\n출처: [\ntheguru.co.kr\n]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=111188\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nsnt다이내믹 ㅠㅜ",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T03:33:09+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7938",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7938",
+      "text": "[주인도대사 \"韓·인도, K9자주포 사업 확대·K30방공체계·훈련기 등 협력 검토 착수\"]\n• 한국과 인도, 단순 무기 구매를 넘어 K9 자주포 사업 확대·K30 방공체계·차세대 훈련기·드론 대응 시스템 등 4대 핵심 방산 공동개발 추진\n• 인도 국방부, 현지 부품 조달 비율 70% 이상의 K9 바지라-T 300~335문 추가 도입 3단계 사업 승인\n• 104대 규모의 K30 비호복합 도입 협상 재개 및 약 150대 규모의 인도 공군 차세대 훈련기 도입 사업 참여 모색\n❗️\n완제품 수출을 넘어 현지 생산 및 공동개발 중심의 방산 파트너십 고도화\n출처: [\ntheguru.co.kr\n]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=111171\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n오래걸리겠지",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T03:32:26+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21652",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21642",
-      "text": "미국 상무부 공식 발표\n미국의 최첨단 반도체는 미국에서 생산될 것입니다.\n삼성전자는 총 5개의 첨단 반도체 생산공장을 건설하기 위해 텍사스 반도체 투자 규모를 기존 370억 달러에서 1,330억 달러로 확대합니다.\n이러한 투자는 미국의 가장 중요한 핵심 공급망을 안정적으로 확보하고, 미국 내 수천 개의 일자리를 창출합니다.",
+      "url": "https://t.me/bornlupin/21652",
+      "text": "일론 머스크\n스페이스X, 브로드컴과 자체 AI 반도체 개발 중이라는 로이터 기사 사실이 아니라고 부인",
       "images": [
-        "https://cdn5.telesco.pe/file/Xtt3UZYEaMTrW2dy0LhyBJmtEH8K8MkJsfrBdrWLOiSvhZvtp8qGgDiWUwUAzCGVihR3sotfwQyze2LPufjd3sXPxOz2qKY9ZMe5hjffRnzMd4tTw6QX2jPWnhmdoxPA0cgZ4wqjDS0o5gBJI_jA8y-wDqSXhka9yywW3Og63MTUIcT9zUs3YCPsQIKYiubOm-HgsLHtpJh0DiyldICjFvivPgc8EnwAcnBpcAa9ipWX9uh25HQyumcZOnIpfUY-tzJ2fqKE_ERIUdarqFxulF33ubgDGoBin55wlwasRIpnR1QzSmp4oDFTcKPP9n-vbXCxMWDHDl9Qi_Zma7gXBQ.jpg"
+        "https://cdn5.telesco.pe/file/UXNOuspVH_ZGVfw-1aSL6U7kbLgSHd4WDVqqsImez3YJz2gQkbgae5lVLN8da6PIvi8q0CR06nIc90giTz3v0R3EaK-NGbJV2eNWVAkaE4HrDbU--VTzTk-DT64yIx2t69HlE9NwhOGxG8RJMvzDfB_9Y2vbwXxIOAZxNje8v-SGkLGh7BRVpp28gfUPkNMiUfymH2_dcKpErfPTVGrlI07pvIkMd1ZleVXYDczFxIEI2cUkdd3xwaBnsNV-RN-5nKOrECt2rvNMV58XXNc5I6LovudwlkgioM7ZnCyO64GEQopZ1TmJnwbr3Bp6mm9Q44I2zBS8AV1lKP2hh5Afog.jpg"
       ],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:30:09+00:00"
+      "published_at": "2026-12-17T02:38:49+00:00"
     },
     {
-      "id": "tg:bornlupin/21641",
+      "id": "tg:bornlupin/21651",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21641",
-      "text": "메타, Muse Video 2 및 Muse Image 2 공개\n초기 아이디어 구상부터 완성된 영화 제작까지 지원하도록 설계된 메타 역사상 가장 강력한 미디어 모델인\nMuse Video 2와 Muse Image 2\n를 소개합니다.\n두 모델은 전체 콘텐츠 제작 과정에서 상호 연동되도록 설계됐습니다.\n🎬\nMuse Video 2\n여러 장면을 하나의 영상으로 생성하는 멀티샷(Multi-shot) 지원\n기존 영상을 끊김 없이 자연스럽게 연장\n자연어 명령을 통한 영상 편집(Video-to-Video)\n영상과 동기화된 오디오 자체 생성 지원\n🖼\nMuse Image 2\n텍스트 기반 이미지 생성의 사실감 향상\n단일 이미지의 정밀한 편집 지원\n여러 차례에 걸친 연속 편집에서도 인물 및 피사체의 고유한 특징과 일관성 유지\n메타는 Meta Model API,\n@Muse\n및 자사 앱 전반에 걸쳐 Muse Video 2와 Muse Image 2의 순차적인 배포를 시작합니다.",
+      "url": "https://t.me/bornlupin/21651",
+      "text": "트렌드포스)NSA, 양자내성암호 도입 가속화…반도체·네트워크 기업에 새로운 수혜 기회\n양자내성암호(PQC)가 이론적 연구 단계를 넘어 전 세계적으로 본격적인 도입 단계에 진입하고 있다.\n국가안보시스템(NSS) 운영기관과 공급업체에 PQC 도입을 가속화할 것을 촉구했다.\n이번 조치는 양자컴퓨팅 발전에 따른 사이버보안 위협뿐만 아니라,\n최첨단 AI 기업들이 최근 미국 정부에 보고한 일부 기존 암호화 시스템의 보안에 영향을 미칠 수 있는 연구 결과\n에도 영향을 받았다.\n이에 따라 관련 보안 표준이 IT 장비 조달 요건에 더욱 빠르게 반영되면서\n반도체, 서버, 네트워크 장비 전반의 보안 아키텍처와 제품 사양 업그레이드가 예상된다.\n1. 양자내성암호 도입 시급성 증가\n2024년 미국 국립표준기술연구소(NIST)가 최초의 PQC 표준을 발표.\n2027년부터 NSA는 차세대 국가안보시스템 조달 기준에 CNSA 2.0 보안 요건을 반영할 계획.\n이번 NSA 발표는 기존 암호화 시스템에 대한 잠재적 위협이 양자컴퓨팅을 넘어 확대될 가능성을 시사.\nAI 발전 역시 기존 암호체계의 안전성을 위협하는 요인으로 부상하고 있다는 점이 주목된다.\n2. 반도체·서버·네트워크 장비 업그레이드 수요\n현재 주류 CPU는 이미 PQC 알고리즘을 실행할 수 있어 일부 애플리케이션은 소프트웨어와 펌웨어 업데이트만으로 대응할 수 있다.\n다만 PQC는 일반적으로 암호키와 디지털 서명에 더 많은 저장공간이 필요하다.\n기존 ECDSA P-256 전자서명 크기 64바이트\n양자내성암호 ML-DSA-65 전자서명 크기 3,309바이트\n기존 대비 50배 이상 증가\n이에 따라 일부 반도체에서는 온칩 메모리 용량 확대와 전용 암호화 가속 모듈 수요가 증가할 전망이다.\n반도체\n온칩 메모리 용량 확대\n전용 암호화 가속기 탑재\n하드웨어 기반 보안 기능 강화\n서버\n보안 부팅(Secure Boot) 구조 변경\n펌웨어 검증 방식 업그레이드\n하드웨어 신뢰 기반(HRoT) 아키텍처 개선\n네트워크 장비\n암호화 연산 처리 능력 확대\n패킷 크기 증가 대응\n데이터 전송 성능 유지 및 개선\n기존 하드웨어의 고정형 보안 검증 구조, 메모리 용량, 연산 성능 등의 제약으로 소프트웨어 업데이트만으로 대응하기 어려운 경우 반도체 사양 업그레이드와 장비 교체 주기가 앞당겨질 가능성이 있다.\n3. 주요 수혜 기업\n① 보안 반도체 IP — 초기 직접 수혜\nRambus(\n$RMBS\n)\neMemory\nPUFsecurity(eMemory 자회사)\nPQC와 하드웨어 신뢰 기반(HRoT) 기술을 통합하고 있다.\n차세대 반도체 설계에 해당 기술이 채택되면서 IP 라이선스 수입과 양산 로열티 증가가 기대된다.\n② 보안 컨트롤러 및 메모리\nASPEED(에이스피드)\n— COMPUTEX 2026에서 PQC를 지원하는 AST1040, AST1840, AST1080 공개.\nNuvoton(누보톤)\n— 보안 컨트롤러 반도체.\nWinbond(윈본드)\n— 보안용 NOR 플래시 메모리.\n③ 기업용 사이버보안 장비\nLanner Electronics\nCASwell\nAEWIN\n글로벌 사이버보안 기업들의 하드웨어 업그레이드 수요에 따른 수혜가 예상된다.\n④ 데이터센터 네트워크 장비\nAccton(액톤)\nWistron NeWeb(WNC)\n— 2026년 OCP 글로벌 서밋에서 PQC 솔루션 공개.\nZyxel Group\n— 자회사를 통해 핵심 인프라용 PQC 보안 시장 공략.\n⑤ 통신 및 소비자용 네트워크 장비\nSercomm, Arcadyan은 통신사의 장비 교체 주기에 따라 수혜 규모가 결정될 전망.\nDrayTek, D-Link 등 중소기업·소비자 시장 중심 업체들은 단기적으로 규제 준수 및 개발 비용 증가 부담이 더 클 것으로 예상.\n4. PQC 수익화 시점\n단기\n소프트웨어 및 펌웨어 업그레이드\n보안 IP 라이선스 매출\n신규 제품 설계 채택(Design-in)\n중기\n베이스보드 관리 컨트롤러(BMC)\n보안 컨트롤러 반도체\n하드웨어 보안 모듈(HSM)\n기업용 사이버보안 장비\n2028년 이후\nPQC 지원 반도체 본격 양산\n통신장비 교체 및 업그레이드\nIP 로열티 매출 확대\n하드웨어 판매 매출 본격 증가\n5. 공급망별 수혜 강도\n반도체 기업\n보안 기능 확대와 기기당 반도체 탑재 가치(Content) 증가를 통해 수혜를 받을 전망이다.\n네트워크 장비 기업\n장비 교체에 따른 출하량 증가와 평균판매가격(ASP) 상승이 기대된다.\n다만 추가 부품 및 소프트웨어 개발 비용으로 수익성 압박이 발생할 수 있다.\n파운드리·첨단 패키징 기업\n단기 및 중기적으로 PQC 도입에 따른 직접적인 수요 증가 효과는 제한적일 전망이다.\nhttps://www.trendforce.com/news/2026/12/17/insights-nsa-ramps-up-post-quantum-cryptography-push-setting-the-stage-for-chip-and-networking-vendors/",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T02:25:58+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7935",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7935",
+      "text": "[GS\n🎴\n조선·방산·건기] 수급 브리핑 12/17(목) 11:01\n외국인·기관 순매수 · 22종목 · 5일 합산 억원 · 오늘 잠정(가집계 10:00) 포함\n📈\n사는 쪽 · 시총 대비 5일\n· HD현대마린엔진 +0.2% · 외인 -1 · 기관 +32 · 외인 3일째 순매도\n· 한화엔진 +0.2% · 외인 -203 · 기관 +249 · 외인 17일째 순매도\n· LIG D&A +0.1% · 외인 -6 · 기관 +103\n📉\n파는 쪽 · 시총 대비 5일\n· 한국카본 -0.1% · 외인 -17 · 기관 +8 · 외인 3일째 순매도\n· 한국항공우주 -0.1% · 외인 +20 · 기관 -97\n· 세진중공업 -0.1% · 외인 +2 · 기관 -5 · 기관 3일째 순매도\n오늘(잠정): 한화에어로스페이스 외인 -32 · 삼성중공업 외인 +26 · 한화오션 외인 -26\n⚙️\n기계적 수급 (ETF/패시브)\n· 한국항공우주 패시브 순매도 미미 · ADV -2.0%\n· 현대로템 패시브 순매도 미미 · ADV -1.2%\n· 한화시스템 패시브 순매도 미미 · ADV -1.1%",
       "images": [
-        "https://cdn5.telesco.pe/file/PYEz6TeN0TQLP4cgIpIyKK9j4nq-hdMC3kIom3xybA9y11sfLk3D5YAYa3Vv4RPxWTEx-Zy3-DRUcVhv3tFiSmftxbVPJlxAMF--ufbPg6KCU9_SxkFG5y8my5I8c8fC66Yp3ePggCnEHLi3HNYMNuMY3qKksiTksci2dmyc4MB8NWr2W7mJkj8nSwlCXaOLEParqo2ayIe0osIiXnnDcvB_GpSg7mAMB0MOq9L2Ka0RCpZjqTfsx6kGLMy3AJRrcg52KuVi1uD5Mlm1DeqIp6PCKDXyvq1GHKeASYy4pUxfbXok5mv1GhwKD6CJPx5UUMi_myhdRMqL7zvbgFwgiA.jpg"
+        "https://cdn5.telesco.pe/file/v9Au3GaCromO4Sx7R9KVCQRG8gciSQKMoSjB0QMWkD3_aNz135BtUuLOAdIZM9Pt543raywl_dKyfNHGIdQtoMSCbx3bttkUnUxlSXVF1yGO9NaKo1yxapeZGCIC4fwfcv-5qVRbz-RrjBtTh6HJBSdlBtbkXm-wFCIe2Tw9GXZF6PihaPoQuJgJq69mmv-gcqMRasRe3fb6B8cjIevQ7yt0iO6GoX9_9fwTD9PltFKt0hBbBblEjGvRXyq-zbWBA73-SfeM9y0u2d0NCQsgFDT1D5BtvWBRyhMh0MOKErqlSTLpb9ka596RPWDYiFzW3v868941bIdY2rYXm4g7rg.jpg",
+        "https://cdn5.telesco.pe/file/HLIZQVgVCXEBq8mwoeDw9ioBsKajDj6iVDREp_Ze3D9qmoRsxa-uyDchqHh1sfecX16HJYlGrXn3h-c_E5bTvLUY7ZfL5lXT10issDf0Qeg8cne7OFarbS8CZ8xUsQyoWW4PtfolP6asSFHUBIRBuc39tv1Xmp1GddTfu3iL4tQcRxWeFyC33fWscC9WkShtUqxSrvwMSLHlQk7mlgq1oQnEu5pslQbEYhOmfGLSbhaXx9kqh9tIQwARgu3rfLEDC3Yo8gNhih4oArcxc1948K3KevEaDTj_4hL4UfVDZ2Lh0D3BlrLEHusZMUuvpaDsfSXfCCwi4vXm4waLi-sVEw.jpg",
+        "https://cdn5.telesco.pe/file/I8LJv1fvn0lA_tk8KYYuFgcFVlK8BAOxdOeeVnSZLcpjrs6qA7sjngkGipjtAjbziWLbNGDqPDOhr8_vJo32z-K0hhuXG8qKjuh_W6hlSVjwSMYtBOtYoNZ7WGXcpYmvGe0bp9MjSraNKSPBdFGo0LfaUbczd92ncfFOw_RaGAKJTcOCZzFY6wLrUrGZNDw43O94VLVW697ZgwZmQl8AmYUFDLCNdoiXtZo5r_dEPIz6AZ5nsUco4_Ek9RHddVQB8irDNPpFgl3YUEEGQB8Ekj6oQAcRymnt2cVWJSthOlULhxOvkq5ouHUu2ilaGDJSiLxcuBpiD9_Q5p56r-Q4cQ.jpg"
       ],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:25:51+00:00"
+      "published_at": "2026-12-17T02:13:04+00:00"
     },
     {
-      "id": "tg:bornlupin/21640",
+      "id": "tg:HI_GS/7934",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7934",
+      "text": "[LIG D&A·PTDI, 인니 공군 전투기 탑재용 '정밀유도폭탄' 공동개발]\n• LIG D&A와 인도네시아 PTDI가 국산 GPS 유도키트로 TAG-82 폭탄을 정밀유도무기로 전환하는 공동개발 추진\n• KGGB 기반 유도키트와 인니 전투기 T-50i 연동 기술 시연 완료, 현지 KP III 시설에 생산·조립·MRO 거점 구축 예정\n• 미국산 폭탄 의존도 감소 및 사거리 100~110km 정밀유도화로 인도네시아 방산 자립도 강화 및 비용 절감 기대\n❗️\n한-인니 방산 기술 협력 심화 및 인니 공군 무기 체계 현대화 가속화 핵심 모멘텀\n출처: [더구루]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=111167\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nKGGB 굳 → 확산되거라",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T01:35:56+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7933",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7933",
+      "text": "[LIG D&A, 2337억 규모 '아리랑위성 8호' 탑재체 개발 수주]\n• LIG 디펜스&에어로스페이스, 한국항공우주연구원과 2337억원 규모 아리랑위성 8호 탑재체 개발 계약 체결\n• 계약기간은 2032년 12월 31일까지이며, 금액은 지난해 연결 매출액 대비 5.43% 규모\n• SAR 탑재체에 고해상도 광역 관측 및 다중정적 영상레이다 기술을 동시 적용해 위성시스템 통합개발 역량 강화 전망\n❗️\n대형 위성용 SAR 탑재체 개발을 통한 우주·방산 부문 기술 경쟁력 제고\n출처: [뉴시스]\nURL:\nhttps://www.newsis.com/view/NISX20261217_0003912651\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n아까 그 수주",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T01:35:16+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7932",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7932",
+      "text": "[LIG D&A, 장거리레이더 초도 양산 2,558.59억 원 계약]\n• 방위사업청과 2558억5900만 원 규모의 장거리레이더 초도 양산 계약 체결\n• 계약 기간은 2024년 12월 15일부터 2030년 말까지이며 수량은 기밀로 비공개\n• 2017년 중단 후 2024년 국내 기술로 개발 완료한 장거리레이더의 양산 본격화\n❗️\n국내 독자 기술로 개발된 장거리레이더의 초도 양산 본격 돌입으로 방산 매출 다변화 기여\n출처: [DART]\nURL:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800071\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nASEA, KAMD",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:37:15+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7931",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7931",
+      "text": "[HD현대 설계 페루 상륙지원함 2척 취역, 中남미 최대 수출 첫 결실]\n• 페루 해군, HD현대중공업 설계와 시마페루 협력으로 건조된 보조군수지원함(BALOG) 2척 취역\n• HD현대중공업과 시마페루, 2024년 4월 체결한 약 4억6300만 달러 규모 함정 4척 건조 계약의 첫 성과\n• HD현대중공업이 설계·장비 패키지·기술 지원을 제공하고, 2029년까지 전체 계약 물량 인도 예정\n❗️\n중남미 최대 방산 수출 계약의 첫 실물 인도 성공으로 향후 추가 후속 사업 수주 가능성 확대\n출처: [데일리방산]\nURL:\nhttps://www.dailydefense.co.kr/news/articleView.html?idxno=3504\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n바바~ 우리랑 하니깐 좋치?",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:35:19+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7930",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7930",
+      "text": "[한·페루 정상회담 오늘 — 잠수함 공동개발·전차 공급 협정 추진]\n• 이재명 대통령, 페루 방문해 17일 후지모리 대통령과 정상회담 개최\n• 한국항공우주산업(KAI) KT-1P 기본훈련기 협력 이어 K2전차 54대 및 차륜형 장갑차 141대 등 지상 장비 공급 협정 추진\n• 정기선 HD현대중공업 회장 동행 속 페루 해군 차세대 잠수함 건조사업 수주의향서(LOI) 체결 및 공동개발 가능성 대두\n❗️\n페루 신정부와의 방산 패키지 수출 및 핵심광물 협력 구체화 기대\n출처: [뉴스1]\nURL:\nhttps://www.news1.kr/politics/president/6389441\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n잘됐니?",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:34:42+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7929",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7929",
+      "text": "[1646t 상륙함 페루서 띄운 HD현대중공업, 2조 원 잠수함 첫 수출 추진]\n• HD현대중공업, 페루 시마 조선소에서 건조한 1646t급 상륙지원함 2척 현지 취역\n• 수심 3000m 태평양 해저 환경을 반영한 1500t급 수출형 잠수함 기본설계 완료\n• 2027년 1분기 척당 최대 1조 원, 총 2조 원 규모 잠수함 정식 계약 체결 목표\n❗️\n수상함 현지 공동건조 성과를 바탕으로 한 첫 해외 잠수함 수출 가시화\n출처: [글로벌이코노믹]\nURL:\nhttps://www.g-enews.com/article/Politics/2026/12/202612170655224999fbbec65dfb_1\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n대화 잘되고 있나? 로템은요?",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:34:05+00:00"
+    },
+    {
+      "id": "tg:HI_GS/7928",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/7928",
+      "text": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800076\n다목적실용위성 탑재체",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:25:55+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21650",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21640",
-      "text": "삼성전자, 2030년 DDR6 시대 진입 전망…LPDDR의 AI 서버 시장 진출로 세대교체 가속화\n- digitimes\nAI 서버의 메모리 대역폭과 에너지 효율에 대한 요구가 지속적으로 높아지면서\n저전력 DRAM(LPDDR)이 모바일 기기를 넘어 서버 시장으로 빠르게 확장하고 있다.\n삼성전자는\nLPDDR이 과거 DDR이 다양한 최종 응용 시장에서 담당했던 역할을 점차 이어받을 것\n으로 전망했다.\n또한 업계는\n2030년 DDR6 출시를 목표로 하고 있으며, 2027년 말부터 2028년 사이에 순차적으로 기술 검증 성과를 확보할 수 있을 것\n이라고 밝혔다.\n삼성전자 메모리사업부 상품기획팀장인 최장석은 최근 한국 과학기술정보통신부가 주최한 ‘제7회 AI 반도체 미래기술 콘퍼런스’에서 다음과 같이 설명했다.\n과거 DDR은 PC와 서버 등 다양한 분야에서 광범위하게 사용됐지만, 이제는 LPDDR 역시 다양한 응용 분야로 확대되고 있다.\nDDR과 LPDDR의 시장 내 역할이 세대교체되는 현상은 최근 메모리 산업에서 나타나는 가장 중요한 변화 중 하나다.\nhttps://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778458_72752A0Y4ADP6V93MJOAG&cf=A21",
+      "url": "https://t.me/bornlupin/21650",
+      "text": "아마존 CEO 앤디 재시, All-In 인터뷰   “AWS는 2027년과 2028년 각각 40%의 매출 성장을 예상하며, 향후 10~20년 내 연매출 1조 달러를 돌파할 것으로 전망한다.”  1. AWS의 폭발적인 AI 성장  • AWS 출범 초기 3년간 연환산 매출은 5,700만 달러였지만, 생성형 AI 사업은 첫 3년 만에 연환산 매출 250억 달러를 돌파. 약 440배 규모. • 현재 AWS 연환산 매출은 약 1,850억 달러.  • 2027년과 2028년…",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:22:43+00:00"
+      "published_at": "2026-12-17T00:22:43+00:00"
     },
     {
-      "id": "tg:bornlupin/21639",
+      "id": "tg:bornlupin/21649",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21639",
-      "text": "일라이 릴리(\n$LLY\n), 경구용 GLP-1 치료제 유럽서 제2형 당뇨병 치료 승인 - WSJ\n일라이 릴리의 경구용 GLP-1 치료제 파운데이요(Foundayo, 성분명 오르포글리프론)가 유럽연합 집행위원회(EC)로부터 체중 관리 및 성인 제2형 당뇨병 치료 승인을 획득했습니다.\n릴리에 따르면 이번 승인으로 파운데이요는 유럽연합(EU)에서 비만과 제2형 당뇨병 두 가지 적응증을 모두 승인받은 최초의 경구용 GLP-1 치료제가 됐습니다.\n앞서 지난주에는 미국 식품의약국(FDA)으로부터 성인 제2형 당뇨병 환자의 혈당 개선 용도로도 승인을 획득했습니다.\nhttps://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-receives-approval-to-treat-type-2-diabetes-in-europe-ea6d180c",
+      "url": "https://t.me/bornlupin/21649",
+      "text": "아마존 CEO 앤디 재시, All-In 인터뷰\n“AWS는 2027년과 2028년 각각 40%의 매출 성장을 예상하며, 향후 10~20년 내 연매출 1조 달러를 돌파할 것으로 전망한다.”\n1. AWS의 폭발적인 AI 성장\n• AWS 출범 초기 3년간 연환산 매출은 5,700만 달러였지만, 생성형 AI 사업은 첫 3년 만에 연환산 매출 250억 달러를 돌파. 약 440배 규모.\n• 현재 AWS 연환산 매출은 약 1,850억 달러.\n•\n2027년과 2028년 각각 전년 대비 40% 매출 성장 예상.\n• 향후 10~20년 내 AWS 연매출 1조 달러 돌파 전망. 아마존은 리테일과 AWS에서 각각 연매출 1조 달러 규모의 사업을 보유할 가능성.\n• 향후 3~5년 안에 사실상 모든 애플리케이션과 고객 경험이 AI를 중심으로 재설계될 것.\n2. AI 수요는 여전히 극초기 단계\n현재 AI 도입은 양극화된 모습을 보이고 있음.\n• 한쪽에서는 AI 연구소와 ChatGPT, Claude Code 같은 서비스가 막대한 컴퓨팅 자원을 소비.\n• 다른 한쪽에서는 기업들이 고객 서비스 자동화, 사기 탐지, 업무 자동화 등을 통해 비용 절감과 생산성 향상을 실현.\n• 그러나 대부분의 기존 기업용 애플리케이션은 아직 AI 추론을 전면적으로 활용하도록 재설계되지 않았음.\n• 향후 기존 애플리케이션의 대대적인 전환이 진행되면서 추론 수요가 크게 확대될 전망.\n3. OpenAI·앤트로픽과의 협력 및 수주잔고\n• OpenAI와 앤트로픽 모두 AWS의 자체 AI 반도체 Trainium에 대해 다년간, 수 GW 규모의 사용 계약을 체결.\n• 양사 모두 아마존 자체 CPU인 Graviton의 대규모 사용자.\n•\nAWS 수주잔고는 약 5,800억 달러.\n• 일부 경쟁사와 달리 소수 고객에 대한 수주 의존도가 높지 않고 고객 기반이 다변화돼 있음.\n• 포춘 1000대 기업의 약 80%가 AWS의 AI 추론 서비스인 Bedrock을 실질적으로 활용 중.\n4. 2027년 CapEx 대폭 확대\n• 2026년 CapEx 약 2,200억 달러.\n• 직전 분기 CapEx 770억 달러.\n•\n2027년에는 올해보다 상당히 많은 금액을 투자할 계획.\nAWS의 자본지출은 크게 두 가지로 구분.\n① 데이터센터 시설 투자\n• 매출 발생 약 2년 전부터 선제적으로 투자.\n• 내용연수 약 30년.\n• 한 번 건설하면 여러 세대의 서버와 네트워크 장비를 교체하면서 활용 가능.\n② 서버 및 네트워크 장비 투자\n• 전체 CapEx에서 더 큰 비중을 차지.\n• AI 반도체, 서버, 네트워크 장비, 메모리, SSD, HDD 등 포함.\n• 실제 사용 수개월 전에 투자하며 수요가 확인되지 않으면 집행하지 않음.\n5. AI 인프라 투자 수익성과 FCF\n• 서버 및 네트워크 장비 내용연수 5~6년.\n• 대규모 컴퓨팅 계약 대부분 5년.\n•\n장비 투자 손익분기점은 약 2~3년.\n현재는 수많은 데이터센터를 동시에 건설하고 장비를 배치하면서 잉여현금흐름(FCF)에 부담이 발생하고 있음.\n그러나 데이터센터가 가동되고 서버와 네트워크 장비가 손익분기점을 넘어서면 전체 사용기간 기준 FCF와 투하자본수익률(ROIC)은 매우 매력적이라는 설명.\n장기적으로 현재의 대규모 투자를 통해 매출과 FCF가 훨씬 더 큰 기업이 될 것으로 확신.\n미국의 가속 감가상각 세제 혜택은 도움이 되지만 투자 결정을 좌우할 정도의 요인은 아니라고 평가.\n6. AI 성장의 병목은 전력·메모리·반도체\n“수요는 충분하다. 전력과 메모리, 일부 반도체의 공급 제약이 없었다면 지금보다 더 빠르게 성장할 수 있었을 것이다.”\n• 2027~2029년에도 막대한 규모의 신규 전력 공급이 추가될 예정.\n• 현재 확보 가능한 전력으로도 2027~2028년 각각 40% 매출 성장이 가능하다고 전망.\n• 추가 발전설비 확보를 위한 자금 지원에 적극 참여 중.\n• 원자력과 소형모듈원자로(SMR)가 향후 중요한 역할을 담당할 것으로 기대.\n7. 자체 AI 반도체와 모델 개발 전략\n• AI의 대중화를 위해서는 현재 지나치게 높은 추론 비용을 낮추는 것이 필수적.\n• 자체 반도체와 자체 AI 모델을 동시에 개발해 비용 통제력을 확보할 계획.\n• 자체 추론 모델 Argo는 소프트웨어 개발과 AI 에이전트에 최적화된 오픈웨이트 모델.\n• 재시는 Argo가 최고 수준의 폐쇄형 모델과 유사한 성능을 제공하면서 비용과 속도에서 우위를 갖는다고 주장.\n• 아마존은 반도체부터 인프라, 모델 개발, 추론 서비스, AI 에이전트까지 모든 계층에 참여할 방침.\n8. AI 모델 시장과 오픈소스\n• 하나의 모델이 모든 시장을 지배하는 상황은 발생하지 않을 것.\n• 향후 서구권에서 비슷한 성능을 갖춘 6~8개의 주요 모델이 경쟁할 것으로 전망.\n• 앤트로픽, OpenAI, 아마존이 주요 사업자에 포함될 것으로 예상.\n• 기업들은 특정 모델에 종속되기를 원하지 않으며 비용, 성능, 지연시간, 목적에 따라 여러 모델을 병행할 것.\n• 오픈웨이트 모델을 규제로 퇴출하는 것은 미국 역사상 가장 큰 실수 중 하나가 될 수 있다고 경고.\n• 앤트로픽의 다리오 아모데이 역시 오픈웨이트 모델의 존재 필요성을 인정한다고 설명.\n9. AI가 가져오는 실제 생산성 혁신\n아마존 내부 사례를 공개.\n• Bedrock 핵심 엔진 재구축\n기존 예상 40명·1년 → AI 활용 엔지니어 5~6명·65일.\n• Amazon Quick 문서작성·스프레드시트·프레젠테이션 기능\n개발자 3~4명이 단 2주 만에 구축.\n• 향후 개발팀은 더욱 소규모화되고 여러 직무를 동시에 수행하게 될 것.\n• 거의 모든 기존 애플리케이션이 AI 에이전트에 대응할 수 있도록 재설계돼야 할 것으로 전망.\n10. 가장 우려되는 AI 리스크는 사이버보안\n“사이버보안 위험은 이론적인 위험이 아니다. 이미 현실에서 발생하고 있다.”\n• 최신 AI 모델이 발견하는 소프트웨어 취약점은 과거보다 기하급수적으로 증가.\n• 반면 대부분의 기업은 보안 패치를 배포하는 데 수주에서 수개월이 소요.\n• 향후 실시간에 가까운 위협 탐지 및 보안 업데이트 역량이 필수적.\n• 오래된 암호화 기술을 사용하는 기업들은 양자내성암호(PQC)로 신속하게 전환해야 한다고 강조.\n• 아마존과 AWS는 이미 구축한 암호화 시스템의 대다수가 양자내성암호에 대응한다고 설명.\nhttps://x.com/DrNHJ/status/2133356137860973023?a=Bw0BjtxP3jdHJNiS18w&s=20",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:16:20+00:00"
+      "published_at": "2026-12-17T00:18:53+00:00"
     },
     {
-      "id": "tg:bornlupin/21638",
+      "id": "tg:bornlupin/21648",
       "source": "telegram",
       "author": "bornlupin",
       "author_name": "루팡",
       "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21638",
-      "text": "삼성전자, 미국 텍사스 반도체 투자 1,330억 달러로 확대 - 로이터\n삼성전자가 미국 텍사스주 반도체 투자 규모를 기존 대비 3배 이상인 최대 1,330억 달러(133B)로 확대하고, 반도체 공장 3곳을 추가 건설할 계획이라고 발표했습니다.\n1. 투자 규모 대폭 확대\n기존 투자 계획 370억 달러 이상\n신규 총투자 계획 최대 1,330억 달러\n신규 반도체 공장 3곳 추가 건설\n신규 공장 건설에 약 750억 달러(75B) 투입\n2. 첨단 반도체 생산 확대\n신규 공장에서는 다음과 같은 첨단 기술을 지원할 예정입니다.\n2나노 공정 기반 첨단 로직 반도체 생산\n첨단 패키징(Advanced Packaging)\n차세대 애플리케이션 및 시스템용 반도체 기술\n3. 텍사스 공장별 진행 상황\n테일러 제1공장(Fab 1)\n현재 가동에 들어간 상태\n2027년 본격적인 양산 시작 예정\n테일러 제2공장(Fab 2)\n현재 건설 진행 중\n2030년 생산 시작 예정\n신규 공장 3곳\n약 750억 달러 투자 예정\n2나노 첨단 로직 반도체 및 첨단 패키징 지원\n구체적인 양산 일정은 미공개\n오스틴 기존 공장\n생산 공정 및 인프라 업그레이드 진행\n차세대 애플리케이션과 시스템을 위한 신기술 도입 추진\nhttps://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/",
+      "url": "https://t.me/bornlupin/21648",
+      "text": "Arm 공식 계정\nAI 에이전트와 물리적 세계를 연결하기 위해 앤트로픽(Anthropic)과 협력합니다.\n우리 양사는 공동 개발 기관인 HHMI 자넬리아 연구 캠퍼스(Janelia Research Campus)와 함께 모델 하드웨어 표준(Model Hardware Standard, MHS)을 발전시켜 왔습니다.\n이를 통해\n개발자들은 실험실의 연구 장비부터 공장 현장의 로봇에 이르기까지 다양한 물리적 시스템에 AI 에이전트를 안전하게 연결\n할 수 있게 됩니다.",
+      "images": [
+        "https://cdn5.telesco.pe/file/hL-hWpWwL_8DaB8jxOdqrNiXsWlb9FFUIxtDfK3nWfy_OjX0xYrQEa6pB7d2yUX4Wk1BuhuKBedzrlGgsSiDDMft9XOADQV9DthTvqZrZzmGhsXciJC-2V3q40gfTJzDLaiUCBZVjl3NITLPlPrg55FSdzuTd8G5X9lJ5BrnjS3BmR5S8bk8vo6CXIq8NhK6XUbGKXmz7YyMSvgKQuf0i65Vp_u6MUni3_eczDlZW5gvnzBogw35DZieLc19hiFQ_II_Noqo8U16vB5SjKlg-MDNdTJh5zIKjLaELyFGAlyYjMLKDZ3cFTVmacO_2VLeTc4RCpeNuw3cYnr2uPo8fg.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:08:36+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21647",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21647",
+      "text": "빌 애크먼(Bill Ackman)\n“내가 아는 모든 주식이 정말 싸다. 말도 안 되게 싸다.”",
+      "images": [
+        "https://cdn5.telesco.pe/file/l4d8XA9f8040BURJehj3BUur8bjVdQxLBRlg0OC8i9FMg_3aC_VfDXByenW2vEgr9sm8qEDskCeXhWDmGAJf2d-Ejx8OdXl0fEKPcmcOAe85DB_A3UTHy3GxP8ogLamN-x_IfdihVHiBiN7JfgTBNA52yrpBzr-TVpPraWTAkrGrZhaJAU2DRXni1cdwH5dYDQczqgN_Ukt1cN9pSi0LpQrc85yNjZSP-T0UBjpLwJb1yZJoxVhZ25N3xPNzzcZYL4p3UbgL9I65scV68Z5xs8cLzb3iTBKYaliJ5sNFEDR90Rn9uyKMCjW8QxVejFHlBzQY_Y7EFlVc3tdx5iBkQQ.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:04:34+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21646",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21646",
+      "text": "도널드 J. 트럼프\n지난 9월 저와 세계에서 가장 중요한 기술 기업들의 수장들이 서명한 역사적인 ‘초지능(Super Intelligence)에 관한 백악관 협정’은 대단한 성공을 거두었습니다.\n제가 이끄는 초지능 전담 조직(SIF, Super Intelligence Force)과 협력하여 앤트로픽, 구글, 메타, 엔비디아, 오픈AI, SpaceXSI는 모든 미국인의 이익을 보호하고 삶을 개선하겠다는 약속을 신속하고 효율적으로 이행해 왔습니다.\n초지능 전담 조직과 초지능 기업들 간의 매우 중요한 협력은 물론, 소비자, 공익단체, 핵심 인프라 공급업체 및 종교단체들과의 협력을 통해 미국은 초지능 분야에서 세계적인 리더십을 지속적으로 유지하고 있습니다.\n많은 사람들은 초지능이 산업혁명과 인터넷보다도 더 큰 변화를 가져올 것이라고 말합니다. 동시에 우리는 미국 국민의 안전을 확실히 지키고 있습니다.\n위대한 기업들과 강대국들을 포함한 많은 다른 주체들도 이 역사적인 백악관 협정에 서명하고, 초지능(SI) 분야에서 우리 행정부와 미국이 주도하는 리더십에 동참하는 데 강한 관심을 표명했습니다.\n신중한 검토 끝에, 저는 미국의 위대한 두 기술 기업인 아마존(Amazon)과 마이크로소프트(Microsoft) 역시 백악관 협정에 서명하고, 기존 서명 기업들이 백악관에서 저와 함께 미국 국민에게 했던 것과 동일한 약속을 할 수 있도록 승인했음을 자랑스럽게 발표합니다.\n우리는 함께 미국을 새로운 도약의 경지로 이끌 것입니다.\n이 사안에 관심을 가져주셔서 감사합니다!",
+      "images": [
+        "https://cdn5.telesco.pe/file/pc8pAVO7jqBxHimBBnp_q5CXxkZzDmIa0BC4I1l8ih_yBZ3KvZxyKYASm2QHzppSfyGC413dWfWqLjphin2ItUyFYrlmmm-9ikapn1Td17pkTUG2Xntn4UqKBmXplfIGpkXqpqX6k39NwPq1ARJEhDuPGQOnA3sfzDDU4x_7a75kkIuk6ClmV5f-GAKwV2QeyKNRqGJsU1o561M36p088Z-1bLnSXceZAna80I_iABo793vsfklOsmf9aCO-ecVKs5SLsNw9qoisKnm1oqFfyynl9Ut92VhQw9zHEt2jCxIRDKcWoS6WLT6rl_pHiiGRHtvZLCEXzJMI_m9RCdnYiA.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-17T00:01:31+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21645",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21645",
+      "text": "루이지애나주, 메타 데이터센터용 신규 발전소 7기 건설 승인\n루이지애나주 공공서비스위원회(LPSC)는 약 8시간에 걸친 논의 끝에\n메타(META)의 리치랜드 패리시 데이터센터에 전력을 공급하기 위한 엔터지(ETR)의 신규 발전소 7기 건설 계획을 승인했습니다.\n루이지애나주 위원회는\n올해 초 대규모 발전 및 송전 프로젝트의 인허가 절차를 단축하는 신속 승인 제도(Lightning Directive)를 이번 사업에 적용하기로 결정\n했습니다.\n이에 따라 최종 승인까지 1년도 걸리지 않았습니다.\nhttps://www.wbrz.com/news/public-service-commission-approves-new-power-plants-for-meta-data-center?utm",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-16T23:13:36+00:00"
+      "published_at": "2026-12-16T23:58:24+00:00"
     },
     {
       "id": "tg:globaletfi/23164",
@@ -146,30 +358,6 @@
       "published_at": "2026-12-16T23:10:50+00:00"
     },
     {
-      "id": "tg:HI_GS/7927",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7927",
-      "text": "[미 NAHB 12월 지수 24 — 2012년 이후 최저권]\n• 미 NAHB 12월 주택시장지수(HMI) 전월 대비 1포인트 하락한 24 기록\n• 고금리와 건축 비용 상승 및 경제적 불확실성 지속으로 32개월 연속 기준선 50 하회\n• 2027년 단독주택 건설 감소 전망되며 주택시장 침체 장기화 시그널 확산\n❗️\n고금리와 주택 비용 부담에 따른 건설업 심리 악화 지속\n출처: [Advisor Perspectives]\nURL:\nhttps://www.advisorperspectives.com/dshort/updates/2026/12/16/nahb-housing-market-index-builder-confidence-december-2026\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nㅜ",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T22:52:44+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7926",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7926",
-      "text": "[다올투자증권 조선/기계/방산 최광식]\n12/17(목) 데일리뉴스\n🛳\n조선\n[TradeWinds]\nGolar LNG seals $960m refinancing deal on FLNG unit Hilli\nMomentum builds around car carriers after Wallenius Wilhelmsen sales\nAfrican line revived after nine years with first ship deal\nDrones strike Sinokor tankers in Fujairah anchorage, sparking fire and injuring seafarer\nGreek fleet value eclipses national GDP as shipowners’ fortunes soar\n[Upstream]\nFirst US FLNG project yields another contract\nBrazil to include four more pre-salt blocks in future acreage bid rounds\nRepsol teams up with Indian companies to boost production in Venezuela\nEni and Jogmec sign LNG supply framework to strengthen Japan‘s energy security\nUS operators see higher spending in 2027 but will stick to budgets: Dallas Fed\n🚢\n조선\n한화오션, 중형 가스운반선 시장 22년만에 재진입…2척 수주\nhttps://tinyurl.com/298respc\n삼성중공업, 美 해군 MRO 자격 취득…’마스가‘ 보폭 확대\nhttps://tinyurl.com/2aa46uq5\n정기선, 李대통령과 페루 조선소 찾는다…2조 잠수함 수출 ’초읽기‘\nhttps://tinyurl.com/2dhelufd\n한화오션, 바다 위 원전 시장 도전…한국전력기술과 부유식 원자력 발전선 개발\nhttps://tinyurl.com/28trbylq\nHD현대마린솔루션 ”싱가포르 주식 3천379억원에 추가취득“\nhttps://tinyurl.com/289897yh\n에너지연·삼성중공업, ’암모니아 캐치 시스템‘ 한국선급 기본승인 획득\nhttps://tinyurl.com/2yharqtd\nHD현대 모시기 나선 印 정부, 금융지원 문턱 낮췄다\nhttps://tinyurl.com/26nql4xb\n🚀\n방산\nLIG D&A, 방사청과 2천559억원 장거리레이더 양산 계약\nhttps://tinyurl.com/23yu66pk\n李대통령, 페루 리마 도착…K-방산 중남미 진출 확대 주목\nhttps://tinyurl.com/288cwgtz\n방사청, ’K-탄약‘ 수출 활성화 위한 민관 협의체 구성\nhttps://tinyurl.com/25lljbrj\n방사청, K-방산 활성화 위한 ’디지털 트윈‘ 제도화 착수\nhttps://tinyurl.com/278uf55l\n* 위 내용은 보도된 사실의 단순요약으로 별도의 컴플라이언스 절차 없이 제공됩니다",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T22:43:27+00:00"
-    },
-    {
       "id": "tg:enc210406/4772",
       "source": "telegram",
       "author": "enc210406",
@@ -180,18 +368,6 @@
       "images": [],
       "summary_ko": "",
       "published_at": "2026-12-16T22:24:42+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7925",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7925",
-      "text": "[HD한국조선해양, 지난달 누적 수주 19억달러…연간 목표 140% 달성]\n• HD한국조선해양 11월 누적 수주액 19억900만달러로 연간 목표 13억6500만달러의 139.9% 달성\n• 조선 부문 선박 13척 및 기자재 수주 동반 증가로 전년 동기 대비 누적 수주액 152.8% 급증\n• HD현대중공업·HD현대삼호 포함 조선 3사 합산 누적 수주액 289억2700만달러로 연간 목표 107.8% 기록\n• 내년 세계 신조선 발주량 감소 전망 속 고부가가치 선박 중심 선별 수주 기조 유지 방침\n❗️\n조선 3사 연간 수주 목표 초과 달성 및 수익성 개선세 지속\n출처: [조세일보]\nURL:\nhttps://m.joseilbo.com/news/view.htm?newsid=581974&class2=&class=3\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n호황. 내년에도 낫배드",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T22:18:17+00:00"
     },
     {
       "id": "tg:globaletfi/23161",
@@ -206,42 +382,6 @@
       ],
       "summary_ko": "",
       "published_at": "2026-12-16T22:08:36+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21637",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21637",
-      "text": "로이터 단독)스페이스X, 브로드컴과 자체 AI 반도체 개발\n스페이스X(SPCX)가 브로드컴(AVGO)과 자체 AI 반도체를 공동 개발하고 있으며, 생산은 TSMC(TSM)에 위탁할 계획\n① 자체 AI 반도체 개발\n브로드컴과 맞춤형 AI 반도체 공동 개발 추진.\n엔비디아에 대한 의존도를 낮출 수 있는 전략.\n브로드컴은 구글 등 대형 클라우드 기업의 자체 AI 프로세서 설계를 지원하며 엔비디아의 주요 경쟁자로 부상.\n② 생산 일정\n이르면 2028년 중반 생산 시작 목표.\n다만 소식통 2명 모두 실제 제조에 필요한 설계 완료 시점이 2029년까지 늦춰질 가능성이 있다고 설명.\n③ TSMC에 생산 위탁\n스페이스X는 대만 TSMC에 해당 AI 반도체 생산을 위탁할 계획.\n구체적인 공정과 생산 물량, 계약 규모는 공개되지 않음.\n④ 테라팹(Terafab)은 이번 생산 계획에서 제외\n테슬라와 스페이스X가 텍사스에 건설 중인 자체 반도체 공장 테라팹은 이번 AI 반도체 생산 계획에 포함되지 않음.\n소식통 2명 모두 해당 내용을 확인.\nhttps://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T22:05:21+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21636",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21636",
-      "text": "베선트 “중국에 엔비디아 H200 판매 허용”\n스콧 베선트 미국 재무장관은 미국 기업들이 중국에 저사양 반도체를 판매하는 것이 미국에 유익하다고 강조.\n엔비디아 H200급 이하의 AI 반도체는 중국 판매를 허용하는 기존 정책을 지지.\n중국 판매를 통해 확보한 수익을 미국 기업들이 차세대 첨단 반도체 개발에 재투자할 수 있다고 설명.\nH200보다 고성능인 반도체에 대한 수출 제한은 유지.",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T21:35:00+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21635",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21635",
-      "text": "제타 글로벌\n$ZETA\n, 사상 최대 규모 4억 달러 자사주 매입 발표\n-\n이사회, 기존 대비 2배 확대된 4억 달러 규모 신규 자사주 매입 프로그램 승인.\n- 회사 역사상 최대 규모로 2028년 12월 31일까지 유효.\n- 기존 프로그램 잔여 한도 4,650만 달러를 포함해 총 자사주 매입 가능 규모는 4억 4,650만 달러.\nCEO 데이비드 스타인버그\n- 이전 자사주 매입 발표 이후\n주가가 상승했음에도 여전히 동종 업계 대비 상당히 저평가돼 있다고 판단.\n- 자사주 매입은 잉여현금흐름(FCF)을 활용하는 가장 좋은 방법 중 하나.\n-\n이번 결정은 지능형 AI 인프라 기업으로서의 전략과 장기 성장 기회에 대한 강한 확신을 반영.\nCFO 크리스 그라이너\n- 이전 프로그램에 이어 이번에도 자사주 매입 규모를 2배 확대.\n-\n강력한 FCF 창출 능력을 바탕으로 자체 성장 투자, 기업가치를 높이는 M&A, 자사주 매입을 통한 주주환원을 동시에 추진할 계획.",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T21:16:13+00:00"
     },
     {
       "id": "tg:globaletfi/23159",
@@ -286,46 +426,6 @@
       "published_at": "2026-12-16T14:34:30+00:00"
     },
     {
-      "id": "tg:bornlupin/21634",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21634",
-      "text": "공식) 애플·마이크론, 미국산 메모리 공급을 위한 파트너십 확대\n애플($AAPL)과 마이크론($MU)은 기존의 장기적인 파트너십을 확대하는 일련의 전략적 계약을 체결했다고 발표했습니다.\n- 마이크론은 1α(1알파) 공정 기술을 활용해\n미국 최초로 LPDDR5X 메모리를 생산할 예정입니다\n- 이번 파트너십에는 약 85억 달러 규모의 직접적인 재정적 약정이 포함되며, 버지니아주 매너서스 공장에서 생산되는 메모리 제품 구매가 포함됩니다.\n-\n생산은 2028년 시작해 2030년 이후까지 지속될 예정입니다.\n-\n마이크론은 매너서스 공장의 생산능력 확대를 위해 10억 달러 이상을 투자할 계획\n입니다.\n- 이에 따라 마이크론의 버지니아주 누적 투자 규모는 35억 달러를 넘어설 예정입니다.\n이번 협력의 핵심은 애플이 자체 개발한 5G 셀룰러 모뎀에 탑재될 메모리 솔루션을 개발하는 것입니다.\n미국 내 반도체 공급망을 처음부터 끝까지 자체적으로 구축하려는 애플의 전략을 뒷받침할 예정입니다.\nhttps://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T14:24:19+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21633",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21633",
-      "text": "메타 커뮤니케이션 담당 부사장 앤디 스톤\n와, 정말 지적으로 정직하지 못한 보도군요.\n몇 달 전 정기적인 분석 과정에서 컴퓨팅 용량이 부족할 가능성이 제기됐습니다.\n이후 추가 분석에서는 예상 부족 규모가 대폭 하향 조정됐습니다.\n그리고 우리 팀은 본격적으로 문제 해결에 매진했습니다.\n그 결과가 어떻게 됐는지 아십니까?\n올해가 끝나기도 전에 이미 2026년 필요한 컴퓨팅 용량을 충족했으며, 2027년을 위한 컴퓨팅 용량 구축도 이미 진행하고 있습니다.",
-      "images": [
-        "https://cdn5.telesco.pe/file/gmsV7dfS74g3ml83h_OVdbyBXwXnIQiv0ByXpAR-iGB70RNgt7wJSbrEoyevAvmw2qOr2FDctyOqiciE6e-VJzjLWgSNoteHGMUCijNADGa3bgMoc5MXv14Ac99O9b9ddxQTEiYaKHci2YGkGFzlDbjUzVi7T3Zp9VYqDMOGrA6brccFM2SUuhYP4bo1_mKnxJ2N2iWYyusbVE7tShMQPwr8LqVUrJYeZI865c8CPoC5d1KvHvErHGi-BoA2tJ2vyOLk3KS4q01reAfI1FqnCj_Khxhe0_5yK8MWiXpiXR4G_gW9tIfUioubRPOiuCJT2yBjc1Eonf2IxfMHrizTWA.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-16T13:53:45+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7924",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7924",
-      "text": "📰\n12/16(수) 지난 12시간 뉴스 모음 · 13건\n1. 호르무즈해협서 카타르 LNG 운반선 피격… 삼성중공업이 건조\n2. 함정 시운전 3단계→2단계, 잠수함 인도 12개월 앞당긴다\n3. KF-21EJ Escort Jammer Explained: Specs, Weapons and Strategic Impact\n4. 헬기에 드론 잡는 레이더 단다, KAI 美 IMSAR와 손잡고 내년 시험\n5. 중국 11월 지표 전부 예상 하회 — 고정자산투자 -8.9%, 부동산개발투자 -22.1%\n6. NATO, RTX·MBDA 합작사에 Patriot 요격탄 €2.42B 발주\n7. 해성 닮은 '해룡' 추가 양산, FFX 배치-IV 호위함 탑재\n8. [단독] LIG D&A 정밀유도폭탄 KGGB, 인니 수출 청신호…T-50i 탑재 기술 시연 착수\n9. HD건설기계, 북미 발전용 엔진 3천800억 공급계약…올해 1조\n10. 한화에어로, 사우디 현지 생산·MRO 체계 구축…6대 협력 전략으로 '방산 밸류체인' 가동\n11. 방산 올해 마지막 K9 자주포 10문 폴란드 도착…군·산 합동 군수지원 추진 고심\n12. K-탄약 수출길 넓힌다, 방사청 'Team-ACE' 가동\n13. 에너지연·삼성중공업, 암모니아 선박 배관 포집 기술 KR 기본승인 획득",
-      "images": [
-        "https://cdn5.telesco.pe/file/uMVJo4IXbJPb--dMVk43e2KmEnakBDkMhvAOnERPHZKOUr3ggjZ2_CURvNFXGIiXoej5wAiGeOUcuTqSO2oxAzQ_yS1_8rsnoTnekHIg9jCcUAnMetXdzChWtyVjfowjIkBaeowHDxuwOM4go6NeYSw2r1IxhLDThgnMJqRY56TTMcXUz50kKrqegdUfXF2uRL9TR-u-bzeZ9NSyx9PRuE9B87KXVv2E79ONxw-dtOdidVLPZ5D-TsfskIY_wjHc0XVLvWwMHfLxBhmn2LKxa_JxFF-NsaJ67EX2HsyYa-g3sdmegJb-jTzw0kJkAC3jRT96Luo2KlLFNdc3-XgBWw.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-16T09:04:34+00:00"
-    },
-    {
       "id": "tg:enc210406/4771",
       "source": "telegram",
       "author": "enc210406",
@@ -368,110 +468,6 @@
       "published_at": "2026-12-16T07:26:22+00:00"
     },
     {
-      "id": "tg:HI_GS/7923",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7923",
-      "text": "현중 월매출 조오타~~",
-      "images": [
-        "https://cdn5.telesco.pe/file/YYQrNYqupetoaYnl0_PuF1Hy6yKyYwLPaABLyCj3a73ReJBa7nv5GSPVROZsmgXcx95CDTRnZUJWPu3Y0WNfF6-73MJNBcSMOgvQ38eNpAfNN-8GrsEsFrtGhqV1zmt9gFraYzgqNNOASTjC3JVTqnasqoSIGBrcb9bEqD_CP37B0yi1rgVuiIPrOHB8_68M3UB7-j2BZuXv7zIveGLCmi-rQCWcjNso7wzOltrXU3ATREBiu8pyfuYYglZEGz2DGabpiQaJiPYwSE-rhEbPS1WhG0PF5z-8I6FXhT-7J-pqv6KG5Xf2J9m94fSac6t25Ptr864ToUWMqZh1i9OJSQ.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-16T07:22:16+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7920",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7920",
-      "text": "[GS\n🎴\n조선·방산·건기] 수급 브리핑 12/16(수) 16:01\n외국인·기관 순매수 · 22종목 · 5일 합산 억원 · 오늘 잠정 포함\n📈\n사는 쪽 · 시총 대비 5일\n· HD현대마린엔진 +0.2% · 외인 +15 · 기관 +14 · 기관 4일째 순매수\n· 한화엔진 +0.1% · 외인 -195 · 기관 +229 · 외인 16일째 순매도 · 기관 4일째 순매수\n· 현대힘스 +0.1% · 외인 +8 · 기관 -3 · 외인 10일째 순매수 · 기관 5일째 순매도\n📉\n파는 쪽 · 시총 대비 5일\n· LIG D&A -0.5% · 외인 -7 · 기관 -466\n· 한국카본 -0.2% · 외인 -18 · 기관 +5\n· 동성화인텍 -0.1% · 외인 -4 · 기관 -0 · 외인 4일째 순매도 · 기관 4일째 순매수\n오늘(잠정): HD현대중공업 외인 -83 · 한화에어로스페이스 기관 -72 · 한화시스템 기관 +67\n⚙️\n기계적 수급 (ETF/패시브)\n· HD현대마린엔진 패시브 순매도 미미 · ADV -1.0%",
-      "images": [
-        "https://cdn5.telesco.pe/file/PYjkEf6PIgDmOSK6cXoOOhb9IPWLIAJtN7Js9__sn1jOdVVh4CyVeRtCHcFRQ3gJqYmDKXnPuqZOxk5GZ9k03vyq_rWF6fx8C5dHIkqiSCzbejEKmp2PDZ0QY9BesGRuiQcP2pXeZuhicImn9tKvhN54YYVn5pYoHqwCWVapxe8x07dEVhimT90v7RBOyOWIoJDUjgzwPMoWsWwNsL7293uXZhyIcTBm7jkqHNg8oEiWonuBymrD7Zla3mNxqdKyvyx7wT4K2I7Aw1OOn-FVy7Yx2W4kyOKx4AvnOB8yukJNSFUNm9G67ZTb5w9lRGsczDT3gbCn2z6ygp4yqRx8ag.jpg",
-        "https://cdn5.telesco.pe/file/fpbrTmnBHghn3dqOmqA5rtzWFYqZFP2ghcnYOwCCz_Jl7V-z1b20HjfMuDtU_a6_r4aUeOvoLOdAHf1UqxaZFRyw553HsqyG5JlU0xG9uN1qMTVcQGHuglSTibyjBYOnuwQWvQBE6_R-pH26fzDSXL_QTYUc9Phgr8IVH7MzgErnVziZrPSvTNkQK6yMy23GUMFmD5-K8fBTMF-8v7Ov99B8sibmGq3uFhZlZHOtDTpb-_FgqAFDSEUvp0muJWcwtv76iKKE2kG-M66Iz8x7vBkdgyuB_OBuGUGXg5p1J8ZTQ4N_ph9iPXc2M0eVv0h5P-PaQnTXKy8nypSNz-5HWA.jpg",
-        "https://cdn5.telesco.pe/file/mbuak5tWXOkNA2ekDNoqjHah9UcmJY8GoYfZk6SQ24lZkYedHDrk6lK9vk5rJ3lFweYfnVJCu7ka_0Ki6idhx_vCHNd-lf2i5K2tLGshIOJ0nzckkOHALi4g2PuF_JEodF47n8aXkYQXiwMflTaTf5yOzAq81pqgx_narTe-m9SHrbi-ytE2gqjaDQr_tYmx8u_q05KcZsYvz4BmAUc3Thn5PThuuic2CpcIOV8ZOIPbKM7MHj1vIlTNAJ8pzcSq3AXZ9Ai-0vSrYmVXpT-Wc2mEj4uFE1ThBoDYf75wMlpYf7BVSo38yk2xw9MbWTvNylc1C4mvxbe5rpWrxnmHDA.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-16T07:09:39+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7919",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7919",
-      "text": "[에너지연·삼성중공업, 암모니아 선박 배관 포집 기술 KR 기본승인 획득]\n• 한국에너지기술연구원과 삼성중공업 공동 개발 암모니아 캐치 시스템, 한국선급(KR) 기본승인(AIP) 획득\n• 고체 흡착제로 배관 정비 시 잔여 암모니아를 포집·회수해 폐수 발생을 없애고 연료로 재사용 가능\n• 처리 후 암모니아 배출 농도 1ppm 미만 기록, 내년 6월 13메가와트(MW)급 선박 엔진용 실규모 장치 성능 시험 계획\n❗️\n친환경 암모니아 추진선의 안전성 및 경제성 제고를 위한 핵심 원천기술 확보\n출처: [에너지코리아뉴스]\nURL:\nhttps://www.energykorea.co.kr/news/articleView.html?idxno=67423\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n이런게 쌓여서 경쟁력이 되는가심니다",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T06:19:46+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7918",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7918",
-      "text": "▲\n삼성중공업, 신규 저비용 FLNG 모델 개발 및 시장점유율 50% 이상 유지 목표\n끊임없이 노력하는 삼중",
-      "images": [
-        "https://cdn5.telesco.pe/file/riipAfVwaJvJzQOiIt_ce6By5aA9Rpq2AkDhoNXv_352Btoo0FHU_j1tFELiap9hJpB2BTwj0mLw2f0GQQJHtnKRtq_6Vpqx-dWv1Gh34i_ohZvD8KOKWPOuR-onFUPMMuk-yx8f9Ayl32y_T7X0Eb8GYN_uCOt3pxJt1wXqXIzEbNnAW-9NCMkZWCf2QqYBIJocAuknPgjAjYZa9fZIEqYW15yXGqNTDHO7wvvzmsle98JDo0NstbsvDT7b35BzenfZPEoYU6CWMGXTKGkG98yWWxhg5cesnpTOglj-jpjJ1cSqTnzL8c_CDFVTh20GtMjFkWQVkJge_YTi3HIYfQ.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-16T06:13:20+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7917",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7917",
-      "text": "[K-탄약 수출길 넓힌다, 방사청 'Team-ACE' 가동]\n• 방위사업청, 한국산 탄약의 상호운용성 확보와 방산수출 확대를 위한 민·관 통합 협의체 'Team-ACE' 회의 개최\n• 한-NATO 협력 추진현황 및 NATO 사격계산 소프트웨어 성과 소개와 함께 표준검색시스템·품질경영인증제도 안내\n• 정부와 연구기관, 방산업체가 참여해 탄약 수출현황 공유 및 애로사항 해소를 위한 제도적·기술적 지원 방안 논의\n❗️\nK9 자주포 등 국산 화포체계 수출 확대에 발맞춰 탄약의 NATO 표준 호환성 확보 및 글로벌 시장 진출 가속화\n출처: [데일리방산]\nURL:\nhttps://www.dailydefense.co.kr/news/articleView.html?idxno=3490\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n빵빵빵",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T05:43:44+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7916",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7916",
-      "text": "[방산 올해 마지막 K9 자주포 10문 폴란드 도착…군·산 합동 군수지원 추진 고심]\n• 한화에어로스페이스, 폴란드에 올해 마지막 K9PL 자주포 10문 납품 완료 및 현지 부대 배치\n• 폴란드군 K9 도입 물량 200문 돌파와 함께 현지 MRO 생태계 구축 및 군·산 합동 군수지원 고도화 추진\n• 한화에어로스페이스, PGZ 및 HSW와 협력해 현지 생산·조립 체계와 예비 부품 공급 센터 설립 추진\n❗️\n현지 MRO 역량 및 군·산 합동 군수지원 체계 구축이 K9 장기 가동률과 추가 협력의 핵심 과제로 부상\n출처: [\ntheguru.co.kr\n]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=111119\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n올해 몇대 나갔더라… 찾아봐야겠다. 아무튼 3큐는 망이었다..",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T04:38:43+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7915",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7915",
-      "text": "[한화에어로, 사우디 현지 생산·MRO 체계 구축…6대 협력 전략으로 '방산 밸류체인' 가동]\n• 한화에어로스페이스, 사우디 군수산업청 워크숍에서 현지화·기술 이전·공급망 육성 등 6대 핵심 협력 전략 발표\n• 1단계 현지 조립을 거쳐 완전 제조로 전환하고, MENA 법인 개소 및 합작법인 설립에 유상증자 자금 4188억원 투입 예정\n• K9 자주포·천무·천궁-II 등 지상·유도무기 중심의 현지 생산 및 MRO 체계 구축으로 수조 원대 추가 수주 기대\n❗️\n사우디 현지 법인 중심의 밸류체인 구축으로 중동·북아프리카 방산 시장 공략 가속화\n출처: [\ntheguru.co.kr\n]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=110994\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nㄱㄱㄱ",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T04:34:51+00:00"
-    },
-    {
-      "id": "tg:HI_GS/7914",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/7914",
-      "text": "[HD건설기계, 북미 발전용 엔진 3천800억 공급계약…올해 1조]\n• HD건설기계, 북미 메사 파워 솔루션즈와 향후 2년간 약 3천800억원 규모 22리터급 가스 발전용 엔진 롱블록 공급 계약 체결\n• 최근 3개월간 북미 가스 발전용 엔진 누적 수주 1조원 달성, 지난해 파워솔루션 사업 연간 매출액 1조3천억원에 육박\n• 인천캠퍼스 대형 엔진 라인 생산능력을 연 1만대에서 1만8천500대로 확대, 증설 설비 내년 하반기 가동 예정\n❗️\nAI 데이터센터 전력 수요 급증에 따른 가스엔진 분산형 발전 수주 확대 지속\n출처: [연합뉴스]\nURL:\nhttps://www.yna.co.kr/view/AKR20261216067500003?section=industry/heavy-chemistry\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n3건. 1조원 ㅎ ㄷ ㄷ",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-16T04:34:15+00:00"
-    },
-    {
       "id": "tg:globaletfi/23155",
       "source": "telegram",
       "author": "globaletfi",
@@ -504,7 +500,7 @@
       "url": "https://t.me/enc210406/4768",
       "text": "[HD건설기계 엔진 수주 공시]\n@ 제품: 발전용 앤진\n@ 공급 범위: 롱블록(반제품)\n@ 계약 금액: 3,779억원\n@ 납기(마지막 엔진): 2028년 12월\nMesa Power Solutions에\n전장 작업만 남겨둔 반제품(롱블록)을\n공급하는 계약입니다.",
       "images": [
-        "https://cdn5.telesco.pe/file/uERUWVJphxXfI_qPAG0dIpghM4hc18EExYLr7mpaQOMzxziWP0ICIEcNxT74FFN0R_F-k10JymZ_VwnSQ6PIZHB3zKr1Jz2MzKyrcZKrQpHjvKW6UjTZA4FGvqoPfStMaoflxq3ZPwjdEb98UbDmd9yFDEV6H9YD0fD8wa2gz8AnAH_BYHzKgTTDO0jCX93J-YKUGG95eYjfZLwhUZZ5Bppp2FeZiwa2zzucNNTFHuMQDu4eu8j9Q8fGatqnPsc7U8KxCGQKll3atbS6dbcLvmTwrsJB4EOLyluDXHWQEzCtwtrtXc30ZwoP6FLLv9YYBauwmYKr7LiAsU50jdVXBg.jpg"
+        "https://cdn5.telesco.pe/file/IUhJyYy7nVOqyZebLupM2al_YKO42OT-q3SBC0kwqH8d5x8UEsHk8c1SKqZ7Bcpu7ku_or12-Ebp8w6cSwh1AqpiRoqxcKRhXuMnVeCfYWEvnz2CCFAnMakOMQhaEKJjI2lr3JrkUZu-WDfgAQmVcOP_C1oQtsdA9K11P4-yI3xQJOPlQB74T2at3lvjJyiEhQYkB6jakUPSnFt03F_p0SfeM-ieUUVty6BvLC1xiGKD-_cOwIUzc26nB_6bZVA2yLwW8GwR15KFTtGNlBK9hC8gyiWqKudS9W5S_uhZQ64aEEIf7NkW5D7FKPuJS2xo5D3ua1rzZ0qGKbII9vtPMA.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-16T02:51:53+00:00"
@@ -530,7 +526,7 @@
       "url": "https://t.me/enc210406/4766",
       "text": "[HD현대중공업 상선 계약 변경 공시]\n@ 선종: 컨테이너선\n@ 수량: 5척\n@ 변경 내용: 납기\n- 기존: 2027년 3월 31일\n- 변경: 2026년 12월 16일\n- 4개월 단축(조기 인도)",
       "images": [
-        "https://cdn5.telesco.pe/file/Wdk3JHypWGwzMtBn8wfRCDzIxmWGSHhZ-1uv6tzFYK7FXqMac3aM9nhwCd1b5wczNItZjTFHbr5SH3SySNzjfb_6-8v0DWKmf98R99saATDpYGbVyS6huKZlRotpBJ-Ymu9AGSZInfeJCNc5BRxkFvEztNNwuYyAz-F91nlb-X0hn5bgH90q1ZKdERTWDyFqKkqyWRGHYyOn_E-bUL5qujjefnVdW9RFRhh6ic0qGRNeKDqM6Wn_C7GoOQHJyOAOolsSk2i3mbZZd9wYU16A0n5AXLgFDW_9hj5zRwoiRZZ6E0PoqQniOyL9cO9Xt97JpUXbtnXNzwMJ_Kzt3QxuNg.jpg"
+        "https://cdn5.telesco.pe/file/sxyoSCR-DqISu2GGnHnPv8qiSjTfQGB0DHI5Bcg4zfStDRmEJk2lwArGEVas7n7lcH3lL-9YHOUTapooxw7NAHdv8xnn9_lnHuhTgqyOSGeALaTDXFKFI7VmpDoKIKwn5IAAmc5bXilX918uZqwBNryJwupeSfjIDm2uLTXFByxW1Z2XzsO7D9mla6LArN_2bgJJbW84yXpwMsGs2j6FJWfNTGhJm1K_fyj9b3B02nJo9rk-rDk1EpW2CRtJ3NG3mFPqbXOg95BI-JW9POfRD3dLLer2pgbyUL_0PK2BSJTbYFNtwM47qX7VhpKZSZ04F-D3hxYLicgL6ShMbFT2kw.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-16T02:23:11+00:00"
@@ -556,7 +552,7 @@
       "url": "https://t.me/globaletfi/23152",
       "text": "🔹\n미국 11월 PPI, 근원은 전월대비 예상치를 상회했으나 10월치 하향 조정 영향으로 전년동월대비 상승률은 모두 예상치 하회  » Headline PPI - MoM -0.1% (예상 -0.1%, 10월 +0.3% → +0.1%) - YoY +5.7%  (예상 +5.9%, 10월 +6.5% → +6.3%)  » Core PPI - MoM +0.4%  (예상 +0.2%, 10월 +0.3% → 0.0%) - YoY +4.9%  (예상 +5.1%, 10월 +5.0%…",
       "images": [
-        "https://cdn5.telesco.pe/file/Skouzcrs6lcv6YxHbARQZCEgTXdfs7gSCXg55waWefQ5rd6W5-SKu6_WrhBGUBtlLos511hmJoG1e-zaPufgM1jaehD1Gslv7m9Y3zUyXGRUcDIXaTo7JB9eo1unnhsVircRxWm1O-UJ1jX1lu2i-S6Y5QzBo0EEOq7-F8HuqoWxYbMANLPb5TBeTmvvTxp2nEYqfUZnyFyuO09pG0VfE8HpLFpYOiPlBfYfgmkxRlovW2YncuiYF_UQinVSElwbtbFeIUYp4rt22_cBdyXB_4DxyQseITDuOOEM1ix8sAdgTnimhVqp61oMemTxyDXQcg4nv7HZ3-AOa9J1GhUq6g.jpg"
+        "https://cdn5.telesco.pe/file/hQVIPp_TtOgLwoWlwK5aS4Pef7NUycVpuYAWwdY-6RLSHixaaW1bvDs5x38oxMCZMBa2bh4DvNmKqCdY_R0lmjlr1xx_TTTR_pr01Q1qeXI0iF6aLnXmvJP-zlO-yCbIeggmRnklW-zBmS7AFcPzPLE0DKZVzkLSH9OxrV3VklGHDGjFEuBub3HByZyVcAT6SeqFtP-pnAhC9wBTzTktvzs_lA2j9K2wXcsB6-NAiVM0igcDi73xIOW815EmHtOIYfO8kRNbtCXQLDHfQHyOW3uNb60yPmF583rm34jf1hoCC3HamujVzTrKvkxoBlFAgId4cQAStwnw5f6hiRhA6A.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-16T01:02:25+00:00"
