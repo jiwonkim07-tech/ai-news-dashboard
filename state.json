@@ -1,5 +1,8 @@
 {
   "telegram:globaletfi": [
+    "tg:globaletfi/23298",
+    "tg:globaletfi/23296",
+    "tg:globaletfi/23295",
     "tg:globaletfi/23294",
     "tg:globaletfi/23293",
     "tg:globaletfi/23292",
@@ -11,56 +14,7 @@
     "tg:globaletfi/23283",
     "tg:globaletfi/23282",
     "tg:globaletfi/23280",
-    "tg:globaletfi/23279",
-    "tg:globaletfi/23278",
-    "tg:globaletfi/23277",
-    "tg:globaletfi/23276",
-    "tg:globaletfi/23275",
-    "tg:globaletfi/23274"
-  ],
-  "telegram:HI_GS": [
-    "tg:HI_GS/8058",
-    "tg:HI_GS/8055",
-    "tg:HI_GS/8054",
-    "tg:HI_GS/8053",
-    "tg:HI_GS/8052",
-    "tg:HI_GS/8051",
-    "tg:HI_GS/8050",
-    "tg:HI_GS/8047",
-    "tg:HI_GS/8046",
-    "tg:HI_GS/8045",
-    "tg:HI_GS/8044",
-    "tg:HI_GS/8043"
-  ],
-  "telegram:bornlupin": [
-    "tg:bornlupin/21742",
-    "tg:bornlupin/21741",
-    "tg:bornlupin/21740",
-    "tg:bornlupin/21739",
-    "tg:bornlupin/21738",
-    "tg:bornlupin/21737",
-    "tg:bornlupin/21736",
-    "tg:bornlupin/21735",
-    "tg:bornlupin/21734",
-    "tg:bornlupin/21733",
-    "tg:bornlupin/21732",
-    "tg:bornlupin/21731",
-    "tg:bornlupin/21730",
-    "tg:bornlupin/21729"
-  ],
-  "telegram:enc210406": [
-    "tg:enc210406/4801",
-    "tg:enc210406/4799",
-    "tg:enc210406/4798",
-    "tg:enc210406/4797",
-    "tg:enc210406/4796",
-    "tg:enc210406/4795",
-    "tg:enc210406/4794",
-    "tg:enc210406/4793",
-    "tg:enc210406/4792",
-    "tg:enc210406/4791",
-    "tg:enc210406/4790",
-    "tg:enc210406/4789"
+    "tg:globaletfi/23279"
   ],
   "rss:semianalysis": [
     "rss:semianalysis:congress-is-sleepwalking-into-war",
@@ -74,8 +28,64 @@
     "rss:semianalysis:trainium3-inferencex",
     "rss:semianalysis:evaluating-recent-model-releases",
     "rss:semianalysis:nvidia-and-the-world-without-jensen",
-    "rss:semianalysis:we-visited-chinas-stargate-in-inner",
-    "rss:semianalysis:tpu-strikes-the-king"
+    "rss:semianalysis:we-visited-chinas-stargate-in-inner"
+  ],
+  "telegram:bornlupin": [
+    "tg:bornlupin/21750",
+    "tg:bornlupin/21749",
+    "tg:bornlupin/21748",
+    "tg:bornlupin/21747",
+    "tg:bornlupin/21746",
+    "tg:bornlupin/21745",
+    "tg:bornlupin/21744",
+    "tg:bornlupin/21743",
+    "tg:bornlupin/21742",
+    "tg:bornlupin/21741",
+    "tg:bornlupin/21740",
+    "tg:bornlupin/21739",
+    "tg:bornlupin/21738",
+    "tg:bornlupin/21737",
+    "tg:bornlupin/21736",
+    "tg:bornlupin/21735",
+    "tg:bornlupin/21734",
+    "tg:bornlupin/21733",
+    "tg:bornlupin/21732",
+    "tg:bornlupin/21731"
+  ],
+  "telegram:HI_GS": [
+    "tg:HI_GS/8064",
+    "tg:HI_GS/8063",
+    "tg:HI_GS/8062",
+    "tg:HI_GS/8061",
+    "tg:HI_GS/8060",
+    "tg:HI_GS/8059",
+    "tg:HI_GS/8058",
+    "tg:HI_GS/8055",
+    "tg:HI_GS/8054",
+    "tg:HI_GS/8053",
+    "tg:HI_GS/8052",
+    "tg:HI_GS/8051",
+    "tg:HI_GS/8050",
+    "tg:HI_GS/8047",
+    "tg:HI_GS/8046",
+    "tg:HI_GS/8045",
+    "tg:HI_GS/8044",
+    "tg:HI_GS/8043"
+  ],
+  "telegram:enc210406": [
+    "tg:enc210406/4802",
+    "tg:enc210406/4801",
+    "tg:enc210406/4799",
+    "tg:enc210406/4798",
+    "tg:enc210406/4797",
+    "tg:enc210406/4796",
+    "tg:enc210406/4795",
+    "tg:enc210406/4794",
+    "tg:enc210406/4793",
+    "tg:enc210406/4792",
+    "tg:enc210406/4791",
+    "tg:enc210406/4790",
+    "tg:enc210406/4789"
   ],
   "telegram:aetherjapanresearch": [
     "tg:aetherjapanresearch/26057",
@@ -232,6 +242,6 @@
     "x:karpathy:2061110056293106118"
   ],
   "_meta": {
-    "last_x_fetch": "2026-12-23T19:28:27+00:00"
+    "last_x_fetch": "2026-12-23T23:58:10+00:00"
   }
 }
