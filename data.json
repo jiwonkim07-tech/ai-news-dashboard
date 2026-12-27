@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T21:27:24+00:00",
+  "updated_at": "2026-12-27T01:13:03+00:00",
   "counts": {
     "total": 192,
-    "new_this_run": 0
+    "new_this_run": 3
   },
   "briefing": {
     "headline": "샌디스크, 현금 환원 호재",
@@ -16,6 +16,44 @@
     "model": "groq"
   },
   "items": [
+    {
+      "id": "tg:globaletfi/23335",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23335",
+      "text": "🔹\nSK하이닉스, 8단 32GB HBM4E 조기 양산 개시\n» SK하이닉스는 12월 27일 7세대 고대역폭메모리(HBM4E)의 개발을 완료하고 당초 내년으로 예정됐던 양산을 조기 개시했다고 발표\n» 이번에 양산을 시작한 제품은 글로벌 빅테크 고객사들의 수요가 집중되고 있는 8단 32GB 제품. 핀당 16Gbps 이상의 데이터 처리 속도를 구현했으며 기존 HBM4 대비 전력 효율은 20% 이상 개선\n» 지난 6월 12단 48GB 제품의 샘플을 고객사에 공급했으나, AI 가속기 공급 확대를 위해 상대적으로 적층 수가 적은 8단 제품에 대한 수요가 증가하면서 해당 제품을 우선 양산\n» NVIDIA 역시 당초 차세대 AI 가속기 Rubin Ultra에 12단 HBM4E를 탑재할 계획이었으나, D램 공급 부족과 수율 확보 부담 등을 고려해 8단 HBM4E 적용을 검토 중\n» 8단 제품을 적용할 경우 GPU당 메모리 용량은 줄어들지만 동일한 D램 생산량으로 더 많은 AI 가속기를 공급할 수 있다는 장점\n» 한편 삼성전자는 2027년 상반기 HBM4E 양산을 시작하고 하반기부터 본격적으로 생산량을 확대할 계획\n» 다만 이번 SK하이닉스의 조기 양산은 글로벌 고객사들의 인증 및 시스템 최적화에 필요한 제품 공급에 초점. 대규모 상업 출하는 이르면 내년 하반기부터 본격화될 전망\nSK hynix Completes Development and Begins Mass Production of ‘HBM4E’\nhttps://news.skhynix.com/en/mass-production-hbm4e/\nSK Hynix starts HBM4E chip production as Samsung rivalry intensifies\nhttps://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-27T00:58:01+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23334",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23334",
+      "text": "» 삼성전자와 SK하이닉스의 HBM4E",
+      "images": [
+        "https://cdn5.telesco.pe/file/PIt05UBKa3_5mGgLsJAQm_xPv4oWm2PkDGVu0b60eTM4I1RtmSI0tTZAVUGESxIO5i7jmsUg3RT7NQuxlJgj_um_b9E6tzEuQqy3yQ5k3EkY56Gt37CyDXbaNMDMFIG9iyJX0p7exr0ogAmtAJaQ_WgIUGSyVWq1nF4LS6TjmyN3POs5_OR7KQAUDX4xwrwdw-HjezemUaqvRWhvEsI78PTm4Orn78AIfQP_WlNH2JH9-dt1zGDMF_JvZK3e5mge_BVcFfRPqYaItqmynS8rMPpzM0Fi2KrRS-yxzlLPqy05BfolS1IyQx87OUESFJRHj3gxv69OpATZ8acTvmmcbg.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-27T00:31:06+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23333",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23333",
+      "text": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수\n- 엔비디아 HBM 수요 비중 43% 전망…AMD·ASIC으로 다변화\n- 앞선 SK하이닉스, HBM4E 내년 양산…수성 전략 펼칠 듯\n글로벌 고대역폭메모리(HBM) 시장의 '큰손'인 엔비디아의 수요 비중이 내년 50%를 밑돌 것이라는 전망이 나왔다.\n인공지능(AI) 반도체 시장이 AMD와 주문형 반도체(ASIC) 등으로 확대되는 가운데 삼성전자는 차세대 제품인 HBM4E 양산을 앞세워 공세에 나서는 형국이다.\n내년 본격적으로 열리는 HBM4E 시장은 승부처로 꼽힌다.\n삼성전자는 6세대인 HBM4에 이어 7세대 HBM4E까지 차세대 제품 경쟁에서 선제 대응에 나서는 모습이다.\n삼성전자는 올해 2월 업계 최초로 HBM4를 양산·공급한 데 이어 5월에는 HBM4E 샘플을 가장 먼저 공급했다.\nhttps://n.news.naver.com/article/001/0016521226?sid=105",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-27T00:29:56+00:00"
+    },
     {
       "id": "tg:bornlupin/21766",
       "source": "telegram",
@@ -211,20 +249,6 @@
       "published_at": "2026-12-26T04:47:25+00:00"
     },
     {
-      "id": "tg:globaletfi/23319",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23319",
-      "text": "[Bernstein] 클라우드 매출 성장률 61%까지 상승, AI 설비투자 정당화를 위해서는 추가 가속화 필요\n» Amazon(AWS), Microsoft(Azure), Google(GCP), Oracle(OCI) 등 주요 4개 기업의 클라우드 합산 매출 성장률이 2025년 1분기를 저점으로 가파르게 상승\n» 분기별 클라우드 합산 매출액 및 전년동기대비 증가율\n- 1Q25: 630억달러(+24%)\n- 2Q25: 690억달러(+27%)\n- 3Q25: 750억달러(+30%)\n- 4Q25: 820억달러(+35%)\n- 1Q26: 890억달러(+42%)\n- 2Q26: 1,040억달러(+51%)\n- 3Q26: 1,200억달러(+61%)\n» 불과 1년 만에 클라우드 매출 성장률이 30%에서 61%로 2배 이상 확대되는 등 AI 인프라 투자에 따른 매출 성장 효과가 본격화\n» 다만 최근 클라우드 매출 증가세가 뚜렷하게 강화되고 있음에도 현재의 가파른 Capex 증가 속도를 정당화하기 위해서는 매출 성장률의 추가 상승이 필요하다고 평가\n» 향후 빅테크 기업들의 AI 과잉투자 우려를 완화하기 위해서는 클라우드 매출 증가세가 설비투자 확대 속도를 얼마나 빠르게 따라잡을 수 있을지가 관건\n🔹\n향후 판단 포인트\n» 주요 4개 기업의 클라우드 합산 매출액이 3분기와 마찬가지로 전분기대비 160억달러 증가할 경우, 4분기 매출 성장률은 전년동기대비 65.9%까지 상승\n» 전분기대비 매출 증가폭까지 의미 있게 확대되며 AI 과잉투자 우려를 완화할 수 있는 수준으로는 4분기 매출 성장률 70% 내외(전분기대비 +194억달러)를 주목할 필요가 있다고 판단",
-      "images": [
-        "https://cdn5.telesco.pe/file/lTvTgd1mCn_89r9oQZwXa51GGnd3xDW82Q38v2pZnhp6p40eI0keB4M0-ETDtF6F1NX2vECVq1FvNR2na3rQnmqAGUaemmsIdhu2s-DAZQwZopeMOVXJIxSrwHw2wCAbHy2teIo8MH5b1X1Gl3OHkp25faRCCYaVsMdbMExyhIfJhsWrb2IJJFwvlysiqa37Ezr4MHim7iRhHE7g-dPoTnbuRmJWeZvOemeAW0ytksFBmnHGk5uQQXLzE7hSFdWE2ICLHzUrP45DTXWur08rr_o3DIH6V9MT3qmYf_PC1NLReDitBtEc7WL7vFnNZVbVH308PUgG19GT_lT4oGOAVQ.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-26T04:40:07+00:00"
-    },
-    {
       "id": "tg:enc210406/4805",
       "source": "telegram",
       "author": "enc210406",
@@ -247,18 +271,6 @@
       "images": [],
       "summary_ko": "",
       "published_at": "2026-12-26T03:58:42+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23318",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23318",
-      "text": "美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\n- NYT 분석…\"현재 6개월 앞선 격차 더 벌릴 기회 될 수도\"\nNYT가 전직 국가안보 당국자와 외부 전문가, 자체 분석을 통해 내놓은 이 보도에 따르면 미국의 AI 기업인 앤트로픽과 오픈AI, 구글 등은 최첨단 AI 성능 측면에서 중국의 모델보다 약 6개월 앞서 있는 것으로 나타났다.\n여기에 새로운 대중 반도체 수출통제법이 시행되면 이러한 미국의 기술 우위를 최소 2개월 더 확대할 수 있다는 것이다.\nNYT는 \"내부 AI 도구를 활용해 대중에 공개된 컴퓨팅 파워 추정치와 무역 및 기업 데이터, AI 확장성 연구를 분석했다\"며 \"그 결과 이 법안이 중국의 미국 모델 모방을 억제하는 데 성공할 경우, 미국의 기술 우위는 약 2.5개월 늘어나는 것으로 나타났다\"고 전했다.\nhttps://n.news.naver.com/article/001/0016520637?sid=104",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-26T02:30:28+00:00"
     },
     {
       "id": "tg:bornlupin/21763",
@@ -331,20 +343,6 @@
       "images": [],
       "summary_ko": "",
       "published_at": "2026-12-25T23:53:09+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23317",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23317",
-      "text": "🔹\n양자컴퓨팅 산업의 주요 참여 기업 및 기관\n» 미국 증시 상장 양자컴퓨팅 전문기업 10개\n- IonQ(IONQ)\n- D-Wave Quantum(QBTS)\n- Rigetti Computing(RGTI)\n- Quantum Computing Inc.(QUBT)\n- Infleqtion(INFQ): 2월 상장\n- Horizon Quantum(HQ): 3월 상장\n- Xanadu(XNDU): 3월 상장\n- Quantinuum(QNT): 6월 상장\n- IQM Quantum Computers(IQMX):  7월 상장\n- Pasqal(PSQL): 8월 상장\n» 비상장 양자컴퓨팅 전문기업 10개사\n- PsiQuantum, Atom Computing, QuEra, Q-CTRL, Oratomic, Classiq, Quandela, Alice & Bob, SandboxAQ, qBraid\n» 양자컴퓨팅 산업에 참여하는 글로벌 빅테크 및 IT 기업 10개사\n- Google(GOOGL)\n- IBM(IBM)\n- Microsoft(MSFT)\n- NVIDIA(NVDA)\n- Intel(INTC)\n- Amazon(AMZN)\n- Oracle(ORCL)\n- Cisco Systems(CSCO)\n- Fujitsu(미국 장외시장 FJTSY)\n- Toshiba(비상장)\n» 양자컴퓨팅 기술 개발 및 지원에 참여하는 미국 정부·공공기관 6곳\n- 백악관, 항공우주국(NASA), 국방고등연구계획국(DARPA), 에너지부(DOE), 상무부(DOC), 미 공군(USAF)\n» 올해 미국 증시에는 Infleqtion, Horizon Quantum, Xanadu, Quantinuum, IQM, Pasqal 등 6개 양자컴퓨팅 전문기업이 신규 상장하면서 투자 대상이 확대",
-      "images": [
-        "https://cdn5.telesco.pe/file/T0bYK_4csH1ty57nY4Mwee8XD1Ayo-Y9-UfhHa8bHWiOLD5iQ2E69hO33oNlIGX6ucbQ-EXuL1aVvAZOMPtojtHEnfUYpFaQhycmV4ObtqSrn91zhc6zRq1ckHKh9IcgnO7vg5W_nl50h4vs-E2wl0muflpEb-fKQ09YAzR33ERheCHMdir-vC8saNvKoibFNNOvXV4RPP-6BHezxXkE_KEjcEolsjc79ZDuf_nGbfdmSfamt_1bu1EU80I0OLjV_slq3zAsnLcWfoun8JMsMdpYqxgoF8F9d7IFpAisiErxyq2ay7wu-SO4KPzoeyFrrhHk3_A5gVwcAVJ1q7zFJg.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-25T16:23:12+00:00"
     },
     {
       "id": "tg:HI_GS/8097",
