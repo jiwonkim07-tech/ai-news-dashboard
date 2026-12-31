@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T21:53:25+00:00",
+  "updated_at": "2026-12-31T02:14:20+00:00",
   "counts": {
     "total": 192,
-    "new_this_run": 4
+    "new_this_run": 26
   },
   "briefing": {
     "headline": "샌디스크, 현금 환원 호재",
@@ -17,92 +17,278 @@
   },
   "items": [
     {
-      "id": "tg:globaletfi/23387",
+      "id": "tg:globaletfi/23401",
       "source": "telegram",
       "author": "globaletfi",
       "author_name": "[하나증권 ETF] 박승진",
       "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23387",
-      "text": "🔹\n네오클라우드의 GPU 임대료 하락에도 B200 임대료를 인상하는 Amazon\n» Amazon의 클라우드 사업부 AWS는 2027년 1월 7일부터 NVIDIA의 B200 GPU 시간당 임대료를 기존 14.21달러에서 15.63달러로 10% 인상할 예정\n» 2025년 5월(8.14달러) 이후 약 20개월간 5차례에 걸쳐 동일한 GPU의 임대료를 누적 92% 인상\n» 반면 네오클라우드 시장의 실제 거래가격을 반영하는 Ornn의 GPU 임대료 지수는 최근 한 달간 전반적인 하락세 시현\n- H100: -16.3%\n- H200: -33.6%\n- B200: -17.4%\n- B300: -9.8%\n🔹\nAWS와 네오클라우드의 GPU 임대료 차별화 배경\n» 이번 AWS의 가격 인상은 고객이 원하는 시점에 필요한 규모의 GPU 클러스터를 미리 확보할 수 있는 단기 예약 서비스(EC2 Capacity Blocks)에 한정. 일반 종량제와 장기 약정 요금은 동결\n» 대규모 AI 모델을 학습하는 기업들의 경우 고속 네트워크로 연결된 다수의 GPU를 정해진 일정에 맞춰 동시에 확보하고, 학습 기간 내내 안정적으로 사용하는 것이 중요\n» 이러한 연산 자원의 안정적인 공급을 보장하는 서비스에 가격 프리미엄이 형성되는 구조. 실제로 1월 인상 이후 미국 주요 지역의 B200 사전 예약 요금은 일반 종량제 요금(14.24달러)을 약 10% 상회할 예정\n» GPU 임대료 하락 국면에서도 대규모 연산 자원의 안정적인 공급 능력을 갖춘 하이퍼스케일러들의 가격 결정력이 유지될 가능성에 주목. AI 인프라 투자금 회수 및 수익성 측면에서 긍정적인 요인",
+      "url": "https://t.me/globaletfi/23401",
+      "text": "🔹\n미국 외식업계 파산 신청 역대 최대 기록. 소비 둔화와 고금리에 따른 부담 확대\n» 미국 외식업계의 파산보호 신청 건수는 790건으로 지난해 연간 656건 대비 20% 증가. 2018년 통계 집계 이후 최고치 기록\n» 올해 상반기에만 미국 전역에서 약 7,600개의 음식점이 영구 폐업. 소규모 자영업자뿐만 아니라 수십~수백 개의 매장을 운영하는 대형 프랜차이즈 가맹사업자들의 파산 신청도 증가\n» 주요 파산보호 신청 기업\n- Tasty Chick’n: KFC 매장 84개 운영\n- Meritage Hospitality: Wendy’s 매장 300개 이상 운영\n- Sailormen: Popeyes 매장 약 130개 운영\n- Fat Brands: Johnny Rockets 등 외식 브랜드 보유\n🔹\n외식업계 파산 증가 배경\n① 소비 둔화와 비용 상승에 따른 수익성 악화\n- 소비자들의 가격 민감도가 높아지면서 외식 빈도가 감소하는 가운데 인건비, 식자재 가격, 임대료 등은 동반 상승\n- 고객 유치를 위한 프랜차이즈 본사들의 저가 메뉴 및 할인 프로모션 확대 역시 가맹점의 수익성을 악화시키는 요인\n② 팬데믹 당시 조달한 저금리 부채의 만기 도래\n- 외식업계의 대출은 대부분 5년 만기로, 2021~2022년 저금리 환경에서 조달했던 자금의 만기가 2026~2027년에 집중\n- 2021년 0~0.25%였던 연준의 정책금리가 현재 4.00~4.25%까지 상승한 가운데 내년 추가 금리인상 가능성도 존재. 기존 부채를 차환하는 과정에서 이자비용 부담 급증\n③ 프랜차이즈 본사의 자금조달 방식에 따른 가맹점 지원 여력 제한\n- Domino’s Pizza, Taco Bell, Wendy’s 등은 향후 가맹점으로부터 받게 될 로열티 수입 등을 담보로 채권을 발행해 자금을 조달하는 방식(WBS) 활용\n- 상대적으로 낮은 금리로 자금을 조달할 수 있으나, 가맹점의 경영난을 완화하기 위해 로열티를 인하할 경우 채권의 원리금 상환 재원이 줄어들면서 신용등급 하락 가능성 존재\n- 가맹점의 매출 감소와 폐업이 본사의 현금흐름 악화 및 채무상환 부담으로 이어질 수 있는 구조. 올해 파산보호를 신청한 Fat Brands가 대표적인 사례\n🔹\n2027년 상반기까지 파산 증가세 지속 전망\n» TD Bank는 고금리와 금융기관들의 대출 심사 강화 등을 고려할 때 최소한 내년 상반기까지 외식업계의 파산 및 폐업 추세가 이어질 것으로 전망\n» 한편 올해 상반기 미국 전 산업의 대형 기업 파산보호 신청 건수 역시 372건으로 2010년 이후 최고치 기록\n» 저금리 시기에 조달했던 부채의 만기가 본격적으로 도래하면서 고금리의 누적 영향이 여러 영역에서 기업들의 차환 부담과 신용위험 확대로 가시화되는 모습\nRestaurant bankruptcies hit record high in 2026\nhttps://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html?__source=androidappshare",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-31T01:24:10+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21816",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21816",
+      "text": "BofA “사이버보안의 새로운 황금기, 매수 추천 4종목”\n뱅크오브아메리카(BofA)는 AI가 사이버보안 산업의 새로운 황금기를 열고 있다며 업종 분석을 재개하고 최선호주 4개를 선정\n1. 사이버보안 시장 성장 전망\n2025년 시장 규모 2,090억 달러\n2030년 예상 시장 규모 4,120억 달러\n5년간 약 97% 성장\n연평균 성장률(CAGR) 약 14.5%\n2027년부터 보안 지출 증가세가 더욱 가팔라질 전망\n다니엘 바투스(Daniel Bartus) 애널리스트는 다음과 같이 설명했습니다.\n“사이버보안은 거의 모든 시나리오에서 AI의 승자가 될 것이다. 공격자들이 강력한 AI 모델을 활용할 수 있게 되면서 AI 투자가 가속화되든 둔화되든 보안 수요는 견조하게 유지될 것이다.”\n2. BofA 최선호주 4종목\n① 크라우드스트라이크(CRWD)\nAI 시대를 주도할 양대 사이버보안 플랫폼 중 하나\n다양한 보안 영역을 통합하는 플랫폼 경쟁력 보유\n② 팔로알토 네트웍스(PANW)\n크라우드스트라이크와 함께 업계 선도 플랫폼으로 평가\nAI 위협이 모든 보안 영역으로 확산되면서 통합 플랫폼의 경쟁 우위 강화\n③ 옥타(OKTA)\nAI 시대 최대 수혜 분야 중 하나로 예상되는 신원 보안(Identity Security) 전문기업\n시스템에 접근할 수 있는 주체와 권한을 관리하는 기술의 중요성 확대\n④ 센티넬원(S)\n상대적으로 규모가 작지만 광범위한 보안 기능을 갖춘 플랫폼\n향후 추가 상승 잠재력에 주목\n3. 대형 플랫폼 중심의 시장 재편\nBofA가 150명 이상의 최고정보보호책임자(CISO)를 대상으로 실시한 설문조사에서\n57%가 AI 시대에 대형 보안 플랫폼이 상당한 경쟁 우위를 보유하고 있다고 응답\n했습니다.\n“AI 위협이 모든 보안 영역에 걸쳐 발생하기 때문에 플랫폼 기업들이 승리할 것이다.”\n4. 종목별 투자의견\n최선호주(Buy)\n크라우드스트라이크(CRWD)\n팔로알토 네트웍스(PANW)\n옥타(OKTA)\n센티넬원(S)\n매수(Buy)\n체크포인트(CHKP)\n클라우드플레어(NET)\n아카마이(AKAM)\n중립(Neutral)\n포티넷(FTNT)\n세일포인트(SAIL)\n시장수익률 하회(Underperform)\n패스틀리(FSLY)",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-31T00:03:30+00:00"
+    },
+    {
+      "id": "tg:bornlupin/21815",
+      "source": "telegram",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21815",
+      "text": "일론 머스크\n뉴욕타임스(NYT)는 반쪽짜리 진실과 노골적인 거짓말을 일삼는 매체입니다. 2013년에는 테슬라 차량이 배터리가 방전돼 견인되어야 했다는 완전히 조작된 기사를 보도했는데, 차량 운행 기록을 통해 거짓임이 입증됐습니다! 정말 쓰레기 같은 언론사입니다.\n그록(Grok)과 관련해 말씀드리자면, 우리는 약 130조 개의 토큰으로 학습을 진행합니다. 극히 미미한 수의 앤트로픽 코딩 예시는 아무런 의미가 없습니다.\n최근 제가 소위 ‘오염된 데이터(Tainted Data)’라고 부르는 문제를 둘러싼 분쟁으로 스페이스X와 테슬라에서 앤트로픽 사용을 일시적으로 중단시킨 사람은 바로 저였습니다.\n분명히 말씀드리자면, 그들이 우리의 이용을 차단한 것이 아니라 제가 그들의 서비스 이용을 중단한 것입니다.\n앤트로픽, 오픈AI 또는 구글이 스페이스X와 테슬라의 데이터를 처리했다는 이유만으로 그들이 어떤 형태로든 해당 데이터의 소유권을 갖게 된다는 것은 있을 수 없는 일입니다.\n이는 엔지니어링 작업에 다른 소프트웨어를 사용했다는 이유만으로 해당 소프트웨어 회사가 여러분의 지식재산권(IP)을 소유하게 된다는 주장과 다를 바 없습니다!\n이런 논리라면 결국 모든 데이터가 여러 AI 및 초지능(SI) 프로그램에 의해 오염될 것이고, 누구도 그 데이터를 가지고 아무것도 할 수 없게 될 것입니다. 모두에게 감당할 수 없는 상황이 되는 것입니다. 명백히 터무니없는 논리입니다.\n앤트로픽과의 분쟁은 상식적인 방식으로 신속하게 해결됐으며, 저는 며칠 만에 서비스 이용을 재개했습니다.\n테슬라는 지난주 앤트로픽과 장기 사용 계약을 체결했으며, 현재 앤트로픽과의 관계는 매우 긍정적입니다.",
       "images": [
-        "https://cdn5.telesco.pe/file/M3ULCr0KP3fjanuNhbEHQTLDBTBV3exLrL0Rf-v6idkUdW7pYpSq7IYa0FvH9Dx0E7HZ3cde_WsppKY_y1hyJI9-xJntaE8gEmaIRHpXxjOMvn6cTK8Mq9tTThQ3reftXq1gQF4LMSonDmxsvl9Vcc_dNXHKeljTlDeSDSWTm00b2TagbXfViIjACEIqiX7JdPkOS_4X0jqE8US2zA4c62OWiFbdwlgf9Sxuuv8iAP0kREQuYek49gJZ5dpINZmt9Zh4pVA7cipaZRCj2DV9O0lKz4eKxyJ_mLE_A5jovKJGfNqNuoYbMzVsdb6YmBhsexnzTzywY9GZVm92ifh4fg.jpg"
+        "https://cdn5.telesco.pe/file/Pm73mLvCV-5vRondywSgyQ9z2fOSyo-puWxy4nQ0DoU5LhjkKAUslDN3_OR3OgtIyZh0LTdW2WDWKycnXr4mJZhH8gMdwgv7n5MKuOEnb6gRmymgoskTVo8o0MhsRit5T7Kqd-Ygxt28V2asI6gFkJYLxt5yRacfctpUuMgJTwAH00DoYva6Z-LoHULNZxHZpm1U1exXofg1H_M5_KaVAk3N4xNZjxY37GEd6Xlxg4aX6LLgNfOeE_a4GPKIU_Wnc_UWLgBE_TycVsAg3PW00dR0yCAAdkdiPnIh0DOWMHYLpjTfWLiVxioHKYSKhFIMcRY9g_j0hLePRajJWiW1OA.jpg"
       ],
       "summary_ko": "",
-      "published_at": "2026-12-30T16:53:42+00:00"
+      "published_at": "2026-12-30T23:54:05+00:00"
     },
     {
-      "id": "tg:globaletfi/23386",
+      "id": "tg:bornlupin/21814",
       "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23386",
-      "text": "[NYT] SpaceX, Anthropic의 Claude를 무단으로 활용한 Grok 학습 중단\n» Anthropic은 SpaceX 직원들이 자사의 AI 모델인 Claude를 무단으로 활용해 경쟁 모델인 Grok을 학습시켜 온 사실을 적발\n» Anthropic 경영진의 항의로 SpaceX는 수백 명의 직원이 참여하던 관련 프로젝트를 중단. Grok 학습 담당자들의 Claude 접근 권한은 영구 차단됐으며, Anthropic은 SpaceX의 자사 모델 사용 내역에 대한 감사 권한까지 확보\n» 이번에 문제가 된 ‘지식 증류(Distillation)’는 기존 AI 모델이 생성한 답변을 다른 모델의 학습에 활용하는 방식. 상대적으로 적은 비용과 시간으로 성능을 개선할 수 있어 업계에서 널리 활용되고 있으나, 다수 AI 기업이 약관을 통해 경쟁 모델 학습 목적의 사용을 금지\n» 앞서 지난 6월에는 The Information이 SpaceX의 AI 사업부인 xAI가 개인 계정과 외부 서비스를 통해 Anthropic의 접근 제한을 우회하며 Claude를 코딩 에이전트 학습에 활용했다고 보도\n» 일론 머스크 역시 지난 4월 법정에서 xAI가 OpenAI의 모델을 활용해 지식 증류를 진행한 사실을 일부 인정\n» 한편 Anthropic은 SpaceX의 최대 AI 인프라 고객사 중 하나. IPO 투자설명서에 따르면 계약 물량이 모두 공급될 경우 SpaceX에 지급하는 컴퓨팅 인프라 임대료는 월 31억달러, 연환산 372억달러에 달할 전망",
+      "author": "bornlupin",
+      "author_name": "루팡",
+      "author_url": "https://t.me/bornlupin",
+      "url": "https://t.me/bornlupin/21814",
+      "text": "SemiAnalysis - 2027년 AI 산업 대전망\nAI 모델, 사이버보안, 앤트로픽, CPU, GPU, 메모리 시장 전망\n1. 2027년 AI 산업의 핵심 키워드는 성장 재가속\n2026년 AI 산업의 성장을 주도한 것이 코딩이었다면,\n2027년에는 사이버보안과 기업용 AI 도입이 새로운 성장 동력으로 부상할 전망.\n2027년 1분기 AI 산업의 순신규 ARR(연간반복매출)은 역대 최고 수준이었던 2026년 2분기보다도 20~30% 높은 수준을 기록할 것\n으로 예상.\n기업들의 연말 예산 편성 과정에서 기존 IT 예산뿐 아니라 인건비까지 AI 관련 지출로 이동\n하고 있음.\n2027년 1분기의 강력한 실적이 AI 관련주 전반의 투자심리를 다시 활성화하는 계기가 될 것\n으로 전망.\n2. 사이버보안, 코딩 이후 가장 강력한 AI 수요처\n최근 1~2개월 사이 시장은 사이버보안을 일반적인 소프트웨어 개발과 구분되는 독립적인 AI 시장으로 인식하기 시작.\n2026년 9월부터 글로벌 대기업들과 대규모 계약이 포착되기 시작했으며, 4분기에는 금융기관을 중심으로 계약 규모가 급증.\n글로벌 대기업 연간 계약 규모 2,000만~5,000만 달러\n대형 금융기관 연간 계약 규모 1억~2억 달러\n2026년 말 주요 AI 모델 기업들의 사이버보안 ARR 합산 약 50억~90억 달러 추정\n코딩은 최신 모델의 성능에 따라 고객이 쉽게 다른 모델로 이동할 수 있지만, 사이버보안은 지속적으로 시스템을 검사해야 하므로 고객 이탈 가능성이 상대적으로 낮음.\n또한 기업들은 보안 취약점을 하나라도 놓치는 것을 우려해 복수의 최상위 AI 모델을 동시에 구매하고 있음.\n앤트로픽은 사이버보안 제품 개발 및 영업 인력을 대규모로 채용 중.\n2027년 상반기 제품의 정식 출시와 고객 확대가 진행되면서 관련 ARR이 폭발적으로 성장할 전망\n3. 앤트로픽(ANT), 2027년 시가총액 4.75조 달러 돌파 전망\n(완전희석 주식 수 기준 주당 약 300달러)\n출연진이 제시한 2027년 가장 공격적인 전망 중 하나.\n2027년 중 시가총액 4.75조 달러 돌파\n일부 출연진은 5조 달러 이상 전망\n완전희석 주식 수 기준 주당 약 300달러\n방송 당시 주가 대비 약 2배 상승 가능성\n앤트로픽의 수익성 역시 매우 인상적이라고 평가.\n추론 마진 약 85%\n전체 학습 비용까지 반영한 컴퓨팅 마진 40% 이상\n전체 컴퓨팅 자원의 최대 90%를 학습과 내부 연구개발에 투입할 수 있는 구조\n현재 AI 매출은 여전히 소수의 고액 사용자와 AI 네이티브 기업에 집중돼 있음.\n일부 상위 고객들은 직원 1인당 연간 10만 달러를 AI에 지출하고 있지만, 일반 기업들의 AI 지출은 아직 초기 단계.\n마이크로소프트 Copilot 도입 좌석은 약 3,800만 개로, 전체 기업용 Microsoft 365 좌석 4억6,000만 개 이상의 약 8%에 불과.\n일반 사무직과 대기업으로 AI 도입이 확산되면서 추가적인 성장 여력이 상당하다고 평가.\n4. AI 모델의 핵심 해자는 학습용 컴퓨팅 능력\n앤트로픽은 2026년 8월 중순부터 경쟁사들이 자사 모델을 활용해 지식 증류를 하는 행위를 본격적으로 차단하기 시작.\n지식 증류가 제한될수록 자체적으로 확보할 수 있는 학습용 컴퓨팅 자원이 핵심 경쟁력이 됨.\n향후 2년간 10~20GW 규모의 학습 인프라를 확보할 수 있는\n최첨단 AI 기업들을 오픈소스 진영이 따라잡기는 매우 어려울 전망.\n이미 최첨단 모델과 오픈소스 모델 간 성능 격차가 확대되고 있으며, 향후 더욱 벌어질 가능성.\n다만 모델 가중치가 해킹을 통해 유출될 경우 이러한 경쟁우위가 크게 훼손될 수 있어 내부 보안의 중요성도 급증.\n5. GPU 시장, 추론과 학습의 수급 차별화\n연중 GPU 확보가 극도로 어려웠고 현물 임대가격도 급등했지만, 최근 중국 관련 물량이 풀리면서 시장 상황이 크게 변화.\n현재 추론용 GPU는 원하는 시점에 상당한 물량을 확보할 수 있는 구매자 우위 시장으로 전환.\n반면 학습용 GPU는 여전히 공급이 제한적인 상황.\n시장은 2028년 AI CapEx와 인프라 구축 둔화를 우려하고 있지만, 근본적인 컴퓨팅 수요는 여전히 강력하다고 평가.\n사이버보안\n대규모 코드 재작성\n기업용 AI 에이전트\n차세대 AI 모델 학습\n내부 연구개발 및 컴퓨팅 효율 개선\n새로운 활용 사례가 등장할 때마다 추가적인 컴퓨팅 자원이 필요해지는 구조.\n6. CPU, AI 투자에서 가장 과소평가된 영역\n2028년 AI 가속기의 성장률은 둔화될 가능성이 있지만,\n서버 CPU는 2027~2028년에도 강력한 성장세를 유지할 것으로 전망.\nAWS와 Azure 모두 CPU 서버 가동률이 매우 높으며, 수익성과 매출 창출 능력도 우수하다고 설명.\nAI 에이전트가 실제 업무 환경에 배치될수록 코드 실행, 도구 호출, 테스트 등에서 대규모 CPU 자원을 소비하기 때문.\nGPU는 세대교체마다 연산 성능과 메모리 대역폭이 2배씩 증가하고, 실제 AI 모델 처리 성능은 10~15배까지 개선되는 경우도 있음.\n반면 CPU는 세대당 성능 개선폭이 20~30% 수준에 그침.\n결국 GPU의 성능 향상을 뒷받침하기 위해 훨씬 많은 CPU가 필요해지는 구조.\n7. AMD, 서버 CPU 시장의 최대 승자 전망\n2027년 서버 CPU 매출 성장률 100% 이상 예상\n기존 목표치를 초과 달성할 가능성\n2028년 기존 추정 성장률 40%\n실제 성장률은 50% 이상도 가능\nAMD의 차세대 Venice는 엔비디아 Vera와 인텔 Diamond Rapids를 상대로 압도적인 경쟁력을 확보할 것으로 전망.\n인텔 Diamond Rapids는 일부 개발상 문제가 있는 것으로 파악.\nAI 인프라 투자가 둔화되더라도 범용 클라우드 컴퓨팅과 CPU 수요는 견조할 것으로 예상.\n8. 메모리 슈퍼사이클, 가격이 절반으로 하락해도 높은 수익성 유지\n2026년은 일반 소비자들까지 메모리의 중요성을 인식하게 된 해.\n메모리 공급 부족이 스마트폰, PC, 게임 콘솔 등 소비자 제품 가격에 직접적인 영향을 미치기 시작.\n출연진이 추정한 현재 매출총이익률(GM)\n마이크론·샌디스크 전체 약 85%\n범용 DRAM 약 92~93%\n모바일·PC DRAM 약 80% 후반~90% 초반\nHBM 약 80% 또는 그 이하\n과거 메모리 산업의 최고 매출총이익률은 윈도우95가 보급되던 1994~1995년의 약 65% 수준이었다고 설명.\n현재 범용 DRAM은 가격이 절반으로 하락하더라도 원가가 동일하다면 80% 이상의 매출총이익률을 유지할 수 있음.\n2027년 DRAM 가격이 절반 이상 하락할 가능성은 낮다고 판단.\n2027년 말 DRAM 전체 매출총이익률은 80% 이상, 공격적으로는 85% 이상을 유지할 것으로 전망.\n9. HBM, 범용 DRAM보다 가격 방어력이 강할 가능성\n가장 중요한 변수는 2028년 HBM 계약가격.\n2027년 HBM 공급가격이 일부 계약에서 3~4배 인상됐음에도 매출총이익률은 여전히 80% 안팎에 머무는 것으로 추정.\n범용 DRAM과 동일한 수준의 수익성을 확보하려면 HBM 가격이 추가로 2배 가까이 상승해야 할 수도 있음.\n향후 범용 DRAM과 NAND 가격이 하락하더라도 HBM 계약가격의 하락폭은 상대적으로 제한적일 것으로 예상.\n2028년에도 소비자들이 스마트폰과 PC를 저렴하게 구매하기 어려울 것으로 전망.\n10. 2027년 AI 기술의 새로운 돌파구\n2027년 8월 1일까지 10회 미만의 프롬프트로 AAA급 그래픽의 플레이 가능한 게임 제작\n1~5명 규모의 초소형 AAA급 게임 개발사 등장 가능성\nAI 기반 반도체 설계의 비약적인 발전\n사이버보안 분야의 폭발적인 성장\n의료·바이오 분야는 임상시험 기간으로 인해 본격적인 성과까지 수년 소요 예상\n2027년을 표현하는 세 가지 키워드\nReacceleration — 성장 재가속\nBelief — 확신\nPandemonium — 대혼란과 극심한 변동성\n2027년 상반기에는 AI의 기술 발전과 기업들의 실제 도입 속도가 시장의 예상을 압도할 가능성이 높다는 것이 출연진의 전반적인 전망.\n( SemiAnalysis Weekly 팟캐스트)\nhttps://x.com/DrNHJ/status/2138420823270830339?2A=cDycNwi2bIq0gUCnLlM&s=20",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-30T16:50:59+00:00"
+      "published_at": "2026-12-30T23:45:18+00:00"
     },
     {
-      "id": "tg:globaletfi/23385",
+      "id": "tg:HI_GS/8192",
       "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23385",
-      "text": "🔹\n우주산업의 주요 인프라 공급기업 및 ETF\n» AI 인프라 투자 확대 과정에서 전력기기, 냉각장비, 광통신 기업들이 주목받았던 것처럼 우주산업에서도 인프라 확충 속도를 결정하는 핵심 장비 및 부품 공급기업들에 관심을 가질 필요\n» 특히 우주 데이터센터의 상용화 여부와 별개로 저궤도 위성통신망 확대와 각국의 국방·안보 관련 투자 증가 과정에서 수혜를 기대할 수 있는 기업들에 주목\n🔹\n주요 밸류체인별 핵심 기업\n① 발사체 공급 부족 및 발사 비용 절감\n- SpaceX(SPCX): Falcon 9의 재사용 기술과 대규모 위성 동시 발사를 통한 비용 절감\n- Rocket Lab(RKLB): 중형 재사용 발사체 Neutron 개발 중. 첫 발사 이전에 이미 16회의 발사 계약 확보\n- Firefly Aerospace(FLY): 소형 발사체 Alpha에 이어 중형 발사체 Eclipse 개발 추진\n② 위성 대량생산 및 납기 단축\n- MDA Space(MDA): 저궤도 통신위성 대량생산 및 안테나 제조. 3분기 위성시스템 매출 전년대비 26.4% 증가\n- York Space Systems(YSS): 표준화된 위성 플랫폼의 사전 생산을 통해 고객 탑재체 인수 후 2개월 이내 위성 납품 가능\n③ 우주 전력 공급 및 열관리\n- Redwire(RDW): 우주용 전개식 태양광 패널 및 열관리 기술 보유. Sophia Space와 우주 데이터센터 구축 관련 MOU 체결\n- Rocket Lab(RKLB): 우주용 고효율 태양전지 및 위성 전력시스템 공급\n- Planet Labs(PL): Google의 우주 데이터센터 프로젝트 Suncatcher 참여. 지난 9월 우주에서 TPU 초기 구동 테스트 성공\n④ 위성 간 광통신 및 정밀 부품\n- CACI International(CACI): 위성 간 고속 데이터 전송을 위한 레이저 광통신 단말기 공급\n- Rocket Lab(RKLB): 독일 Mynaric 인수를 통해 레이저 광통신 장비 생산 역량 확보\n- Frequency Electronics(FEIM): 위성의 위치·항법·시간 동기화에 필요한 원자시계 및 주파수 제어장치 공급\n⑤ 지상 통신망 및 국방 인프라\n- Gilat Satellite Networks(GILT): 위성통신용 지상국, 안테나, 모뎀 및 고출력 증폭기 공급\n- Kratos Defense(KTOS): 위성 관제 및 지상국 가상화 솔루션 보유\n- L3Harris Technologies(LHX): 미사일 탐지·추적 위성 및 적외선 센서, 군사 통신시스템 공급\n🔹\n미국 상장 ETF 3종 비교\n① NASA (Tema Space Innovators ETF)\n» SpaceX와 Rocket Lab을 중심으로 위성 제조, 광통신, 통신장비 및 핵심 소재 기업에 투자하는 액티브 ETF. 우주 인프라 확충에 따른 장비·부품 수요 증가에 투자하기 적합한 포트폴리오 구성\n- 주요 종목: SpaceX(SPCX), Rocket Lab(RKLB), Universal Microwave Technology, MDA Space(MDA), Filtronic\n② UFO (Procure Space ETF)\n» 발사체와 위성 제조기업 외에도 위성통신, GPS, 위치정보 등 우주 인프라를 활용하는 서비스 기업까지 분산투자. 인프라 구축과 상업적 활용 확대에 따른 동반 수혜 기대\n- 주요 종목: SpaceX(SPCX), Rocket Lab(RKLB), Trimble(TRMB), EchoStar(ECHO), Sirius XM(SIRI)\n③ ROKT (SPDR S&P Kensho Final Frontiers ETF)\n» 우주 및 심해 탐사 관련 기업에 분산투자. 개별 종목의 편입비중이 낮고 전통 방산기업과 중소형 위성 제조기업들을 고르게 편입하고 있어 각국의 국방·안보 인프라 투자 확대에 따른 수혜 기대\n- 주요 종목: Rocket Lab(RKLB), SpaceX(SPCX), Satellogic(SATL), York Space Systems(YSS), L3Harris Technologies(LHX)\n» 개별 기업 중에서는 발사체, 위성 제조, 태양전지, 광통신 등 다수의 병목구간에 걸쳐 사업을 영위하는 Rocket Lab(RKLB)과 위성 대량생산에 따른 실적 성장이 가시화되고 있는 MDA Space(MDA)에 주목\n» ETF 투자 관점에서는 우주 인프라 및 핵심 부품 공급기업 중심의 NASA, 위성 서비스의 상업화 수혜까지 고려한 UFO, 국방·안보 관련 투자 확대와 종목 분산 효과를 고려한 ROKT로 구분 가능",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8192",
+      "text": "[Russia launched 55 missiles of all kinds, Kyiv said.]\n[러시아, 새해 휴전 직전 미사일 55발·드론 350기 공습]\n• 러시아군, 휴전 개시 수 시간 앞두고 키이우·오데사 등 우크라이나 전역에 탄도미사일 15발, 순항미사일 40발, 드론 350기 발사\n• 우크라이나 공군, 미사일 40발과 드론 310기 요격 및 제압 발표했으나 전력·수자원 인프라 타격으로 42만 가구 정전 발생\n• 우크라이나·러시아, 트럼프 평화 특사 중재로 벨라루스에서 양측 각 350명 규모의 3차 포로 교환 진행\n❗️\n휴전 직전 에너지 인프라 집중 공습으로 외교적 종전 노력 타격 및 우크라이나 방공망 강화 필요성 증대\n출처: [ABC News]\nURL:\nhttps://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nㅜㅠ",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-30T16:32:33+00:00"
+      "published_at": "2026-12-30T23:26:00+00:00"
     },
     {
-      "id": "tg:globaletfi/23384",
+      "id": "tg:HI_GS/8191",
       "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23384",
-      "text": "🔹\nAI 인프라 투자의 연장선으로 부상하는 우주산업\n» AI 연산 수요가 지속적으로 증가하는 가운데 전력 공급 제약과 지상 데이터센터 건설에 대한 지역사회의 반발이 심화되면서 글로벌 투자자들의 관심이 우주 인프라로 확대\n» 특히 11월 중간선거에서 민주당이 미 의회를 장악하고 주요 데이터센터 밀집 지역인 텍사스와 조지아 주지사 선거에서도 승리하면서 데이터센터 건설에 대한 규제 강화 가능성 부각\n» 올해 11월까지 글로벌 우주산업의 자금 조달 규모는 약 1,600억달러로 지난해 연간 규모의 8배 수준. 전체의 약 70%를 차지하는 SpaceX를 제외하더라도 490억달러로 2배 이상 증가\n» 위성의 소형화와 제조·발사 비용 하락에 더해 AI를 활용한 위성 운용 효율성 및 데이터 분석 역량 개선으로 위성통신, 지구관측 등 기존 위성 서비스의 상업적 가치 확대 기대\n» AI 연산 수요 증가에 대응하기 위한 우주 데이터센터 구축 프로젝트도 구체화\n- Alphabet: 태양광 기반 위성에서 AI 반도체를 구동하는 ‘Project Suncatcher’ 추진\n- SpaceX: 11월 25일 FCC로부터 우주 데이터센터 구축을 위한 위성 100만기 배치 승인 획득\n» 일부 기관투자자들은 우주산업을 AI 이후의 차기 투자 테마보다는 기존 AI 인프라 투자의 연장선으로 평가. 지상 데이터센터의 전력 확보와 부지 선정이 어려워질수록 우주 인프라의 전략적 가치가 높아질 것으로 기대\n» 투자 대상 측면에서는 최종 소비자에게 서비스를 제공하는 기업보다 우주산업의 성장 과정에서 병목현상을 해소할 수 있는 핵심 인프라 공급기업을 선호. 통신·국방·안보 관련 기업들을 중심으로 SpaceX 이외의 투자 기회 모색\n» 다만 일부 기관투자자들은 우주산업의 장기 성장성을 긍정적으로 평가하면서도 향후 2년간의 규제 방향이 명확해질 때까지 추가 투자를 보류. 우주 데이터센터의 기술적 실현 가능성과 경제성이 아직 검증되지 않은 가운데, AI 인프라 투자와 마찬가지로 대규모 선제적 투자가 현재의 기업가치를 정당화할 수 있는 수준의 매출 성장으로 이어지는지 확인할 필요가 있다는 입장\nInvestors eye space as extension of AI infrastructure bets\n​\nhttps://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8191",
+      "text": "[Turkey Confirms S-400 Departure, Clearing Path for F-35 Return]\n[튀르키예, S-400 반출 공식 확인 — F-35 복귀 걸림돌 해소 단계]\n• 튀르키예 국방부, 러시아산 S-400 방공시스템의 튀르키예 반출을 공식 발표하고 미국 국방장관에게 통보\n• 미국 법상 S-400 보유가 금지된 F-35 프로그램에 튀르키예가 재가입할 수 있는 법적·문서적 근거 마련\n• 인도네시아 이전설이 제기된 가운데 튀르키예 당국은 러시아와 협의 중이나 인도네시아 국방부는 부인\n❗️\n튀르키예의 S-400 반출 완료로 미국과의 F-35 프로그램 복귀 협상 급물살 전망\n출처: [Defense News]\nURL:\nhttps://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n줘도 되나.. 음",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-30T16:03:28+00:00"
+      "published_at": "2026-12-30T23:24:57+00:00"
     },
     {
-      "id": "tg:globaletfi/23383",
+      "id": "tg:HI_GS/8190",
       "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23383",
-      "text": "[Bloomberg] 중국, 미국의 반도체 수출규제에 단계적 보복 전망. 희토류 수출통제 조기 강화 가능성   » 중국 정부 산하 연구기관 및 정책 자문위원들에 따르면, 중국은 미국의 대중 반도체 수출규제 법제화에 맞춰 제한적인 보복조치를 취한 후 미국의 실제 규제 집행 강도에 따라 대응 수위를 높여갈 전망   » 트럼프 대통령이 법안을 막지 않겠다는 입장을 밝히면서 중국의 첨단 AI 반도체 및 반도체 제조장비 접근을 제한하는 내용이 2027년 1월 2일…",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8190",
+      "text": "[페루, 1~5월 전력 비상사태 — 구리 광산 전력 변수]\n• 페루 정부, 엘니뇨로 인한 폭염과 전력망 과부하 대응 위해 2027년 1월 1일부터 5월 31일까지 국가 전력 시스템 비상사태 선포\n• 12월 최대 전력 수요가 전년 동기 대비 24% 급증한 리마 전력 배급사 Luz del Sur, 정전 방지 및 인프라 교체에 500만 달러 지출\n• 비상 기간 전력회사에 전압 7.5% 저하 허용 및 폭염 관련 정전 시 소비자 보상과 제재 일시 중단, 비용은 전국 전력 요금에 반영\n❗️\n엘니뇨에 따른 전력 비상으로 리마 등 주요 지역 전력 공급 제한 및 규제 면제 조치 시행\n출처: [Rio Times]\nURL:\nhttps://www.riotimesonline.com/peru-declares-power-emergency-until-may-2027/\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n에디오피아 같이 되는긴가… 음",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-30T14:47:48+00:00"
+      "published_at": "2026-12-30T23:24:09+00:00"
     },
     {
-      "id": "tg:globaletfi/23382",
+      "id": "tg:HI_GS/8189",
       "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23382",
-      "text": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다\n최근 글루카곤 유사 펩타이드-1(GLP-1) 계열 약물이 노화에 미치는 영향을 분석한 연구가 주목받고 있다.\nGLP-1은 인슐린 분비를 촉진하고 포만감을 높이는 체내 호르몬이다. 위고비와 오젬픽의 주성분인 세마글루타이드는 이 같은 호르몬의 작용을 모방해 혈당을 조절하고 식욕을 억제한다.\n분석 결과 세마글루타이드 투여군은 한 노화 측정 지표에서 위약군보다 생물학적 노화 속도가 약 9% 느린 것으로 나타났다. 초기 체질량지수(BMI)와 염증 수치, 면역 활성화 정도 등을 반영한 뒤에도 노화 지표의 개선 효과가 통계적으로 유의미했다. 해당 연구 결과는 국제학술지 ‘네이처 커뮤니케이션스’에 게재됐다.\nhttps://n.news.naver.com/article/015/0005371662?sid=104",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8189",
+      "text": "[EU, 2027년 1월 1일부터 러시아산 LNG 장기계약분까지 수입 금지]\n• 2026년 1~11월 EU의 러시아 야말 프로젝트 LNG 수입액 103억 유로 기록, 전년 전체 규모 3억 유로 상회\n• 11월 한 달간 EU 터미널이 수령한 야말 LNG 물량은 18척, 130만 톤으로 10월 대비 급증\n• 프랑스, 벨기에, 스페인, 네덜란드가 주요 수입국이며 프랑스는 1~11월 전체 물량의 43% 차지\n• 러시아 노바텍(Novatek)은 베트남 및 터키와 대체 공급 계약을 추진 중이나 유럽 시장 공백 대체에 한계\n❗️\nEU의 러시아산 LNG 장기계약 금지 임박에 따라 노바텍의 판로 다변화 및 특수선박 운항 차질 심화\n출처: [Yahoo(Bloomberg)]\nURL:\nhttps://uk.news.yahoo.com/eu-russian-lng-bill-hits-050028169.html\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nLNG 프로젝트 개발 ㄱㄱ, LNg 사이클은 2027~~오래도록",
       "images": [],
       "summary_ko": "",
-      "published_at": "2026-12-30T14:34:46+00:00"
+      "published_at": "2026-12-30T23:23:26+00:00"
     },
     {
-      "id": "tg:globaletfi/23381",
+      "id": "tg:HI_GS/8188",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8188",
+      "text": "[방산 인도네시아, LIG D&A '현궁' 도입 검토…동남아 영토 확장 기대감]\n• 인도네시아, 필리핀에 이어 LIG 디펜스앤에어로스페이스(LIG D&A) 대전차 유도무기 현궁 도입 검토\n• 2023년 인도네시아 방산기업 레푸블리코프와 약 350억원 규모의 유도무기 기술 교류 및 생산 협력 파트너십 체결\n• 필리핀 초도 물량 인도 완료에 이어 인도네시아 수출 가시화 시 아세안 내 방산 협력 관계 확대 전망\n❗️\n현지 기업과의 기술이전 및 생산 협력을 통한 동남아 유도무기 시장 입지 강화\n출처: [\ntheguru.co.kr\n]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=111685\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n보라매부터 쫌",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T23:22:23+00:00"
+    },
+    {
+      "id": "tg:HI_GS/8187",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8187",
+      "text": "[35조원 잠재 시장 잡아라…K-방산, 아부다비서 새해 수주전]\n• UAE·사우디아라비아의 방산 잠재 수주 기회 35조원 이상 추산\n• 2027년 1월 25~29일 아부다비 IDEX에 한화에어로스페이스·현대로템·LIG D&A 등 참가\n• UAE 방공체계·자주포, 사우디 장갑차 등이 수주 후보이며 사우디 지상무기 현대화 사업은 약 15조원 규모 추산\n• KAI는 KF-21을 핵심 전시 품목으로 내세워 수출 및 사업 협력 추진\n❗️\n중동 방산 수주 경쟁에서 현지 생산·기술이전·MRO 협력 역량 중요성 확대\n출처: [뉴스핌]\nURL:\nhttps://www.newspim.com/news/view/20261230000487\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n바이오 포럼 같은건가",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T23:21:05+00:00"
+    },
+    {
+      "id": "tg:HI_GS/8186",
+      "source": "telegram",
+      "author": "HI_GS",
+      "author_name": "DAOL 조선/기계/방산 | 최광식",
+      "author_url": "https://t.me/HI_GS",
+      "url": "https://t.me/HI_GS/8186",
+      "text": "[다올투자증권 조선/기계/방산 최광식]\n12/31(목) 데일리뉴스\n🛳\n조선\n[TradeWinds]\nCosco Shipping splashes $1bn on 12 container ship newbuildings\nContainer ship orderbook nears 50% of fleet as spending spree extends\nSouth Korean naval unit gets larger Middle East remit\nLNG carriers divert after Trump’s Cuba strike\nIran hits aframax tanker and car carrier as December attack toll grows\n[Upstream]\nSecurity of supply priority to shape global LNG development in 2027\nTotalEnergies prepares next steps for large Malaysia projects\nEuropean contractor lands $3 billion offshore deal\nJoint venture secures $920 million EPC deal in Sub-Saharan Africa\nRussia‘s oil and gas discoveries nosedive in 2026\n🚢\n조선\nLNG선 다음 먹거리는 FPSO…조선 3사, 조 단위 수주 총력전\nhttps://tinyurl.com/29ljczdv\n점유율 떨어져도 수주는 41%↑… K조선 3사, 내년에도 ’고부가선박‘ 중심 수익성 방어\nhttps://tinyurl.com/225walky\nHD현대중공업 노사, 조선업계 첫 산업전환 특별협약 체결\nhttps://tinyurl.com/2xnvsc5o\n적자 필리조선소, 한화 ’방산 형제‘ 실적서 빠질 듯…투자 부담은 ’희비‘\nhttps://tinyurl.com/2a9gyhjj\n中 크레인·도크 신설만 101건… 수주 풍년에도 못 웃는 K조선\nhttps://tinyurl.com/2y7jx6wq\n🚀\n방산\nLIG D&A, KF-21 장거리공대공유도탄 개발 수주…1163억원 규모\nhttps://tinyurl.com/22n46mke\n한화시스템, 1천491억원 규모 전차 포수조준경 양산 계약\nhttps://tinyurl.com/26letagr\n[단독] KF-21 조종사 훈련장비 930억규모 계약…2028년 강릉 배치\nhttps://tinyurl.com/28t65lf7\n한화에어로스페이스, 소형무장헬기(LAH)용 대전차미사일 ’천검‘ 첫 출하…軍 전력화 본격화\nhttps://tinyurl.com/2aoub5ay\nSK오션플랜트, 한국 해군 최신예 호위함 ‘전남함’ 적기 인도…특수선 경쟁력 입증\nhttps://tinyurl.com/2crgs9bk\n방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다\nhttps://tinyurl.com/28wkbf23\n* 위 내용은 보도된 사실의 단순요약으로 별도의 컴플라이언스 절차 없이 제공됩니다",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T23:07:26+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23400",
       "source": "telegram",
       "author": "globaletfi",
       "author_name": "[하나증권 ETF] 박승진",
       "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23381",
-      "text": "🔹\n2030년에도 지속될 중국의 희토류 공급망 지배력\n» 미국을 비롯한 주요국들의 희토류 공급망 다변화 노력에도 불구하고 2030년까지 중국의 시장 지배력이 유지될 전망\n» 글로벌 희토류 공급망 내 중국 및 중국이 통제하는 생산량의 비중 변화 (2025년 → 2030년 전망)\n- 채굴(Mining): 83% → 52%\n- 분리·정제(Separation): 91% → 70%\n- 영구자석 생산(Magnet production): 93% → 84%\n» 향후 5년간 채굴 부문에서 중국의 점유율은 31%p 가량 하락하겠으나, 영구자석 생산 부문의 점유율 하락 폭은 9%p에 그칠 전망\n» 중국 이외 지역에서 희토류 채굴량이 증가하더라도 분리·정제와 영구자석 생산 과정에서 중국에 대한 높은 의존도가 지속될 것으로 예상. 희토류 수출통제가 향후에도 중국의 핵심 무역협상 카드로 활용될 수 있는 배경",
+      "url": "https://t.me/globaletfi/23400",
+      "text": "[하나 글로벌 기업분석 데일리 뉴스]\n12/31 하나증권 김재임/송종원\nGemini 코드 탈취에 대한 FBI 수사\n-FBI가 Google의 Gemini 모델 코드 탈취 사건을 수사 중인 사실이 새로 확인됨\n-Alphabet은 이번 침해를 투자자에게 중요한 사이버 보안 사고로 분류해 미국 증권거래위원회에 공시함\n-공시에는 사고가 회사의 운영이나 재무에 어떤 영향을 줄 수 있는지 구체적인 설명이 담기지 않았음\nhttps://is.gd/cy5DDn\nSpaceX와 Tesla의 Claude 접근 중단 논란\n-SpaceX 직원들이 Claude 모델을 Grok 훈련에 사용했다는 의혹이 제기됨\n-SpaceX와 Tesla 직원들의 Claude 접근이 일시 중단됐으며, Elon Musk는 데이터 문제로 자신이 중단을 결정했다고 밝힘\n-Musk는 Tesla가 Anthropic과 장기 사용 계약을 맺었다고도 밝힘\nhttps://is.gd/rOhIpO\n미국 폭풍 피해 지역의 T-Mobile 위성 서비스 개방\n-T-Mobile이 겨울 폭풍으로 이동통신 장애가 난 버지니아, 웨스트버지니아, 워싱턴 DC 일부 지역의 고객에게 위성 서비스를 개방함\n-일부 요금제에 포함되거나 월 10달러에 추가할 수 있던 T-Satellite를 해당 지역의 모든 고객이 이용할 수 있게 함\n-이 서비스는 일반 이동통신망 연결이 끊긴 곳에서 SpaceX의 Starlink 위성을 이용함\nhttps://is.gd/yxf0Vu\nMeta AI 책임자 Alexandr Wang의 비공개 발언 사과\n-지난여름 창업자 행사에서 AI가 사람보다 기업을 더 잘 만들 수 있고 거대 기술기업에 경제력이 집중될 수 있다고 말한 사실이 공개됨\n-Wang은 사람을 비하하는 표현을 쓴 데 대해 사과하고, 공개된 발언 일부는 맥락에서 벗어났다고 설명함\n-행사를 주최한 Greenoaks의 Neil Mehta는 AI가 일과 사회에 미칠 영향을 토론하려고 도발적인 시나리오를 제시했다고 밝힘\nhttps://is.gd/1sr3C7\nSK하이닉스의 ASML DUV 장비 구매\n-SK하이닉스가 ASML에서 심자외선 노광장비를 약 65억 3,000만 유로에 구매하기로 함\n-장비는 2028년 말까지 순차적으로 도입하고 개별 장비를 인수할 때 대금을 지급할 예정임\n-회사는 AI용 메모리 수요에 대응해 웨이퍼 생산능력을 확대할 계획임\nhttps://is.gd/r5qAEx\n중국의 배달 플랫폼 보조금 경쟁 규제\n-중국 시장감독 당국이 음식 배달 플랫폼의 과도한 고객 보조금 경쟁을 억제하는 규칙을 발표함\n-베이징과 상하이 당국은 입점업체에 불합리한 제한을 가한 별도 사안으로 Meituan과 Alibaba 산하 Taobao Instant Commerce를 제재함\n-두 플랫폼에 부과된 과징금은 각각 200만 위안임\nhttps://is.gd/ntb7dY\nSnap의 청소년 보호 소송 합의\n-Snap은 소송에 참여한 미국 39개 주와 준주에 3억 5,000만 달러를 지급하기로 했으며, 추가 참여 시 총액은 최대 5억 달러임\n-청소년 계정에 하루 90분 이용 한도와 야간 제한을 적용할 예정이며 메시지와 일부 기능에는 예외를 둠\n-비개인화 피드 선택권을 제공하고 연령 확인과 보호자 관리 기능을 강화할 계획임\nhttps://is.gd/eqE1vC\nHuawei의 연매출 1조 위안과 AI 인프라 투자 계획\n-Huawei는 2026년 매출이 약 1조 위안으로 사상 최고치를 기록했다고 밝힘\n-쉬즈쥔 순환회장은 지정학적 불확실성으로 첨단 반도체 생산능력과 장비·소재 공급이 장기간 빠듯할 것으로 전망함\n-회사는 내년 AI 컴퓨팅 인프라 구축과 공급 병목 해소에 투자를 집중할 계획임\nhttps://is.gd/80HgGh\nKalshi의 대형 거래사 우대 의혹\n-대형 거래사 6곳이 적중률이 높은 복합 베팅 이용자를 식별해 상대 거래를 거절한다고 밝힘\n-복합 베팅은 올해 Kalshi 베팅 수수료 매출의 20% 이상을 차지했으며 개인 이용자는 지난 1년간 해당 상품에서 최소 15억 달러를 잃은 것으로 집계됨\n-Kalshi는 특정 거래 상대방에게 구조적 우위가 없으며 누구나 시장조성자가 될 수 있다고 설명함\nhttps://is.gd/ay3Kaf\n미국의 전쟁·사망 관련 예측시장 계약 금지법 서명\n-트럼프 대통령이 상품선물거래위원회에 등록된 예측시장의 계약 금지 범위를 확대하는 법안에 서명함\n-상장 시점에 특정 개인의 사망 여부가 계약의 결과를 주로 좌우할 것으로 예상되는 경우도 금지 대상에 포함됨\n-Kalshi는 스포츠 계약 규제 권한을 놓고 주 당국과 다투는 연방대법원 제출 문서에서 새 법을 인용함\nhttps://is.gd/JRAIBn\n이탈리아의 총선 전 사이버 공격 급증 경고\n-이탈리아 정부는 4분기 사이버 공격이 전년 같은 기간보다 10배 넘게 늘었다고 밝힘\n-은행, 에너지, 통신 기업이 주요 표적으로 지목됨\n-정부는 선거를 앞둔 시기에 공격이 급증했다며 경계 강화를 촉구함\nhttps://is.gd/2tohTh\n프랑스의 정부 부처 사이버 방어 강화 지시\n-Sébastien Lecornu 총리는 AI를 활용한 사이버 공격이 전례 없는 규모와 강도로 늘고 있다고 밝힘\n-국가정보시스템보안청에 정부 부처 보호 역량을 강화하도록 요청했으며 다음 달 부처별 보안 우선순위를 정할 계획임\n-정부와 기업의 방어 역량을 높이기 위해 Mistral AI를 비롯한 프랑스 및 유럽 기업과 협력 중임\nhttps://is.gd/vKVlVj",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:52:41+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23399",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23399",
+      "text": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단”\n구글이 최신 인공지능(AI) 모델의 소프트웨어 코드를 탈취당한 가운데 경쟁사인 앤트로픽도 비슷한 시기에 해킹 시도를 겪었으나 이를 차단한 것으로 전해졌다.\n소스코드와 고객·임직원 정보, AI 모델과 모델 가중치 등이 유출되거나 피해를 본 정황은 없는 것으로 파악됐다.\nhttps://n.news.naver.com/article/009/0005785078?sid=105",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:43:11+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23397",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23397",
+      "text": "[하나 Global ETF Daily (12/31)]\n▶️\n하나 Global ETF 박승진(T.3771-7761)\n▶️\nRA 신민건(T.3771-3269)\n▶️\n텔레그램:\nhttps://t.me/globaletfi\n🔹\n주요 ETF Daily 수익률\n(2026.12.30 종가 기준)\n» 주요 시장 ETF\nSPY -0.90%\nQQQ -0.75%\nDIA -0.99%\nIWM -1.55%\n» 주요 국채 ETF\nSHY 0.05%\nIEF 0.03%\nTLT -0.35%\n» 주요 섹터/테마 ETF\n사이버보안(CIBR) 3.03%\n클라우드(SKYY) 1.03%\n마리화나(MJ) 0.52%\n🔹\nETF News\n[ETF Database] 섹터 ETF XLC, XLK, XLE, XLB ETF: 최근 한 달 커뮤니케이션 서비스 약 8% 상승 주도, 소재 4.2% 하락\n-\nhttps://buly.kr/8pjc55w\n- 최근 한 달간 미국 증시 최상위 섹터는 커뮤니케이션 서비스. Meta Platforms 상승이 주도했고, 사이버보안 종목이 기술 섹터를 끌어올렸으며 전체 시장은 소폭 상승에 그침. State Street Communication Services Select Sector SPDR ETF(XLC)는 화요일까지 한 달간 약 8% 상승해, 약 1% 오른 State Street SPDR Portfolio S&P 500 ETF(SPYM)를 앞섬. 11개 섹터 중 5개만 이를 상회\n- Meta가 XLC의 24.35%를 차지하는 만큼 한 종목이 섹터 ETF 성과를 좌우. 주가는 한 달간 14.8% 상승했으며, CNBC는 AI 기반 광고 성장과 신규 개인 비서 Muse를 요인으로 제시. 다만 대규모 AI 투자와 법적 분쟁이 상승 폭을 제한. 비중이 1% 미만인 Skydance는 31.1%, AppLovin은 23.7% 상승\n- 기술 섹터는 State Street Technology Select Sector SPDR ETF(XLK)가 3.8% 상승해 2위. Fortinet 49.1%, F5 41.5%, Cisco 39.1%가 상승을 주도. 암호화와 기업 보안 우려로 사이버보안 ETF가 사상 최고치를 기록했고, 화요일 Alphabet이 Google 클라우드 테스트 환경 해킹을 공개한 뒤 다시 상승\n- 에너지는 State Street Energy Select Sector SPDR ETF(XLE)가 2.3% 오르며 3위. 정유업체 Valero Energy가 14.7% 상승해 XLE 내 최고 성과\n- 소재는 State Street Materials Select Sector SPDR ETF(XLB)가 4.2% 하락해 11개 섹터 중 가장 부진. 건축자재업체 CRH가 10.2% 하락했으며, 12월 10일 하루 6.6% 급락해 1년 내 최대 일간 낙폭을 기록\n- 급락은 연준 금리 인상 하루 뒤에 발생. 높은 금리가 모기지 부담을 지속시킬 것이라는 우려에 주택 관련주가 하락. 반면 철강업체 Nucor는 10.6% 올라 XLB 내 최고 성과\n- 금리 인상 국면에서 섹터별 차별화가 뚜렷. 특정 종목 비중이 높은 섹터 ETF는 해당 종목에 크게 좌우되고, 보안 우려는 기술주 내에서도 일부 종목에 수혜로 작용\n[ETF Database] 옵션 인컴 ETF GPIQ, GPIX ETF: Goldman Sachs, 2026년 ETF 자금 유입 150억 달러 이상, 옵션 인컴과 단기 채권 전략이 상위\n-\nhttps://buly.kr/8Tu67RM\n- Goldman Sachs는 2026년 들어 150억 달러 이상의 ETF 자금 유입을 기록. 자체 브랜드 ETF는 50개 가까이이며, NEOS와 Innovator 인수분은 별도. 지난주 KraneShares의 ETF 인수를 발표했으나 대상 펀드는 공개되지 않은 상태\n- 유입 상위는 옵션 인컴 ETF. 2023년 4분기 설정된 Goldman Sachs Nasdaq-100 Premium Income ETF(GPIQ)가 47억 달러, Goldman Sachs S&P 500 Premium Income ETF(GPIX)가 46억 달러를 유치했으며, 각각 운용자산은 약 70억 달러. 지수 구성 종목에 콜옵션을 매도해 소득을 얻고 상승분 일부도 확보하는 구조\n- 2026년 옵션 ETF는 불확실한 시장과 끈질긴 인플레이션 속에서 소득과 위험 관리 수단으로 주목. 두 ETF의 설정 이후 꾸준한 유입이 옵션 전략 ETF 위주인 Innovator와 NEOS 인수 결정에 영향을 미쳤을 가능성\n- 채권에서는 단기 듀레이션 상품이 부각. 연준이 9월과 12월 각 0.25%p씩 두 차례 금리를 인상한 영향. Goldman Sachs Access Treasury 0-1 Year ETF(GBIL)는 FTSE 지수를 추종하는 76억 달러 규모로 약 9억 2,000만 달러 순유입\n- Goldman Sachs Municipal Bond ETF(GMUB)에는 8억 9,000만 달러가 유입되어 운용자산이 10억 달러를 넘어섬. 액티브 채권 전략과 지방채의 상대적 고수익에 대한 투자자 선호를 반영\n- 미국 증시가 변동성이 컸고 고위험 기술주 쏠림이 심해지면서 해외 주식도 대안으로 부각. 58억 달러 규모의 Goldman Sachs ActiveBeta International Equity ETF(GSIE)는 멀티팩터 펀드로 8억 1,270만 달러가 유입. 미국 전체 시장과 차별화된 성과를 제공한다는 점이 요인\n- 2026년 Goldman Sachs의 자금 유입은 옵션 인컴, 단기 채권, 액티브 지방채, 해외 주식으로 요약. 옵션 ETF 중심의 유입이 인수 결정에 영향을 미쳤을 가능성이 있다는 점이 특징",
       "images": [
-        "https://cdn5.telesco.pe/file/MsM_GGC9yd9Rnhxn5GsAI0qDHJkVQyHGV9eNusqGYHNUmVwWe3EKxfeohYvJ_x9sdkYUG-pbe2UpGI-YNorQ6J8qMDfiZK5TW_6xgmzHJNl_QWzm9hEhqBEagY4Cel_l88b4Oz2EKG7kC3_EqY6ifN9n2apcuctnYfMHtsgun4yeHrAVbJGMed4x2_iXEZvUGfTegKECWABzhEtzHtsWbP-PL2xMXhBIIU6Elo9peRTUUybcJKddppAxXUtht3aQitm8iNnJdMc7XVx7wBVC1q6JQVd9Csf7iHzNqqvYnYdhsStpuCRDK-c0G5RF_6qSOpHb6yPtDOA_SwLTmFwXRQ.jpg"
+        "https://cdn5.telesco.pe/file/N889UezOvOUPafEXoxxhxjGuXVbX3hz_Vqr_9aEAFkbZgduRP1D0gKB6WkmlLspM5GZE-r1lUrHSIyc8yc8cGilPnB_gz7yitCIpSMjRe7QnA1UeCX7Zh0QnP4lhAWYQEn9emEwrdIVk61_Ty30RmB326zkBjfIwvg7uAw2VFV5RF7gosGGmCL36Pf7NY_pZs88nalPG7_1N86QmM3Yg_JHYo4ZnpFlIjldfH88q0MbjinqHQaUY5KiOzy7EQ6Nr4D1CFjrHm3PSEbW48aTDd8SLrhf-Q2Ytf4o47iZLCOlDC7n0to_Lj9OElSVRZdCDUeHEvVWTJpDx24iNWva8dA.jpg",
+        "https://cdn5.telesco.pe/file/jXaWM3iskvN0rcCw1WkuWfEJzUiU6Kn6qDRm9iG8WeAWAHdiMiFQ9vciZ5bVCUug9X3u6SiZsvSZhqDawy1pzKwXAeK-0u63HjeHiCHyrHiulbir9J3ESxt5Vqgll3zrqwr2vOy6xdFTDfs3v9ps6jomL_UYtDbuQXvXXYlJJATZ9-3N9g__oSPBlAmy5bfIUZKbssZQz4hjBphqRgNuO_DKt2qNRSFj45hICDGl8UTgF82YPNKFU9zniIdjkhY1bWIPDUr1lTsI1Mrzkwk2I6g9Do4Y-bz5LVM2eUsLJ2Brg-8VHFV2McQhJnZuCYLkwQfmWbaeHSaPWOwGkfmpuw.jpg"
       ],
       "summary_ko": "",
-      "published_at": "2026-12-30T14:33:25+00:00"
+      "published_at": "2026-12-30T22:41:33+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23396",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23396",
+      "text": "하나증권 중국기업분석\n[중국 Spot News]\n▶\n알리바바(\n9988.HK\n): 12/30 알리바바는 신규 음성 AI 모델 Qwen-Audio-4 시리즈를 공개. 신규 모델의 학습 과정에 자체 개발한 AI 반도체를 일부 활용. 중국산 AI 가속기의 활용 범위가 기존 추론에서 모델 학습으로 확대되고 있다는 점에 주목.\n▶\n호라이즌로보틱스(\n9660.HK\n): 12/30 TechNode에 따르면 호라이즌로보틱스는 중국 첨단 운전자 보조 시스템(ADAS)용 반도체 시장에서 엔비디아를 추월. 중국 완성차 기업들의 자국산 차량용 AI 반도체 채택 확대에 주목. 구체적인 시장점유율 및 집계 기준은 추가 확인 필요.\n▶\n화웨이(비상장): 12/30 화웨이는 2026년 연간 매출액이 처음으로 1,500억달러를 상회할 것으로 전망. 미국의 첨단 기술 수출통제가 지속되는 가운데 연간 매출 규모 확대. 구체적인 사업부별 매출액 및 수익성은 추가 확인 필요.\n▶\n전기차: 12/30 도이치뱅크는 중국의 2027년 신에너지차 구매 보조금 정책의 최대 수혜 기업으로 샤오펑, 립모터, BYD를 선정. 2027년 중국 승용차 도매 판매량은 2,920만대(YoY +4%), 해외 판매량은 1,200만대(YoY +22%)로 전망. 신에너지차 침투율은 2026년 61%에서 2027년 69%로 상승할 것으로 예상.\n▶\n바이트댄스(비상장): 12/29 신규 월드모델 SeedWorld를 공식 공개. 공간 구조, 물체의 이동 경로, 카메라 시점 및 환경 변화 등을 개별적으로 제어할 수 있으며 물리 법칙을 반영한 가상환경 구현을 지원. SeedWorld 기반 시뮬레이션 환경에서 강화학습을 진행한 VLA 모델은 실제 로봇의 작업 성공률도 개선. 일부 기업 고객을 대상으로 테스트 서비스를 개시했으며 향후 이용 대상을 확대할 계획.\n▶\n샤오펑(\n9868.HK\n): 12/30 샤오펑은 2026년 해외 판매량이 처음으로 10만대를 돌파하며 YoY 122% 증가했다고 발표. 해외 판매 평균가격은 4만유로 이상으로 유럽에서는 약 4.5만유로를 기록. 2027년 해외 판매량을 두 배 이상 확대하고 휴머노이드 IRON의 해외 매장 배치 및 로보택시 Yoyo-01의 글로벌 출시를 추진할 계획.\n▶\n문샷AI(비상장): 12/30 AI 어시스턴트 Kimi에 생명과학 연구 전용 툴킷을 출시. 약 20개의 전문 연구 도구와 PubMed, ChEMBL, UniProt 등 10개 이상의 바이오의약품 관련 데이터베이스를 연동. 기존 범용 AI 서비스에서 신약 개발 및 바이오 연구 등 산업별 전문 AI 서비스로 사업 영역을 확대.\n▶\n딥시크(비상장): 12/29 웹 기반 챗봇 및 API 서비스에서 총 3차례의 장애가 발생했으며 누적 장애 시간은 103분을 기록. DeepSeek V4 Pro 및 V4.1 Flash의 API 서비스도 영향을 받음. 구체적인 장애 발생 원인은 미확인.",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:40:56+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23395",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23395",
+      "text": "[Bloomberg] 미국이 쿠바 공습에 나선 배경 - What’s Behind the US Attack on Cuba (12/30)  » 트럼프 행정부가 지난 1년간 쿠바에 대한 경제제재와 사실상의 연료 공급 봉쇄를 이어온 가운데, 12월 28일 공습을 단행하면서 대쿠바 압박 정책이 새로운 국면에 진입  » 미국은 공격용 드론에 따른 안보 위협을 공습 명분으로 내세웠으나, 궁극적으로는 쿠바의 공산정권 교체와 서반구 내 중국·러시아·이란의 영향력 축소를…",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:35:26+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23394",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23394",
+      "text": "[Bloomberg] 미국이 쿠바 공습에 나선 배경\n- What’s Behind the US Attack on Cuba (12/30)\n» 트럼프 행정부가 지난 1년간 쿠바에 대한 경제제재와 사실상의 연료 공급 봉쇄를 이어온 가운데, 12월 28일 공습을 단행하면서 대쿠바 압박 정책이 새로운 국면에 진입\n» 미국은 공격용 드론에 따른 안보 위협을 공습 명분으로 내세웠으나, 궁극적으로는 쿠바의 공산정권 교체와 서반구 내 중국·러시아·이란의 영향력 축소를 추진하고 있다는 분석\n① 미국의 쿠바 공습 명분과 논란\n» 미국은 12월 28일 새벽 쿠바 수도 아바나의 해군 조선소를 공습. 트럼프 대통령은 미국을 위협할 수 있는 공중·해상 공격용 드론 생산시설을 파괴했다고 발표\n» 쿠바가 미국을 상대로 군사적 행동에 나설 경우 훨씬 강력한 공격을 가할 것이라고 경고. 양국 간 협상이 결렬될 경우에도 추가 공습 가능성을 열어둔 상황\n» 트럼프 대통령은 쿠바의 무기 조달 과정에 이란이 개입했을 가능성도 제기했으나 구체적인 증거는 제시하지 않음\n» 쿠바 정부는 군사시설이 공격받은 사실은 인정했으나 미국을 공격할 수 있는 군사적 역량을 확보했다는 주장은 부인. 오바마 행정부 시기에 복원됐던 미국과의 외교관계도 단절\n» 다수의 쿠바 전문가들 역시 해당 드론의 기술적 수준을 고려할 때 미국의 국가안보에 실질적인 위협이 됐을 가능성에 회의적인 입장\n② 트럼프 행정부의 궁극적인 목표는 쿠바 정권 교체\n» 트럼프 대통령과 마코 루비오 국무장관은 1959년부터 67년간 이어져 온 쿠바 공산정권의 교체를 추진하고 있다고 수차례 공개적으로 언급\n» 역대 미국 행정부도 쿠바의 체제 변화를 시도해 왔으나, 서반구 내 미국의 패권 강화를 강조해 온 트럼프 행정부의 압박 강도가 특히 높은 상황\n» 미국은 플로리다주와 인접한 쿠바를 중국·러시아·이란 등 적대국들의 전략적 거점으로 인식. 정권 교체를 통해 이들의 역내 영향력을 약화시키려는 목적도 존재\n» 쿠바계 미국인인 루비오 국무장관이 관련 정책을 주도하고 있다는 점도 주목할 부분. 플로리다 남부의 핵심 유권자층인 쿠바계 미국인들은 오랫동안 쿠바 공산정권의 붕괴를 지지\n» 쿠바 정권 교체에 성공할 경우 루비오 장관이 차기 공화당의 유력 대선주자로 부상하는 데에도 유리하게 작용할 가능성\n③ 경제제재와 에너지 봉쇄에서 군사적 개입으로 확대\n» 미국은 1962년 케네디 행정부 시절부터 쿠바에 대한 경제봉쇄 정책을 유지. 올해 1월 베네수엘라 마두로 대통령 체포와 2월 이란 공습 이후 쿠바를 다음 대상으로 지목하며 압박 수위를 높여온 상황\n» 연초 베네수엘라의 대쿠바 원유 수출을 차단한 데 이어 쿠바에 원유를 공급하는 제3국에도 보복관세를 부과하겠다고 경고\n» 미국이 쿠바 민간 부문에는 연료를 판매하고 있으나, 올해 쿠바 정부가 공급받은 원유는 러시아산 약 73만배럴이 유일\n» 5월에는 쿠바 공산정권의 자금조달 경로를 차단하기 위한 행정명령에 서명. 이후 정부 고위 관계자와 국영기업, 관광·에너지·광업 분야의 합작기업 등 120개 이상의 기업 및 개인을 제재 대상으로 지정\n» UN은 미국의 연료 공급 봉쇄로 쿠바 정부가 취약계층에 식량조차 제대로 공급하지 못하면서 인도주의적 위기에 직면하고 있다고 경고\n» 쿠바 정부가 일부 경제개혁과 수감자 석방에 나섰으나, 이른바 ‘최대 압박(Maximum Pressure)’ 전략에도 실질적인 체제 변화가 나타나지 않자 미국이 군사적 행동에 나선 것으로 분석\n④ 쿠바 정권 교체 과정에서 미국이 직면할 리스크\n» 군사작전 장기화 가능성\n- 쿠바는 경제위기로 군사력이 약화됐으나 여전히 약 5만명의 상비군과 100만명 이상의 민병대 보유\n- 게릴라전과 주요 시설 파괴 훈련을 받아온 민병대의 특성상 미군이 지상군을 투입할 경우 장기전에 돌입할 가능성\n» 정권 붕괴에 따른 사회적 혼란과 대규모 난민 발생\n- 쿠바의 군사력이 미군에 실질적인 위협이 될 가능성은 제한적이나, 60년 이상 유지된 정치체제가 갑작스럽게 붕괴할 경우 상당한 사회적 혼란이 발생할 수 있다는 평가\n- 1980년 마리엘 대탈출(Mariel Boatlift) 당시 불과 수개월 만에 12.5만명 이상의 쿠바인이 미국 플로리다로 유입\n- 쿠바와 플로리다 간 거리가 160km에도 미치지 않는 만큼 정권 붕괴 시 당시보다 더 큰 규모의 난민이 미국으로 유입될 가능성\n» 중국·러시아와의 지정학적 갈등 확대\n- 쿠바는 중국과 러시아가 서반구에서 오랜 기간 우호관계를 유지해 온 핵심 국가\n- 미국 주도의 정권 교체 과정에서 중국과 러시아가 어떠한 대응에 나설지 불확실하다는 점도 잠재적인 위험 요인\n🔹\n지정학적 리스크 관점의 포인트\n» 이번 쿠바 공습은 베네수엘라에 이어 서반구 내 미국의 패권을 강화하고 중국·러시아의 전략적 거점을 축소하려는 트럼프 행정부의 대외정책 연장선에서 해석 가능\n» 미국이 자국의 안보와 역내 영향력 강화를 위해 군사력까지 동원하면서 강대국 중심의 세력권 재편에 대한 논의도 확산될 전망\n» 특히 미국이 쿠바 공습의 명분으로 내세운 논리가 향후 중국의 대만에 대한 군사적 압박을 정당화하는 데 활용될 수 있다는 점에도 주목할 필요\nWhat’s Behind the US Attack on Cuba\nhttps://www.bloomberg.com/news/articles/2026-12-30/us-attack-on-cuba-what-s-behind-trump-s-decision",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:28:23+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23392",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23392",
+      "text": "» Brent, WTI 유가는 미국 재고 증가 이슈로 하락 후 일부 되돌림 진행",
+      "images": [
+        "https://cdn5.telesco.pe/file/m9hOCrGf5mwZTzUrFHyOo0vALZ2s89kdpezKeViEYlJlIGMHfdBt2pFkrSXUWnBClIvNzeSMl7OA7acQQJ7KLdwW3brrmHU8bujPwcX_vszvtEXj8U6eX11jsHH3Q2S0gmZ8yX6Wr0srnJZa94VHhPFVcSLEzvp2gyfBOIEDvEQqNqQZLnKt4z0fLfoeUg9AqQ_Wy4JrqOb4YnDfFdU1QbW7JEcxW5jHEBDGESELj7XR8r4oaMXx8xbzq9Gt8CrLKiRCQE898XAklNIyifvLhOn6MuL2LKltTJ095B1Yd7mYF9pIVOGBr17RU4-FkWWOQA3Ljvi2qMzcrpEgebwEDw.jpg",
+        "https://cdn5.telesco.pe/file/FhbwVNeIUirMcFqKjBR5pbde6sRGmK2cnbvEaT50R-ZQhfVUO47URl6JZliMCg_ML3LwOT_ZM5R4R5xBAIlPP7FfNSdGILEKBlgVBHfrXQ8LqKtS9lI3el-NcoocCP0x9KLJVQ1l8VuC1g5sW157kfAwypByvJlDi_QFwiicqhRcAfgBu1JPsavCVyJ3afGDvAUrBPAWgexf239brFqXVpt04Sx3dgmjXMFtzy4zqq1-6gSZ2E0uaztj-fPZbr5IOhQx-NWOlZiCl_LNb4t-b7plP1Dyp3D16zczk6hur8IFfpIa5IHs1hPOhsZ1nN9aFfPJRzcz7slHFxDqkYuDpQ.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:11:00+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23391",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23391",
+      "text": "美에 AI칩 자료 제출 거부 땐…삼성SDS·KT클라우드도 GPU 구매 막힐 수 있다\n삼성SDS와 KT클라우드 등 국내 데이터센터 사업자가 미국 정부의 인공지능(AI) 반도체 자료 제출 명령을 거부하면 신규 그래픽처리장치(GPU) 구매와 기존 서버 수리가 막힐 수 있는 것으로 나타났다. 미국이 명령 위반을 이유로 해당 기업의 수출 권한을 박탈하면 국내 총판이 이미 수입한 GPU를 사거나 국내 업체에 부품 교체를 맡기는 일까지 제한될 수 있다는 분석이 나온다.\n31일 미 의회의 ‘2026년 수출통제현대화법안’ 최종본과 미 상무부 수출관리규정(EAR)을 대조한 결과에 따르면 AI 칩의 위치와 사용처를 파악하기 위해 칩의 물리적 보안과 감독에 관여하는 기업에도 자료를 요구할 수 있도록 했다. 고객이 사들인 GPU를 맡아 관리하는 국내 데이터센터도 대상이 될 수 있다.\nhttps://n.news.naver.com/article/015/0005371726?sid=101",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:09:11+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23390",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23390",
+      "text": "12월 FOMC서 추가 금리인상 공감대…'빅스텝' 언급도 - 의사록 공개…\"거의 모든 참석자, 인플레 위험 크다 판단\" - \"소수, 물가 진전 없으면 25bp보다 큰 폭 인상 적절 언급\"  미국 연방준비제도(Fed·연준)가 이달 초 연방공개시장위원회(FOMC) 회의에서 연준 위원들은 인플레이션 억제를 위해 추가 금리 인상에 무게를 실은 것으로 나타났다.  소수(a couple of) 참석자는 50bp 인상이 타당하다고 봤다.  나아가 몇몇 참석자는 인플레이션을…",
+      "images": [
+        "https://cdn5.telesco.pe/file/tpxP112zkLrj4OHabimU6yPm9ZqiJcxuUSQyx-Jy4zAye4XDnPxtTZ_tF7Ym09YXQJf6oDbWbs3rt4lO5hWsfhg-a8IlaSqDi91NYMMNPixGQt64ITmveoRnozdUBjKwrEK3UsJx2MPb1All6uSYiEOtCYzRpqO5kTL1k2uyDquV41xlimg9WKzcfB1a5uteFwGiapTaYB-c54pZ3w-u8GmnwtGBwj7AhnJMFBec_s1ZJXK6NOcTTcn30S4Ja3_JAKPr3nQqb1ogI0WmazlAlOlMwTf345c2-XwcNGXpsFSD3krvqSc-pND4X8wQ4-QctMdlwHx4N6Vrb6nHn-g-oA.jpg"
+      ],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:08:11+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23389",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23389",
+      "text": "[머스크, 스페이스X의 앤트로픽 AI 무단 활용 보도 이후 테슬라와 앤트로픽의 장기 계약 공개]\n*테슬라·앤트로픽 장기 계약 체결\n- 일론 머스크는 테슬라(TSLA)가 지난주 앤트로픽(ANT)과 AI 모델 사용에 관한 장기 계약을 체결했다고 공개\n- 계약 규모와 구체적인 기간은 미공개\n- 앤트로픽과의 관계가 매우 긍정적이라고 강조\n*스페이스X의 AI 모델 증류 논란\n- 뉴욕타임스는 스페이스X(SPCX) 엔지니어들이 1년 이상 앤트로픽의 클로드를 활용해 자체 AI 모델 그록(Grok)을 학습시켰다고 보도\n- 경쟁사 AI 모델의 답변을 자체 모델 학습에 활용하는 증류(Distillation)는 앤트로픽의 이용약관 위반에 해당\n- 앤트로픽의 항의 이후 스페이스X와 테슬라 직원들의 클로드 접근이 일시적으로 중단됐으며, 그록 학습 담당 직원들은 영구적으로 접근 제한\n*머스크의 입장\n- 머스크는 접근 중단이 데이터 소유권 분쟁에 따른 자신의 결정이었으며, 수일 내 분쟁을 해결했다고 설명\n- 그록의 전체 학습 데이터가 약 130조 토큰에 달한다며 앤트로픽의 코딩 답변이 차지하는 비중은 미미하다고 주장\n- 다만 앤트로픽의 AI 모델을 그록 학습에 활용했다는 사실 자체를 명시적으로 부인하지는 않음\n*스페이스X와 앤트로픽의 상호 의존 관계\n- 스페이스X는 앤트로픽에 2029년까지 최대 1,205억 달러 규모의 컴퓨팅 인프라를 제공하는 계약을 보유\n- 앤트로픽은 IPO 투자설명서를 통해 계약한 컴퓨팅 인프라가 모두 공급되면 스페이스X에 매월 약 31억 달러를 지급할 것으로 예상\n- AI 모델 시장에서는 경쟁 관계이나 컴퓨팅 인프라와 AI 서비스에서는 협력 관계를 유지\n출처: Yahoo Finance\nhttps://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:04:25+00:00"
+    },
+    {
+      "id": "tg:globaletfi/23388",
+      "source": "telegram",
+      "author": "globaletfi",
+      "author_name": "[하나증권 ETF] 박승진",
+      "author_url": "https://t.me/globaletfi",
+      "url": "https://t.me/globaletfi/23388",
+      "text": "12월 FOMC서 추가 금리인상 공감대…'빅스텝' 언급도\n- 의사록 공개…\"거의 모든 참석자, 인플레 위험 크다 판단\"\n- \"소수, 물가 진전 없으면 25bp보다 큰 폭 인상 적절 언급\"\n미국 연방준비제도(Fed·연준)가 이달 초 연방공개시장위원회(FOMC) 회의에서 연준 위원들은 인플레이션 억제를 위해 추가 금리 인상에 무게를 실은 것으로 나타났다.\n소수(a couple of) 참석자는 50bp 인상이 타당하다고 봤다.\n나아가 몇몇 참석자는 인플레이션을 목표치로 되돌리기 위한 금리 인상이 \"노동시장 여건을 다소 완화하는\" 결과로 이어질 수 있다고 말했다.\n이는 적어도 일부 위원은 부수적인 경제적 피해를 감수하더라도 고금리를 고수할 태세를 보인 것이라는 해석이 나온다.\nhttps://n.news.naver.com/article/001/0016528990?sid=104",
+      "images": [],
+      "summary_ko": "",
+      "published_at": "2026-12-30T22:03:16+00:00"
     },
     {
       "id": "tg:bornlupin/21813",
@@ -115,18 +301,6 @@
       "images": [],
       "summary_ko": "",
       "published_at": "2026-12-30T14:25:47+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23380",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23380",
-      "text": "[Bloomberg] 중국, 미국의 반도체 수출규제에 단계적 보복 전망. 희토류 수출통제 조기 강화 가능성\n» 중국 정부 산하 연구기관 및 정책 자문위원들에 따르면, 중국은 미국의 대중 반도체 수출규제 법제화에 맞춰 제한적인 보복조치를 취한 후 미국의 실제 규제 집행 강도에 따라 대응 수위를 높여갈 전망\n» 트럼프 대통령이 법안을 막지 않겠다는 입장을 밝히면서 중국의 첨단 AI 반도체 및 반도체 제조장비 접근을 제한하는 내용이 2027년 1월 2일 법률로 성립될 예정\n» 다만 주요 규제가 단계적으로 시행되는 가운데 각종 유예 및 면제 조항도 포함되어 있어, 중국 역시 향후 수개월간 미국의 움직임을 지켜보며 대응 수위를 조절할 여력이 있는 상황\n🔹\n미국의 주요 반도체 규제별 시행 시점 및 예외 조항\n① AI Overwatch Act\n- 특정 첨단 AI 반도체의 수출 승인 최소 15일 전 의회 통보 의무화\n② MATCH Act\n- 주요 반도체 제조장비 수출규제 시행에 앞서 동맹국들과의 합의를 위한 150일의 협상 기간 부여\n- 국가안보를 사유로 90일간 추가 유예가 가능해 실제 규제 시행 시점이 2027년 하반기까지 늦춰질 가능성\n③ Chip Security Act\n- 반도체 위치 추적 시스템 도입 등 핵심 규제의 이행 기한을 법률 성립 이후 최대 1년까지 부여\n- 미국의 산업 경쟁력 및 국가안보 관련 요건 충족 시 적용 면제 가능\n» 트럼프 대통령은 그동안 해당 법안에 공개적으로 반대해 왔으며, 최근 2027년 7월까지 연장된 미중 무역 휴전을 유지해야 할 유인도 존재. 과거 TikTok 미국 사업 매각을 의무화한 법률의 집행을 1년간 지연시킨 전례도 주목\n» 원격지 데이터센터에서 임대한 첨단 AI 반도체에 대한 접근을 제한하는 조치 역시 실제 집행 과정에서 상당한 어려움이 따를 것이라는 평가\n» 다만 미국 의회는 규제 무력화를 방지하기 위해 동맹국과의 공조 현황 보고 및 일부 면제 조치에 대한 사전 통보 의무 등을 명문화. 법률 미집행 시 소송이나 의회의 예산 제한에 직면할 수 있다는 점에서 행정부의 재량에도 한계가 존재\n🔹\n중국의 예상 보복조치\n» 중국 외교부 자문위원인 우신보 푸단대 미국연구센터장은 1월에 법률이 확정될 경우 먼저 경고성 메시지를 보낸 후, 트럼프 행정부가 실제 규제 집행에 나서는 시점에 보다 실질적인 보복조치가 뒤따를 것으로 전망\n» 중국이 우선적으로 활용할 수 있는 선별적 보복 수단\n- 미국산 농산물 구매 규모 조정\n- 미국산 의약품에 대한 무역구제 조사 착수 및 제재 강화\n- 이트륨(Yttrium) 등 핵심광물 수출 제한\n- 기존 무역조사 결과를 바탕으로 한 제재 시행\n» 중국 상무부 산하 연구기관의 저우미 연구원은 희토류가 중국의 가장 강력한 협상 카드라고 단정하기 어려우며, 최후의 수단으로 남겨둘 필요도 없다고 언급\n» 보복 초기 단계부터 핵심광물 수출통제를 강화하고, 수개월 후 미국의 규제 집행 강도에 따라 보다 강력한 보복조치에 나설 수 있음을 시사\n» 중국 내에서는 TSMC의 첨단 반도체 생산에 사용되는 중국산 소재를 파악해 미국의 첨단 반도체 공급망을 직접 압박하자는 주장까지 제기. 다만 아직 민간 차원의 제안에 해당\n» 중국 역시 민항기 엔진과 부품, 유지보수 등을 미국 항공우주 기업들에 크게 의존하고 있어 보복 수위를 결정하는 과정에서 미국의 추가 제재에 따른 자국 산업의 피해를 고려해야 하는 상황\n🔹\n미국과 동맹국 간의 이해관계도 변수\n» ASML의 본사가 위치한 네덜란드는 MATCH Act가 불필요하고 부적절한 조치라고 비판. 일본 역시 해당 법안이 다른 국가들의 주권을 침해할 수 있다는 우려 표명\n» MATCH Act는 미국이 충분히 엄격하다고 인정하는 수준의 자체 수출통제 조치를 도입한 국가에 대해서는 미국의 규제 적용을 면제할 수 있도록 규정\n» 이에 따라 미국의 동맹국들은 향후 수개월간 미국의 요구를 부분적으로 수용하는 한편, 자국 기업들에 대한 예외 조항 확보에 주력할 전망\nChina Set to Start With Measured Retaliation Over US Chip Curbs\nhttps://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T14:24:23+00:00"
     },
     {
       "id": "tg:bornlupin/21812",
@@ -194,32 +368,6 @@
       ],
       "summary_ko": "",
       "published_at": "2026-12-30T09:06:50+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23379",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23379",
-      "text": "🔹\n2026년 미국 금융시장 휴장일 일정\n» 국내 시장은 마무리되었지만, 미국은 오늘밤(12/30)과 내일(12/31) 모두 정상적으로 진행됩니다. 채권시장만 31일에 조기 폐장(오후 2시) 예정입니다. 참고하시기 바랍니다.",
-      "images": [
-        "https://cdn5.telesco.pe/file/N7UPMxWahWFit3GyZ33-XAtXmV_W1zi3UOf0bqNmn1FyduaA6319L9sbgHh9EihfEi7QNnRDuRKnwdyTc8ofvC9Sd5VSxQZvJaA7COK4HONBdtkb1s6Y9LIMqnoo_LCtI3-GnctQr265Eq2xZOwLT9fMXnJdmsynAoNzYqRSdCMLVRD39Wr4JiCJ_O1XkV3Itq-E9U-OwggCf2lKQig1M5kNIBWEf8NkXjxGSZTJm4TYg31LR2dXy_bM_Gw9d2PV7a0NOZnFgodprjrIdgW4HA_xX5jOxbT28-YTneo3Lx0EmFmgDj4Zni2UbFKKpsNtWc03jxE5xsxQFVSBIzM3Ig.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-30T09:01:45+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23378",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23378",
-      "text": "🔹\nGoogle, Gemini 4 모델 코드 해킹 피해. 핵심 기술 유출 가능성에 대한 우려 확대\n» Google은 해커가 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen과 Gemini 4 Carbon 모델의 코드 사본을 탈취했다고 발표\n» 글로벌 주요 AI 개발사의 모델 코드가 탈취된 최초 사례 중 하나로, Google은 구체적인 유출 범위에 대해서는 공개를 거부\n» 보안업계에서는 인프라 및 모델 구동 관련 코드만 유출됐다면 피해가 제한적이겠지만, 모델 가중치(Model Weights)까지 유출됐을 경우 파장이 상당할 것으로 평가\n» 모델 가중치는 대규모 연산과 학습을 통해 확보한 핵심 지식재산으로, 유출 시 모델 복제 및 추가적인 사이버 공격에 악용될 가능성. 현재까지 가중치 유출 여부는 미확인\n» AI 개발사들의 학습 데이터와 미공개 모델을 겨냥한 사이버 공격이 증가하면서 AI 모델 자체에 대한 보안의 중요성 부각\nGoogle Says Hacker Stole Gemini AI Code, Alarming Security Experts\nhttps://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T08:59:44+00:00"
     },
     {
       "id": "tg:enc210406/4812",
@@ -327,30 +475,6 @@
       "published_at": "2026-12-30T04:29:21+00:00"
     },
     {
-      "id": "tg:HI_GS/8176",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8176",
-      "text": "[HD현대중공업 노사, 조선업계 첫 ‘산업전환 특별협약’ 체결…AI·로봇 도입 공동 대응]\n• HD현대중공업 노사, AI 및 로봇 등 신기술 도입에 따른 산업환경 변화 대응과 고용안정을 위한 국내 조선업계 최초 '산업전환 특별협약' 체결\n• 노사공동협의체 분기별 정례 운영 및 수시 협의체 가동을 통해 신기술 도입 목적과 범위 사전 공유 및 현장 의견 반영\n• AI·디지털 전환 직무교육 확대, 고위험 공정 중심 신기술 우선 도입, AI 기반 사내 교통안전 관리 체계 고도화 추진\n❗️\nAI·로봇 도입에 따른 노사 갈등 최소화 및 조선업 스마트 야드 전환 가속화 계기\n출처: [인더스트리뉴스]\nURL:\nhttps://www.industrynews.co.kr/news/articleView.html?idxno=92535\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n바람직!",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T04:26:20+00:00"
-    },
-    {
-      "id": "tg:HI_GS/8175",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8175",
-      "text": "[美 육군, 첫 M1E3 에이브럼스 시제 전차 인수]\n• 미 육군, 제너럴다이내믹스 랜드시스템스(GDLS)가 제작한 첫 M1E3 에이브럼스 시제 전차 인수 완료\n• 자동장전장치 도입으로 승무원 4명에서 3명으로 축소, 디젤 하이브리드 구동계 적용으로 연료 효율 40~50% 향상 및 목표 중량 60톤 달성\n• 2023년 M1A2 SEPv4 사업 중단 후 전환된 M1E3 개발 프로그램은 2027년 초 정식 시험 착수 예정\n❗️\n신형 M1E3 시제 전차 인수 및 하이브리드·경량화 설계를 통한 미 육군 차세대 주력전차 개발 가속화\n출처: [데일리방산]\nURL:\nhttps://www.dailydefense.co.kr/news/articleView.html?idxno=3695\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n어우야~ K3는 2029년이었던거 같은데. 이쁘게 잘 나와라~",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T03:58:14+00:00"
-    },
-    {
       "id": "tg:bornlupin/21805",
       "source": "telegram",
       "author": "bornlupin",
@@ -361,129 +485,6 @@
       "images": [],
       "summary_ko": "",
       "published_at": "2026-12-30T03:54:25+00:00"
-    },
-    {
-      "id": "tg:HI_GS/8174",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8174",
-      "text": "[방산 이스라엘 국방매체 \"韓·이집트 1.3조 규모 FA-50 도입 협상 최종단계\"]\n• 이집트, 한국항공우주산업(KAI)의 FA-50 경공격기 도입을 위한 1차 36대(약 10억 달러) 본계약 체결 최종 단계 진입\n• 총 100대 및 30억 달러 도입 목표의 일환으로 초도기 직도입 후 아랍산업화기구(AOI) 산하 시설에서 현지 조립 생산 추진\n• KAI는 이집트를 거점으로 중동 및 아프리카 지역의 FA-50 생산·정비(MRO) 허브 구축 추진\n❗️\n서방 규격 충족과 현지 공동 생산 조건으로 중동·아프리카 방산 시장 추가 수출 교두보 확보\n출처: [\ntheguru.co.kr\n]\nURL:\nhttps://www.theguru.co.kr/news/article.html?no=111684\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n빨리 쫌~",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T03:34:39+00:00"
-    },
-    {
-      "id": "tg:HI_GS/8173",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8173",
-      "text": "[한화에어로스페이스, 국산 공대지 유도탄 ‘천검’ 군 공급 시작]\n• 한화에어로스페이스, 충북 보은사업장에서 소형무장헬기(LAH)용 공대지 유도탄 ‘천검’ 양산 물량 출하식 개최\n• 2024년 1623억원, 2025년 2254억원 등 총 3877억원 규모의 양산 계약 물량을 2028년까지 군에 납품 예정\n• 상륙공격헬기 및 차기 상륙돌격장갑차, 타이곤 장갑차 등 지상장비로 탑재 플랫폼 다변화 추진\n❗️\n천검의 군 인도 개시와 플랫폼 확장을 통한 추가 사업 기회 확보\n출처: [직썰]\nURL:\nhttps://www.ziksir.com/news/articleView.html?idxno=158938\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n화나에어로 때문에 밀렸던 LAH 양산 11월 재개 → 천검도 나감 ㅎㅎ",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T03:33:16+00:00"
-    },
-    {
-      "id": "tg:HI_GS/8172",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8172",
-      "text": "[[단독] 주주 문턱 넘은 현대위아 '방산 매각'…노사 갈등에 지노위行]\n• 현대위아, 현대로템에 특수사업부 매각 추진 중인 가운데 주식매수청구액이 기준치 밑돌아 주주 관련 절차 마무리\n• 고용 불안과 근로조건 악화를 우려한 노조가 반발하며 지방노동위원회에 조정 신청 및 30일 2차 조정회의 개최 예정\n• 내년 3월 매각 완료를 앞두고 약 300명 대상 전적 동의 미확보 상태이며 숙련 인력 이탈 시 사업 차질 우려\n❗️\n방산 매각 과정의 노사 갈등과 전적 동의 여부가 향후 사업 연속성의 핵심 변수\n출처: [아주경제]\nURL:\nhttps://www.ajunews.com/view/20261229112935263\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n코멘트딱히없음",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T03:23:20+00:00"
-    },
-    {
-      "id": "tg:HI_GS/8171",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8171",
-      "text": "[130mm 유도로켓 단 신형고속정, 참수리 4척 동시 진수]\n• 해군과 방위사업청, 부산 영도 HJ중공업에서 국산 신형 고속정(PKMR) Batch-Ⅱ 5~8번함 참수리-236·237·238·239호정 통합진수식 거행\n• 130mm 유도로켓과 76mm 함포, 12.7mm 원격사격통제체계 탑재 및 전투체계 통합으로 기존 Batch-Ⅰ 대비 전투능력 및 전자전 대응능력 향상\n• 시운전 거쳐 2027년 7월~10월 해군 순차 인도 예정, 2027년 정부 예산 3724억 원 바탕으로 후속함 양산 사업 안정적 추진 계획\n❗️\n첨단 무장과 전투체계 고도화된 국산 신형 고속정 4척 동시 진수로 연안 방위력 강화 및 방산 수출 기반 확대\n출처: [데일리방산]\nURL:\nhttps://www.dailydefense.co.kr/news/articleView.html?idxno=3701\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\nHJ중공업이 오래도록 해오던.... 한때 STX가 들어왔었던 그 고속정 시장... 무난하군요",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T03:19:33+00:00"
-    },
-    {
-      "id": "tg:HI_GS/8170",
-      "source": "telegram",
-      "author": "HI_GS",
-      "author_name": "DAOL 조선/기계/방산 | 최광식",
-      "author_url": "https://t.me/HI_GS",
-      "url": "https://t.me/HI_GS/8170",
-      "text": "[한화시스템, 1천491억원 규모 전차 포수조준경 양산 계약]\n• 한화시스템, 방위사업청과 1천491억원 규모 K1E2 전차 포수조준경 양산 계약 체결\n• 계약 금액은 지난해 연결 기준 매출액의 4.07% 규모이며, 계약 기간은 2029년 말까지\n• K1E1 전차 개량형인 K1E2 전차에 탑재되어 야간 관측 및 기동 중 표적 조준 성능 향상\n❗️\n방산 부문 안정적 매출 확보 및 지상 장비 전장 성능 고도화 기여\n출처: [연합뉴스]\nURL:\nhttps://www.yna.co.kr/view/AKR20261230070100003?section=industry/heavy-chemistry\n─────────────────────\n📈\n텔레그램 공개 채널\nhttps://t.me/HI_GS\n🎴\n굳~2",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T03:18:35+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21804",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21804",
-      "text": "오라클, OpenAI 자체 AI 칩 구매 위해 브로드컴에서 최대 160억 달러 차입- The Information\n1. 브로드컴, 오라클에 최대 160억 달러 대출\n오라클은 OpenAI가 자체 설계한 데이터센터용 AI 칩을 구매하기 위해 약 160억 달러의 자금 조달을 마련.\nOpenAI 자체 설계 AI 칩과 관련된 최초의 금융 지원 거래.\n자금을 제공하는 기업은 OpenAI와 함께 자체 AI 칩 ‘Jalapeño(할라피뇨)’를 개발한 브로드컴.\n양사가 각각 제출한 공시에 따르면 실제 대출 한도는 최대 157억 달러이며, 수년에 걸쳐 분할 지급될 예정.\n오라클의 전체 칩 구매 규모는 대출 금액을 넘어설 가능성이 있음.\n2. OpenAI, 엔비디아 의존도 축소 본격화\nJalapeño의 개발 목적은 OpenAI의 막대한 컴퓨팅 비용 중 가장 큰 비중을 차지하는 엔비디아 GPU 의존도를 낮추는 것.\nOpenAI와 브로드컴은 지난 6월 Jalapeño를 공개.\n양사는 향후 Jalapeño 및 차세대 자체 설계 칩을\n총 10GW 규모까지 배치하는 계획\n을 발표.\n엔비디아 GPU와 달리 OpenAI 자체 칩은 AI 모델 학습보다\n추론(Inference)에 특화된 칩\n으로 설계.\nOpenAI는 이르면 내년 봄 IPO를 준비하고 있으며, 지속적으로 증가하는 컴퓨팅 비용이 투자자들의 우려 요인으로 부상.\n3. 자체 AI 칩 프로젝트 비용 최대 1,800억 달러\nThe Information의 기존 보도에 따르면 OpenAI의 자체 칩 프로젝트에는 최대 1,800억 달러가 소요될 전망.\n그동안 시장에서는 OpenAI가 해당 프로젝트에 필요한 자금을 어떻게 조달할지 우려해 왔음.\n엔비디아의 GPU 매출총이익률이 70%를 넘는 만큼, 자체 칩 개발에 성공하면 더 저렴한 컴퓨팅 비용으로 손실을 줄일 수 있음.\n이번 금융 구조에서는 오라클이 칩을 직접 소유하고 OpenAI가 이를 임차하는 방식이 가능.\n4. OpenAI 자체 칩의 데이터센터 배치 계획\n오라클은 OpenAI가 사용할 데이터센터 건설에 수천억 달러를 투자하기로 약속.\n양사의 스타게이트 프로젝트는 텍사스, 미시간, 위스콘신, 뉴멕시코에서 데이터센터를 건설 중.\n텍사스 애빌린 데이터센터는 이미 가동을 시작.\n이번 브로드컴 대출로 구매하는 Jalapeño 칩의 구체적인 배치 장소는 아직 불분명하지만 오라클 시설 중 한 곳에 설치될 예정.\nOpenAI는 자체 칩의 배치 지역을 다변화할 계획.\n특히 OpenAI는 SB Energy가 텍사스에서 개발 중인 데이터센터에 약 300MW 규모의 Jalapeño 칩을 배치하는 방안을 협의하고 있음.",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T02:56:56+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21803",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21803",
-      "text": "중국, 미국에 반격할 새로운 카드 2개 보유…희토류보다 강력한 수단도 있다\n-\n원료의약품과 전력 변압기\n중국 정부 고문을 지낸 미중 관계 전문가는 중국이\n미국과의 경쟁에서 희토류 외에도 아직 사용하지 않은 여러 대응 수단을 보유하고 있다고 밝혔습니다. 대표적으로 원료의약품과 전력 변압기\n를 꼽았습니다.\n1. 희토류보다 강력한 카드, 원료의약품(API)\n미국은 기술적으로 중국에 의존하지 않는 희토류 공급망을 구축할 수 있다는 사실을 입증했습니다.\n아직 비용이 지나치게 높지만, 장기적으로 중국의 희토류 카드 위력은 약해질 가능성이 있습니다.\n반면 원료의약품은 미국이 중국을 우회하기 어려운 대표적인 분야입니다.\n해당 전문가는 원료의약품이 희토류보다 훨씬 강력한 보복 수단이라고 평가했습니다.\n다만 글로벌 제약 공급망 전체가 중국에 의존하고 있어 실제 수출 제한에 나설 경우 파급력이 지나치게 클 수 있다고 경고했습니다.\n트럼프 대통령도 27일 미국 의회를 만장일치로 통과한 ‘수출통제 현대화법’에 서명하지 않고 자동 발효되도록 하겠다고 밝히면서 중국의 보복 가능성을 시사했습니다.\n“우리의 처방의약품 제조업체들이 피해를 입게 될 것이다.”\n2. AI 인프라의 핵심 병목, 전력 변압기\n중국이 활용할 수 있는 또 다른 보복 수단은\n전력 변압기\n입니다.\nAI 열풍으로 글로벌 데이터센터 수요가 폭증하면서 변압기는 데이터센터 전력 인프라에 없어서는 안 될 핵심 장비가 됐습니다.\n중국의 글로벌 변압기 시장 지배력은 다음과 같습니다.\n글로벌 변압기 생산능력의 약 60% 차지\n세계 최대 변압기 생산국\n전력망 및 대규모 산업 프로젝트에 필요한 대용량 유입식 변압기 수출 경쟁력 보유\n2025년 기준 10MVA 초과 대용량 유입식 변압기 글로벌 수출액의 약 31% 차지\n카네기국제평화재단이 이달 초 발표한 연구에 따르면 미국은 이미 변압기 공급 부족 문제에 직면해 있습니다.\n중국이 변압기 수출을 제한할 경우 미국의 AI 데이터센터 건설과 전력망 확충에도 상당한 차질이 발생할 가능성이 있습니다.\n3. 미국 국채 매각 가능성은 낮아\n해당 전문가는 중국의 미국 국채 매각이 보복 수단으로 활용될 가능성은 낮다고 평가했습니다.\n“미국 국채가 쓸 수 있는 카드였다면 이미 사용했을 것이다.”\n금융은 미국이 매우 강하고 중국은 상대적으로 취약한 분야\n미국의 금융 경쟁력 우위는 오히려 확대되는 중\n중국은 자국이 경쟁 우위를 확보한 산업과 공급망에서 보복 수단을 찾을 가능성이 높음\n4. 중국은 이미 무역전쟁 대응 전략을 준비\n중국 정부는 트럼프 대통령의 백악관 복귀 당시부터 무역전쟁에 대비해 구체적인 전략을 마련했습니다.\n미국의 관세 인상에 어떻게 맞대응할 것인지\n어느 시점에서 추가 관세 대응을 중단할 것인지\n미국의 기술 수출 규제에 희토류를 어떻게 활용할 것인지\n이러한 전략이 미국을 다시 협상 테이블로 끌어내는 데 도움이 됐다고 평가했습니다.\n미중 양국은 2025년 10월 무역전쟁 휴전 협정을 체결했으며, 현재 2027년 7월까지 연장된 상태입니다.\n5. 중국 전문가의 핵심 발언\n“희토류 문제를 통해 매우 명확하게 확인할 수 있었다. 공급망과 산업망 측면에서 미국의 취약성은 실제로 매우 크다. 미국이 절대로 2년 안에 해결할 수 있는 문제가 아니다.”\n대만 연합보·홍콩 사우스차이나모닝포스트(SCMP)\nhttps://money.udn.com/money/story/5599/9969992",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T02:21:08+00:00"
-    },
-    {
-      "id": "tg:bornlupin/21802",
-      "source": "telegram",
-      "author": "bornlupin",
-      "author_name": "루팡",
-      "author_url": "https://t.me/bornlupin",
-      "url": "https://t.me/bornlupin/21802",
-      "text": "독일 금융기관, 크리스마스 연휴 대규모 해킹 피해…유럽중앙은행 사이버 보안 사고 신고 2배 증가\n대만 중앙통신사(CNA)·독일 한델스블라트\n독일의 여러 금융기관이 크리스마스 전후로 사이버 공격을 받으면서 일부 고객의 카드 결제가 중단됐으며, 연휴가 끝난 이후에도 일부 금융 서비스가 정상화되지 않고 있다.\n유럽중앙은행(ECB)은 AI 기술의 발전이 해킹 공격 증가의 주요 원인 중 하나라고 지적했다.\n1. 독일 주요 금융기관 피해 상황\n① 슈파르다 은행(Sparda-Bank Baden-Württemberg)\n카드 결제를 처리하는 외부 IT 서비스 업체가 AI를 활용한 사이버 공격을 받음.\n12월 22일 비상 대응 계획을 가동하고 피해 시스템을 차단.\n일부 체크카드의 오프라인 및 온라인 결제 중단.\n23일 결제 기능은 복구됐지만 온라인 쇼핑 결제 한도 제한은 유지.\n② 페이센터(PayCenter)\n독일 남부 전자결제 서비스 기업.\n외부 IT 서비스 공급업체가 해킹 피해를 입음.\n고객 자금과 개인정보 보호를 위해 일부 시스템을 긴급 폐쇄.\n③ 한자은행(Hanseatic Bank)\n12월 21일부터 인터넷뱅킹, 모바일 앱, 온라인 금융상품 신청 서비스 중단.\n일주일 이상 서비스 중단 지속.\n디지털 서비스의 보안과 복원력을 강화하기 위한 기술 업데이트 진행 중이라고 설명.\n일부 금융기관에서는 고객 개인정보 탈취 피해도 발생했다.\n2. 유럽중앙은행, 사이버 보안 사고 100% 증가\nECB 은행감독위원 안넬리 투오미넨(Anneli Tuominen)은 독일 한델스블라트와의 인터뷰에서 해킹 공격 증가의 배경으로 AI 기술 발전을 지목했다.\n최근 공격에서 우려되는 점은 사이버 공격 기술과 인공지능, 암호화 자산이라는 세 가지 요소가 결합하고 있다는 것이다.\nECB에 신고된 은행 사이버 보안 사고\n2025년 45건\n2026년 90건\n전년 대비 100% 증가\n3. 제3자 공급업체를 통한 사이버 공격 확산\n해커들이 은행의 외부 위탁 서비스 공급업체를 표적으로 삼는 공격 방식이 보편화되고 있다.\nECB에 따르면 은행이 신고한 전체 운영 장애 사건의 약 40%가 제3자 서비스 공급업체에서 발생했다.\n4. 연말연시 사이버 공격 증가 경고\n독일 연방정보보안청(BSI)과 EU 사이버보안 대응팀(CERT-EU)은 크리스마스 이전부터 연말연시 사이버 공격 증가 가능성을 경고했다.\n크리스마스부터 새해까지 기업 IT 부서의 당직 인력이 감소하면서 사이버 공격에 대한 대응 능력이 약화되기 때문이다.\nhttps://www.ctee.com.tw/news/20261230700467-430701",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-30T01:42:02+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23376",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23376",
-      "text": "[하나 Global ETF Daily (12/30)]\n▶️\n하나 Global ETF 박승진(T.3771-7761)\n▶️\nRA 신민건(T.3771-3269)\n▶️\n텔레그램:\nhttps://t.me/globaletfi\n🔹\n주요 ETF Daily 수익률\n(2026.12.29 종가 기준)\n» 주요 시장 ETF\nSPY -0.31%\nQQQ -0.58%\nDIA -0.06%\nIWM -0.24%\n» 주요 국채 ETF\nSHY -0.01%\nIEF -0.23%\nTLT -0.28%\n» 주요 섹터/테마 ETF\n사이버보안(CIBR) 1.35%\n에너지(XLE) 1.30%\n클라우드(SKYY) 0.36%\n🔹\nETF News\n[Morningstar] 채권 ETF MINT, BND, AGG ETF: 2026년 소득 투자자용 채권 ETF 유형별 Morningstar 선호 종목 정리\n-\nhttps://buly.kr/1cCXV7L\n- 소득 투자자용 채권 ETF를 위험도 순으로 점검. 안전한 구간은 만기 0~1년의 초단기채, 0~5년의 단기채, 국채와 정부 기관채만 담는 단기 국채이며, 만기가 짧을수록 금리 민감도가 낮고 초단기채 수익률은 연방기금금리 목표에 근접\n- 초단기채 펀드에는 3월 기록적인 240억 달러가 유입된 뒤 한 달 뒤 반전. MMF는 SEC 규칙 2a-7에 따라 가장 안전한 채권만 보유하며 주가가 1달러로 고정되나, ETF는 가격이 장중 미세하게 변동. CD는 수익률이 소폭 높지만 중도 인출 시 페널티가 따르며, ETF는 유동성이 높고 결제가 1일 소요\n- 단기 구간 선호 ETF는 액티브 FLTB, JPLD, 패시브 IGSB로 모두 Gold 등급이며, IGSB는 회사채 중심이라 신용 위험이 다소 큼. 초단기는 액티브 MINT(Gold)와 패시브 SGOV, VBIL이 대표적이며 예금 대용 수요가 큼. 단기 국채는 VGSH, SCHO가 Gold이고 보수는 모두 3bp\n- 코어, 코어플러스 채권 ETF는 포트폴리오의 완충 역할로, 이제는 의미 있는 수익률 확보가 가능. 9월 16일 녹음 시점 단기 수익률은 약 4%, 10년물은 전일 5%로 우상향 곡선이 형성. 주식 위험을 줄이는 재조정 수요도 유입 요인으로 기대\n- 수익률 추종은 경계 대상. 금리 예측에 맞춘 매매는 위험하다는 판단. 개인이 회사채, MBS를 직접 매매하기도 어려워 ETF에 위임하는 편이 낫다는 입장\n- 코어 채권은 Bloomberg 종합지수 추종 BND, AGG(보수 각 3bp)와 액티브 FIGB(36bp, 보수 차감 후 초과 성과), VCRB(10bp)가 Gold. 코어플러스는 Bloomberg 유니버설지수 추종 IUSB(6bp), BNDP(5bp)와 액티브 FBND(36bp), JCPB(37bp), BOND(45bp)가 대표적이며 하이일드 비중이 더 높음\n- 멀티섹터는 하이일드, 투자적격 회사채, ABS, MBS, 국채를 혼합한 액티브 중심 범주로, 코어 대비 높은 수익률이 장점. HFSI(49bp)가 Gold, VGMS(30bp)는 Silver이며 JPIE(39bp)도 선호 종목. 하이일드는 지수형 BBHY(7bp), USHY(8bp)가 Bronze, 액티브 FLHY(40bp)가 Gold\n- 두 범주 모두 듀레이션이 낮아 금리 민감도는 작지만 신용 위험이 부각. 스프레드가 역사적으로 낮은 수준이어서 확대 시 가격 하락 위험. 하이일드 액티브 ETF는 2027년 추가 평가가 예고\n[Motley Fool] 미국 중형 가치주 ETF VOE ETF: 2026년 17.5% 상승, 낮은 보수와 중형 가치 모멘텀으로 2027년 보유 후보 제시\n-\nhttps://buly.kr/HHfynkS\n- Vanguard Morningstar Mid-Cap Value ETF(VOE)는 2026년 17.5% 상승해 S&P 500, S&P MidCap 400, S&P 500 Value 지수를 앞서는 중. 연말을 앞두고 S&P 500이 중형주와 가치주 모두에 뒤처진 상황이며, 이 같은 강세가 2027년에도 이어질 수 있다는 점이 핵심\n- VOE는 8월 설정 20주년을 맞은 운용자산 242억 달러의 ETF로 166개 종목 편입. 편입 종목의 시가총액 중앙값은 498억 달러로 중형주 중 상단에 위치하며, 대형주를 일부 포함하나 약 90%는 엄격한 기준의 중형주에 해당. 미국 상장 ETF가 11월 말 기준 5,658개인 가운데 상대적으로 덜 알려진 상품\n- 2027년 순풍으로는 먼저 중형주와 가치주의 최근 모멘텀. S&P 500의 고평가 우려가 투자자를 가치주로 이끌 수 있으며, AI 관련 거래가 추가로 약화될 경우 가치주가 대안이 될 수 있다는 평가. 일부 전문가가 AI 주식 부진 시 가치주를 피난처로 꼽는 점도 근거\n- 중소형주 내에서도 우량주 선호가 나타나고 있고 이 흐름이 지속될 전망. VOE 편입 종목은 다수가 흑자이며 상당수가 이익이 증가 중이어서 수혜 가능. 미국 경제가 견조하거나 개선되면 내수 비중이 큰 중형주가 유리하며, VOE는 산업재와 에너지 비중이 28.8%로 경기민감 성향\n- 가치 투자는 단기 매매가 아닌 장기 보유라는 점에서 VOE를 2027년 이후까지 보유할 만하다는 입장. 중형주는 소형주보다 변동성이 완만한 경향이 있고, 장기 보유 기간에서는 시가총액 구간 중 성과가 가장 좋다는 설명\n- 보수는 연 0.05%(1만 달러당 5달러)로 낮고, 지난 10년간 평균 중형 가치 펀드를 웃돌았으며 최근 3년간 격차가 확대. 배당수익률은 1.96%이고 상위 종목은 MPC 1.69%, PSX 1.59%, VLO 1.58% 순\n- 결론적으로 중형 가치주 ETF를 장기 보유 자산으로 제시. 낮은 보수, 가치와 중형주의 모멘텀, 경기 개선 시 수혜, 고평가 우려 시 대안이라는 점이 근거",
-      "images": [
-        "https://cdn5.telesco.pe/file/Hvt9ZYRZdFWrt2-5JVXdDJL_LwhyyrQjuk3iOdb8igMcNfmOtXGkkF2B9YPhWcFf1KOeqizFK9M2fA_zQzIlD5gnEB0g1vGNe2x2CDT9r5ffpqCQn2027mvGEDqif_bF9LaMz5t9nY45kWKiOf561reSQzq8TP5jX4pQLPvLmgFsMt3E4oWoi7cQ93nLqdBMFYXjlvVe-G9PqfS7Q8zroky3Evtch3INhP4rhUMitXomQjM13O_UBglGDMK02w60iJYB-gSo55g56fkVHb2Jz9cQBIFh5SvEdilLmoWZb2WcoAnvH4aHP8boGlmOWxRtnz9-DJGoWXFSybYwIlCOqA.jpg",
-        "https://cdn5.telesco.pe/file/qAcVCDLoLz1I0hyow7zdzTr7TPczalcAavLmkRHe911hj-sMWUlbojjliz80SRlq4ETHQyjcMeqG5dhAYaMgy1JFa8QckYY7cIiEYEnFvTScyVlsLwB9M8DrSyGGwQUtQe7MTW7OkDiV90pZlrdLEDflCdVRK_JpqZ98cpSU7lEBq7T9iuAsR5D_4atP6ufBEBZbrqurYKXpTroesR-lD4Cb_F3QsU0gqbvFUReGtdQJcnwxXPvQeCo8EWB0HxKFsl0NxfMvozTweVSPRAVqZfy6-JgM_i8-WdTU15rFBIHPQWoIIKpv5Pz1tTkv05J50bAA-wPCoOPA_pXjQZ_odQ.jpg"
-      ],
-      "summary_ko": "",
-      "published_at": "2026-12-29T23:17:43+00:00"
-    },
-    {
-      "id": "tg:globaletfi/23375",
-      "source": "telegram",
-      "author": "globaletfi",
-      "author_name": "[하나증권 ETF] 박승진",
-      "author_url": "https://t.me/globaletfi",
-      "url": "https://t.me/globaletfi/23375",
-      "text": "[하나 글로벌 기업분석 데일리 뉴스]\n12/30 하나증권 김재임/송종원\nGoogle의 Gemini 모델 코드 도난 공개\n-Google은 별도 클라우드 시험 환경에서 Gemini 4 Hydrogen과 Gemini 4 Carbon 일부 버전의 코드 사본이 탈취됐다고 공시함\n-침입은 12월 24~25일 발생했으며 보안팀이 외부 접근을 차단함\n-회사는 모델 변조나 고객·이용자·학습 데이터에 대한 무단 접근의 징후를 확인하지 못했다고 밝힘\nhttps://is.gd/a8vqB5\n미국 하원의 주요 AI 기업 CEO 청문회 확정\n-하원 에너지상무위원회가 AI 안전을 주제로 내년 2월 9일 청문회를 열기로 함\n-Alphabet의 Sundar Pichai, Meta의 Mark Zuckerberg, SpaceX의 Elon Musk가 출석에 동의함\n-오픈AI의 Sam Altman과 Anthropic의 Dario Amodei도 출석할 예정임\nhttps://is.gd/3l18rO\nSpaceX의 달 통신망 Lunarlink 승인 신청\n-SpaceX가 달 통신용 위성망을 구축하기 위해 미국 당국에 허가를 신청함\n-계획은 위성 605대를 활용해 달과 지구 간 통신을 중계하는 내용을 담음\n-달 표면과 주변에서 진행되는 임무에 통신 서비스를 제공할 계획임\nhttps://is.gd/T55QQw\nAnthropic의 Claude Desktop 기기 정보 수집 종료\n-계정 악용을 막기 위해 진행한 시험이 12월 15~27일 대상 요금제 계정의 10% 미만에 적용됐음\n-시험 기능은 기기 사양, 보안 소프트웨어, 이용 활동 관련 정보를 수집했으며 회사는 채팅과 문서를 읽지 않았다고 밝힘\n-Anthropic은 앱에서 관련 코드를 제거했고 수집한 데이터를 삭제 중임\nhttps://is.gd/piiXAp\nShopify의 AI 쇼핑 기대 속 주가 최고치\n-12월 29일 Shopify 주가가 사상 최고치를 기록함\n-앞서 공개한 블랙프라이데이와 사이버먼데이 기간 입점업체 매출은 181억 달러로 전년 대비 24% 증가했음\n-같은 행사 기간 AI 경로로 유입된 주문은 전년의 6.6배였음\nhttps://is.gd/aulisq\nSony의 PlayStation 개인정보 AI 학습 방침 통지\n-Sony가 이용자 개인정보를 AI 모델 개발과 학습에 활용할 수 있다는 방침을 이용자에게 통지함\n-해당 조항은 9월 29일부터 효력이 있었으며 이용자 통지는 12월 말에 이뤄짐\n-이용자가 자신의 개인정보를 AI 학습에서 제외할 수 있는 명확한 절차는 안내되지 않았음\nhttps://is.gd/HOiUG7\n이탈리아의 EU 지원 AI 데이터센터 유치 철회\n-이탈리아가 대형 AI 데이터센터 건립을 위한 EU 자금 신청 계획을 접음\n-투자를 정당화할 만큼 충분한 수요가 있는지에 대한 우려가 철회 배경으로 제기됨\n-Telecom Italia와 주요 주주 Poste Italiane가 이탈리아 측 신청을 주도할 예정이었음\nhttps://is.gd/3mKSHU\nIonQ의 S&P MidCap 400 편입 확정\n-지수 편입은 내년 1월 4일 미국 증시 개장 전에 적용될 예정임\n-IonQ는 인수합병을 앞둔 Equitable Holdings의 자리를 채움\n-편입 소식이 전해진 뒤 IonQ 주가가 상승함\nhttps://is.gd/sSrDLd\nXPeng의 휴머노이드 수익 목표와 양산 계획\n-허샤오펑 CEO는 3~4년 안에 휴머노이드 사업 이익이 자동차 사업을 넘어설 수 있다고 전망함\n-XPeng은 휴머노이드 IRON을 내년 1월부터 양산할 계획임\n-CEO는 길 찾기, 장애물 회피, AI 연산 등 자동차 기술의 약 75%를 휴머노이드에 활용할 수 있다고 설명함\nhttps://is.gd/gtGmez\nTruth Social 유료 속보 서비스에 대한 연방법원 판단\n-미국 연방법원은 트럼프 대통령의 게시물을 유료 구독자에게 먼저 제공하는 방식에 위헌 소지가 있다고 판단함\n-재판부는 정부 정보에 대한 우선 접근권이 평등 보호 원칙을 위반할 가능성을 지적함\n-서비스 중단을 명령하는 예비금지명령에 대해서는 추가 심리 후 결정하기로 함\nhttps://is.gd/cIWycl\nRobbyant의 휴머노이드 사업 투자 유치\n-Ant Group 산하 로봇 기업 Robbyant가 약 60억 위안을 조달함\n-신규 자금은 휴머노이드 로봇 사업을 확대하는 데 쓰일 예정임\n-로봇에 적용할 자체 기반 모델 개발에도 자금을 투입할 계획임\nhttps://is.gd/qVv8bI\nSingapore Pools의 고객 정보 유출\n-싱가포르 복권·스포츠 베팅 운영사 Singapore Pools가 약 50만 명에게 영향을 준 침해 사고를 공개함\n-외부에서 접근한 정보에는 고객 이름, 신분증 번호, 거주지 주소가 포함됨\n-회사는 계정 비밀번호나 잔액이 유출되거나 무단 베팅·금융 거래가 이뤄졌다는 증거를 발견하지 못했다고 밝힘\nhttps://is.gd/HCyoTC\nEndowus의 고객 개인정보 무단 열람 통지\n-싱가포르 투자 플랫폼 Endowus가 12월 24일 발생한 침해로 고객 개인정보 일부가 열람됐다고 고객에게 통지함\n-외부 보안업체에 부여된 접근 권한을 통해 내부 문서 저장소의 파일이 내려받아졌음\n-회사는 고객용 앱이나 웹사이트, 계좌 자산에 대한 무단 접근 징후가 없었다고 밝힘\nhttps://is.gd/pNmRyp\n홍콩 은행 결제 장애에 따른 기록적 유동성 공급\n-현지 은행의 결제 지연으로 은행 간 자금 흐름에 차질이 발생함\n-홍콩금융관리국은 하루짜리 대출 창구를 통해 353억 홍콩달러를 공급함\n-해당 창구를 통한 대출액은 1998년 집계 시작 이후 최대 규모임\nhttps://is.gd/UA8vu5",
-      "images": [],
-      "summary_ko": "",
-      "published_at": "2026-12-29T22:29:01+00:00"
     },
     {
       "id": "tg:enc210406/4811",
