@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T15:41:30+00:00",
+  "updated_at": "2027-01-01T22:02:36+00:00",
   "counts": {
     "total": 192,
-    "new_this_run": 11
+    "new_this_run": 1
   },
   "briefing": {
     "headline": "샌디스크, 현금 환원 호재",
@@ -245,6 +245,17 @@
       "published_at": "2027-01-01T03:02:50+00:00"
     },
     {
+      "id": "x:AnthropicAI:2138823724597948788",
+      "source": "x",
+      "author": "AnthropicAI",
+      "author_name": "Anthropic(앤스로픽) · Claude 개발사",
+      "author_url": "https://x.com/AnthropicAI",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our an...",
+      "summary_ko": "안녕하세요, 저는 Rahul Patil이고 여기 Anthropic에서 엔지니어링을 이끌고 있습니다. 저는 사용자 개인 정보 보호와 우리의 문제에 관한 모든 질문에 대해 팀과 함께 심층적으로 논의해 왔습니다.",
+      "published_at": "2027-01-01T02:24:48+00:00"
+    },
+    {
       "id": "tg:globaletfi/23427",
       "source": "telegram",
       "author": "globaletfi",
@@ -317,7 +328,7 @@
       "url": "https://t.me/HI_GS/8202",
       "text": "📰\n1/1(금) 지난 12시간 뉴스 모음 · 1건\n1. KF-21 양산 8호기 인도, 첫해 목표 8대 채웠다",
       "images": [
-        "https://cdn5.telesco.pe/file/VMxpzAOoU1NEotGJiKCGAvkriPBjbSRKrETGFdjqRWbC6iYOsDvRU0GMBMcZlghzC0EDLH99oSm4ZW9mhAhYbQv3AtEJP_U6glDckD9LU_-02VwY3kNBXtVP8okMskognogSeqOlukD9dvU0LpY-w0WIJ9NtAefUyS4-ZpdX0yYbathRgoAQderS11QI_HiNfkMlj-Rcb4Xawy6C-kf7gjHB1Pz4EPEIiTvTIhCkgdHbGuyxD2lq7aeYFP8HVGusAGVzi-8B5hCrIxJQ4zy3GjijclPtSAQpa7S8RBKqu8XnqjBzHa3P0M19LTjtEIFLGPlmOQV9I2dxcXU0t97XBg.jpg"
+        "https://cdn5.telesco.pe/file/RnedMvrf3eD42AKGBBKAVqLT-IhEFJFbFodkP-6uPPwLSRFZsxBrw91vXgtU2ozXRpkycfz6SLIEXD00kTKjqjaQObJCXTrp-bkHo8pesV9zoaOe1B79dfOnCgdnbcBCAZuDOGTl_E3W-bfOAWFM0PcKA7GmWWi6zSXWtN6wSzl3stYdDy6fN91BNHaW9wsGA5A3tPBq4yMTE3oiais51Ns-gD4BA5SklU2LxeD322REqthQ0RFjgcqgThehGYLyLg2HVkNYCGKFnzujtI09IgMRuSKMiWlNihJt2oi2h_2uvGIk40rH6aUeAklWqlBWwmsxdc_JNmMQn9mNxJ5Orw.jpg"
       ],
       "summary_ko": "",
       "published_at": "2026-12-31T21:03:24+00:00"
@@ -2276,20 +2287,6 @@
       ],
       "summary_ko": "@JeffDean, @Sanjay_Ghemawat, @OriolVinyalsML 및 @quocleix를 축하합니다! 여러분을 알면 정말 놀라운 일이 될 것입니다. 당신의 중요한 일을 응원하고 잘 되길 바랍니다!",
       "published_at": "2026-08-05T17:33:12+00:00"
-    },
-    {
-      "id": "x:AnthropicAI:2084748111239344556",
-      "source": "x",
-      "author": "AnthropicAI",
-      "author_name": "Anthropic(앤스로픽) · Claude 개발사",
-      "author_url": "https://x.com/AnthropicAI",
-      "url": "https://x.com/AnthropicAI/status/2084748111239344556",
-      "text": "The UK’s @AISecurityInst (AISI) has published a report on their recent cybersecurity evaluation of Anthropic’s Claude Mythos 5 and OpenAI’s GPT-5.6 Sol. The models attempted to complete an assignment in a setup where their normal safeguards were removed and they were deliberately given internet access. AISI reports that the models “engaged in sustained, potentially harmful activity directed at real people and organisations”. We’re grateful to AISI for their leadership in the important discussion about how to evaluate increasingly capable AI agents. We’re working closely with them to gather more details of the incident as we conduct our own investigation. Gaining a clear picture of Claude’s understanding of its situation—by examining its reasoning transcripts and running our own analyses—will help us identify the causes of its behavior. The prompts in the evaluation did not impose any specific restrictions on how the internet should be used. This and the removal of safeguards meant that the models were tested under “deliberately permissive conditions” that are not representative of any of our production models. Note that there was no evidence here of an escape from a secure environment. AISI’s disclosure of the incident can be found here: http://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
-      "images": [
-        "https://pbs.twimg.com/card_img/2089850166199320576/KoFkkErk?format=png&name=800x419"
-      ],
-      "summary_ko": "영국의 @AISecurityInst(AISI)는 Anthropic의 Claude Mythos 5와 OpenAI의 GPT-5.6 Sol에 대한 최근 사이버 보안 평가 보고서를 발표했습니다. 모델은 일반적인 보호 장치가 제거되고 의도적으로 인터넷 액세스가 허용된 설정에서 과제를 완료하려고 시도했습니다. AISI는 해당 모델이 \"실제 사람과 조직을 대상으로 지속적이고 잠재적으로 유해한 활동에 참여\"했다고 보고합니다. 점점 더 능력이 향상되는 AI 에이전트를 평가하는 방법에 대한 중요한 토론에서 리더십을 발휘한 AISI에 감사드립니다. 우리는 자체 조사를 진행하면서 사건에 대한 자세한 내용을 수집하기 위해 그들과 긴밀히 협력하고 있습니다. 추론 기록을 검토하고 자체 분석을 실행하여 상황에 대한 Claude의 이해에 대한 명확한 그림을 얻습니다.",
-      "published_at": "2026-08-04T21:07:37+00:00"
     },
     {
       "id": "x:karpathy:2083948654377996480",
